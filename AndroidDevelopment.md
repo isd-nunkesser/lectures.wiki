@@ -2,22 +2,28 @@
 
 # Vorlesungsvideos
 
-Video | Terminliche Zuordnung
---- | --- 
-TBD | 30.03.2021
-TBD | 13.04.2021
-TBD | 20.04.2021
-TBD | 27.04.2021
-TBD | 04.05.2021
-TBD | 11.05.2021
-TBD | 18.05.2021
-TBD | 01.06.2021
-TBD | 08.06.2021
-TBD | 15.06.2021
-TBD | 22.06.2021
-TBD | 29.06.2021
+Im Folgenden finden Sie Links zu den Vorlesungsvideos und eine ungefähre zeitliche Zuordnung auf den Semesterverlauf. Ergänzend stelle ich die Videos des Vorjahres online und eine Anmerkung, wie viel sich gegenüber dem Vorjahr geändert hat. Dies ist dazu geeignet "vorzuarbeiten", wenn Sie gerade mal mehr Zeit investieren können. 
 
-# Videos des Vorsemesters
+Im Fall von Android Development ist allerdings eine vergleichsweise hohe Quote von Änderungen zu erwarten, da sich im Bereich von Jetpack Compose viel geändert hat. Das Transferieren des Vorlesungsstoffes des letzten Jahres auf dieses Jahr erfordert daher teilweise viel Eigenarbeit.
+
+## Sommersemester 2021 / 2022
+
+Video | Terminliche Zuordnung | Änderungen
+--- | --- | ---
+TBD | 30.03.2021 | 
+TBD | 13.04.2021 | 
+TBD | 20.04.2021 | 
+TBD | 27.04.2021 | 
+TBD | 04.05.2021 | 
+TBD | 11.05.2021 | 
+TBD | 18.05.2021 | 
+TBD | 01.06.2021 | 
+TBD | 08.06.2021 | 
+TBD | 15.06.2021 | 
+TBD | 22.06.2021 | 
+TBD | 29.06.2021 | 
+
+## Videos des Vorjahres
 
 Video |
 --- |
