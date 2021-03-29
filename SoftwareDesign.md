@@ -2,6 +2,12 @@
 
 # Vorlesungsvideos
 
+Im Folgenden finden Sie Links zu den Vorlesungsvideos und eine ungefähre zeitliche Zuordnung auf den Semesterverlauf. Ergänzend stelle ich die Videos des Vorjahres online und eine Anmerkung, wie viel sich gegenüber dem Vorjahr geändert hat. Dies ist dazu geeignet "vorzuarbeiten", wenn Sie gerade mal mehr Zeit investieren können. 
+
+Im Fall von Software Design ist eine sehr geringe Quote von Änderungen zu erwarten.
+
+## Sommersemester 2021 / 2022
+
 Video | Terminliche Zuordnung
 --- | --- 
 TBD | 31.03.2021
