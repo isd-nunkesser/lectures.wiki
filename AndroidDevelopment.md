@@ -47,3 +47,8 @@ Video |
 [Rezepte - Asynchrone Aufrufe](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2be52d58-fc9e-418f-b78f-acfa0001dbac)
 [Rezepte - REST/JSON](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b32a2c35-33b1-494f-8150-acfa0001fe2d)
 [TuneSearch - Musterlösung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=759294fe-0dbd-4fae-80f9-acfa0003c9cb)
+
+# Tutorials
+
+- [Erstmaliges Einrichten eines Projekts für GitHub unter Android Studio](AnleitungAndroidStudio)
+- [Informationen für wöchentlichen Earned Value Bericht](AnleitungEarnedValue)

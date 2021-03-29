@@ -8,7 +8,3 @@
 - [Android Development](AndroidDevelopment)
 - [iOS Development](iOSDevelopment)
 
-# Tutorials
-
-- [Erstmaliges Einrichten eines Projekts für GitHub unter Android Studio](AnleitungAndroidStudio)
-- [Informationen für wöchentlichen Earned Value Bericht](AnleitungEarnedValue)

@@ -21,3 +21,7 @@ Schwieriger ist es bei YouTube-Tutorials, Codeausschnitten aus Büchern, Snippet
 Softwareprojekte müssen in einem git-Repository verwaltet werden. Abgegeben werden sie grundsätzlich durch den letzten Push auf den Masterbranch des Originrepositories vor der Prüfungsphase. Abgegebener Code muss fehlerfrei kompilierbar sein.
 
 Eine nicht kompilierbare Abgabe wird als nicht bestanden gewertet, Nutzung von Fremdcode ohne adäquate Quellenangabe führt ebenfalls zur Wertung als „nicht bestanden”. In schwerwiegenden Fällen kann dies als Täuschungsversuch gewertet werden. 
+
+## Zusätzliche Anforderungen im 6. und 7. Semester
+
+Abgaben ohne individuell geschriebene Unit Tests werden als nicht bestanden gewertet. Abgaben, die nicht den Architekturvorgaben von Explicit Architecture, Clean Architecture, Ports and Adapters oder Onion Architecture folgen werden um mindestens eine Notenstufe schlechter bewertet.
