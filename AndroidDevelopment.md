@@ -4,22 +4,38 @@
 
 Video | Terminliche Zuordnung
 --- | --- 
- | 30.03.2021
- | 13.04.2021
- | 20.04.2021
- | 27.04.2021
- | 04.05.2021
- | 11.05.2021
- | 18.05.2021
- | 01.06.2021
- | 08.06.2021
- | 15.06.2021
- | 22.06.2021
- | 29.06.2021
+TBD | 30.03.2021
+TBD | 13.04.2021
+TBD | 20.04.2021
+TBD | 27.04.2021
+TBD | 04.05.2021
+TBD | 11.05.2021
+TBD | 18.05.2021
+TBD | 01.06.2021
+TBD | 08.06.2021
+TBD | 15.06.2021
+TBD | 22.06.2021
+TBD | 29.06.2021
 
-### Videos des Vorsemesters
+# Videos des Vorsemesters
 
-Video
----
-[Probevideo](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b55fba34-862a-45da-a114-abc601286f9c)
-
+[Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ce259b23-d260-4828-b222-acf901573fe5)
+[Mobile](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6be35063-c5f5-4cc7-b578-acf901573f7c)
+[Grundlagen - Android](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5e96f3d5-ba11-49fa-b2ff-acf901573fa7)
+[Grundlagen - Kotlin](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1c032b9e-b34f-4891-9be4-acf901573fbf)
+[Grundlagen - Hello World](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=dfcdb97d-4f8f-4b58-b5de-acf90158da4f)
+[Grundlagen - Templateanpassung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=403f549f-fd01-4648-97af-acf9016894cb)
+[Grundlagen - Basic Interaction](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b09c6812-90aa-4e5d-96d2-acf9016fa3fa)
+[Grundlagen - MVVM](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6d862ace-6e69-414b-a25c-acf9016fbbd2)
+[Grundlagen - Navigation](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b1c753dc-ae42-482c-a501-acf901703fae)
+[Grundlagen - Codestyle](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e9a20f98-9bbd-4f3d-8785-acf9017052d6)
+[Quiz - Aufgabenstellung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ce4116bc-dde5-40b0-9324-acf90172b52b)
+[Quiz - Musterlösung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6b856a71-a4c1-4d33-b631-acf90175536e)
+[Clean Architecture](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1e3acc60-e95f-4c8a-8566-acf901779bd0)
+[Clean Architecture - Minimalbeispiel](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=722dc4f6-5cb5-4277-872b-acf9017ad530)
+[Informationsquellen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6934ff0e-d2d9-4f81-97b5-acf9017b4f3d)
+[TuneSearch - Aufgabenstellung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e0c9bbdf-b578-4384-b4e5-acf901889c31)
+[Rezepte - Listen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ea46c93d-6c74-4c6e-9d4b-acfa00014026)
+[Rezepte - Asynchrone Aufrufe](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2be52d58-fc9e-418f-b78f-acfa0001dbac)
+[Rezepte - REST/JSON](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b32a2c35-33b1-494f-8150-acfa0001fe2d)
+[TuneSearch - Musterlösung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=759294fe-0dbd-4fae-80f9-acfa0003c9cb)
