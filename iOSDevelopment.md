@@ -6,7 +6,7 @@ Im Folgenden finden Sie Links zu den Vorlesungsvideos und eine ungefähre zeitli
 
 Im Fall von iOS Development ist eine eher geringe Quote von Änderungen zu erwarten. Das Ausgangstemplate ist vereinfacht worden und meine präferierte Architektur ist inzwischen Explicit Architecture, die nötigen Anpassungen dafür sind aber nicht so umfangreich.
 
-## Sommersemester 2021 / 2022
+## Sommersemester 2021 
 
 Video | Terminliche Zuordnung
 --- | --- 

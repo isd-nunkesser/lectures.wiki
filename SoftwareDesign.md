@@ -6,7 +6,7 @@ Im Folgenden finden Sie Links zu den Vorlesungsvideos und eine ungefähre zeitli
 
 Im Fall von Software Design ist eine sehr geringe Quote von Änderungen zu erwarten. Lediglich meine präferierte Architektur ist inzwischen Explicit Architecture und nicht mehr Clean Architecture.
 
-## Sommersemester 2021 / 2022
+## Sommersemester 2021 
 
 Video | Terminliche Zuordnung
 --- | --- 

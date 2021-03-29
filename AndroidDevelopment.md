@@ -6,7 +6,7 @@ Im Folgenden finden Sie Links zu den Vorlesungsvideos und eine ungefähre zeitli
 
 Im Fall von Android Development ist allerdings eine vergleichsweise hohe Quote von Änderungen zu erwarten, da sich im Bereich von Jetpack Compose viel geändert hat. Das Transferieren des Vorlesungsstoffes des letzten Jahres auf dieses Jahr erfordert daher teilweise viel Eigenarbeit.
 
-## Sommersemester 2021 / 2022
+## Sommersemester 2021 
 
 Video | Terminliche Zuordnung | Änderungen
 --- | --- | ---
