@@ -4,7 +4,7 @@
 
 Im Folgenden finden Sie Links zu den Vorlesungsvideos und eine ungefähre zeitliche Zuordnung auf den Semesterverlauf. Ergänzend stelle ich die Videos des Vorjahres online und eine Anmerkung, wie viel sich gegenüber dem Vorjahr geändert hat. Dies ist dazu geeignet "vorzuarbeiten", wenn Sie gerade mal mehr Zeit investieren können. 
 
-Im Fall von Software Design ist eine sehr geringe Quote von Änderungen zu erwarten.
+Im Fall von Software Design ist eine sehr geringe Quote von Änderungen zu erwarten. Lediglich meine präferierte Architektur ist inzwischen Explicit Architecture und nicht mehr Clean Architecture.
 
 ## Sommersemester 2021 / 2022
 
@@ -24,3 +24,35 @@ TBD | 16.06.2021
 TBD | 23.06.2021
 TBD | 30.06.2021
 
+## Videos des Vorjahres
+
+Video |
+--- |
+[Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4910e67d-7560-43ba-a86c-acf400868798)
+[Grundlagen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ba65f24e-a459-41f4-bdd6-acf4008804ab)
+[Werkzeuge](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=85a5f3b3-b885-4626-981d-acf4008b0082)
+[Werkzeuge - Demo Slack und git](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=310a709e-a1a1-49d4-8fe3-acf4008e0935)
+[Werkzeuge - Demo Wiki](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=12393b06-4da5-4795-ad00-acf4009186c5)
+[Ideenentwicklung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1dd80b6a-aa0b-4e5f-b9b7-acf4009b8c49)
+[Anforderungsmanagement](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6a0cf8ad-dc17-422a-8c6d-acf400a043b1)
+[Umsetzungskonzeption](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f488920a-2648-4d44-aeee-acf400ab648a)
+[Umsetzungskonzeption - Demo Axure RP](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=176208c8-29a2-4ad4-8bd9-acf400b16568)
+[Clean Architecture](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=bc8cb11f-7f56-4370-9e7c-acf400ba4811)
+[Clean Architecture - Minimalbeispiel](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1f201ed3-0902-4524-9637-acf400bf3e2f)
+[Vorgehensmodelle - Software](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a919c945-e728-4931-b488-acf400d0467f)
+[Corona-Warn-App](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8f6aa5be-3c54-4481-a1a5-acf400db7fe7)
+[Golden Rules](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=dc22f896-f1c1-4f7c-a0da-acf400e234e9)
+[Architektur](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=54a03f3d-3cfd-4406-91c0-acf400eda58d)
+[Entwurfsmuster - Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=bddb857f-4bb6-4aac-8455-acf4011306b9)
+[Entwurfsmuster - Strategy](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3d8c7f8c-76f8-4c69-8f5e-acf401130765)
+[Entwurfsmuster - Adapter](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d4d70ea6-8d77-4569-a3fb-acf401130727)
+[Entwurfsmuster - Observer](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=04910aa9-725e-48fd-a7d0-acf4011306f2)
+[Entwurfsmuster - Composite](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ba8eb1f9-45da-4dcf-9dc9-acf401143a95)
+[Entwurfsmuster - Decorator](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d291281e-8482-4fa0-a127-acf40116fbcd)
+[Entwurfsmuster - Factory Method](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2682ec8c-c2ed-4e4d-8dc4-acf40121a55c)
+[Entwurfsmuster - Proxy](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0714cd85-e438-4c03-a66a-acf40121ff28)
+[Entwurfsmuster - Command](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d537606a-8b5c-4164-833c-acf4012364f1)
+[Entwurfsmuster - Facade](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=34ad7f35-f476-4bc4-9f17-acf401238209)
+[Entwurfsmuster - Template Method](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0c01a8dd-d8bd-45e9-a03e-acf40124b206)
+[Faktor Mensch](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0ff8830a-99b0-4f2c-94d3-acf50088dd7a)
+[Qualitätssicherung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=410f26a5-7d61-4aac-996c-acf500991b33)
