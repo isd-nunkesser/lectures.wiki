@@ -19,6 +19,8 @@ TBD | 29.06.2021
 
 # Videos des Vorsemesters
 
+Video |
+--- |
 [Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ce259b23-d260-4828-b222-acf901573fe5)
 [Mobile](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6be35063-c5f5-4cc7-b578-acf901573f7c)
 [Grundlagen - Android](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5e96f3d5-ba11-49fa-b2ff-acf901573fa7)
