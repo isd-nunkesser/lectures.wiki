@@ -24,3 +24,34 @@ TBD | 16.06.2021
 TBD | 23.06.2021
 TBD | 30.06.2021
 
+## Videos des Vorjahres
+
+Video |
+--- |
+[Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6af2a17d-c535-4a61-afb7-acf500ba5e7c)
+[Mobile](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=00b7d4cc-3399-4b68-ba64-acf500ba5ea5)
+[Grundlagen - iOS](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7dd9f827-9e66-415c-8f4c-acf500c94d4a)
+[Grundlagen - Swift](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e46b91d9-0c22-4f2a-b39e-acf500ca078d)
+[Grundlagen - Hello World](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=bcf43a2f-5d2c-4e30-bd78-acf500cc4184)
+[Grundlagen - Hello World SwiftWebUI](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1f020b09-1f66-4377-a388-acf7008e5287)
+[Grundlagen - Basic Interaction](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5f0ec60f-6eb9-4c35-818f-acf7008fe85c)
+[Grundlagen - Basic Interaction SwiftWebUI](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d835c2e1-4c5d-4bca-ae88-acf700c537a3)
+[Grundlagen - MVVM](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c9cc9882-8016-4109-a707-acf700c597a0)
+[Grundlagen - MVVM SwiftWebUI](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=46f1fae2-2a30-47f1-8809-acf700c845df)
+[Grundlagen - Navigation](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=198f5e74-ca6d-41fd-8a7c-acf700c9e218)
+[Grundlagen - Navigation SwiftWebUI](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=104068dd-41ba-4291-ae60-acf700cd5f7c)
+[Quiz - Aufgabenstellung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=05b14857-4dcc-4ada-b545-acf700ce1de7)
+[Quiz - Musterlösung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d3d26510-fee8-410f-b97a-acf700cf6097)
+[Clean Architecture](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=44cbc4e2-9d34-4103-8f82-acf700dd2fb5)
+[Clean Architecture - Minimalbeispiel](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=dedaceae-5f53-43c0-a2da-acf700e3f6a3)
+[Clean Architecture - Minimalbeispiel SwiftWebUI](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8e518bd1-f91a-4fe9-8c17-acf9008052d4)
+[Informationsquellen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=41a5f409-d36f-4af3-9407-acf90080e231)
+[TuneSearch - Aufgabenstellung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2f2e910a-86d1-4e5d-82a1-acf9008447ca)
+[Rezepte - Listen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=75d39a8b-0741-49ea-975c-acf900904658)
+[Rezepte - Listen SwiftWebUI](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1c85e8a9-9a3b-408e-8b28-acf900a0c7e8)
+[Rezepte - Asynchrone Aufrufe](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=dd881f1d-890e-49da-9035-acf900a130ca)
+[Rezepte - Asynchrone Aufrufe SwiftWebUI](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7dcd03df-d873-4162-a3ec-acf900a42b35)
+[Rezepte - REST/JSON](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=318eea98-1255-40ac-ba75-acf900a4497a)
+[Rezepte - REST/JSON SwiftWebUI](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f4af2148-3783-4ea1-ab81-acf900b54c4f)
+[TuneSearch - Musterlösung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=07134710-da40-4b19-a9b2-acf900b5a340)
+[TuneSearch - Musterlösung SwiftWebUI](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=67d00efc-f10f-4f17-8b6c-acf9014f0c92)
