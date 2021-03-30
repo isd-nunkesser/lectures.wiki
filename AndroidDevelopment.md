@@ -8,9 +8,10 @@ Im Fall von Android Development ist allerdings eine vergleichsweise hohe Quote v
 
 ## Sommersemester 2021 
 
-Video | Terminliche Zuordnung | Änderungen
+Video | Terminliche Zuordnung | Änderungen zum Vorjahr
 --- | --- | ---
-TBD | 30.03.2021 | 
+[Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ae52a14c-fc2c-4d80-bfac-acfb0086373a) | 30.03.2021 | Minimal
+[Mobile](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b909d867-656f-49bb-b95c-acfb00865044) | 30.03.2021 | Keine
 TBD | 13.04.2021 | 
 TBD | 20.04.2021 | 
 TBD | 27.04.2021 | 
