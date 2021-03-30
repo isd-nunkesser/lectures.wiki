@@ -8,9 +8,11 @@ Im Fall von iOS Development ist eine eher geringe Quote von Änderungen zu erwar
 
 ## Sommersemester 2021 
 
-Video | Terminliche Zuordnung
---- | --- 
-TBD | 31.03.2021
+Video | Terminliche Zuordnung | Änderungen zum Vorjahr
+--- | --- | ---
+[Einleitung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=73160810-db02-47a7-bfa5-acfb00eab806) | 31.03.2021 | Minimal
+[Grundlagen - iOS](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0adbc43f-e456-4b35-90d2-acfb00eac655) | 31.03.2021 | Keine
+[Grundlagen - Swift](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7ffabbc5-b55d-4010-bbba-acfb00eac633) | 31.03.2021 | Keine
 TBD | 14.04.2021
 TBD | 21.04.2021
 TBD | 28.04.2021
