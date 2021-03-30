@@ -8,8 +8,11 @@ Im Fall von Software Design ist eine sehr geringe Quote von Änderungen zu erwar
 
 ## Sommersemester 2021 
 
-Video | Terminliche Zuordnung
---- | --- 
+Video | Terminliche Zuordnung | Änderungen zum Vorjahr
+--- | --- | ---
+[Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ee5aad39-02cd-4cdf-a424-acfb00c119a0) | 31.03.2021 | Minimal
+[Grundlagen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7d8a3427-81bc-4932-b75d-acfb00be611a) | 31.03.2021 | Keine
+[Werkzeuge](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ed47eb4f-1511-40e5-9b32-acfb00bef52b) | 31.03.2021 | Keine
 TBD | 31.03.2021
 TBD | 14.04.2021
 TBD | 21.04.2021
