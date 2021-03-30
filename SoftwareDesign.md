@@ -13,7 +13,10 @@ Video | Terminliche Zuordnung | Änderungen zum Vorjahr
 [Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ee5aad39-02cd-4cdf-a424-acfb00c119a0) | 31.03.2021 | Minimal
 [Grundlagen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7d8a3427-81bc-4932-b75d-acfb00be611a) | 31.03.2021 | Keine
 [Werkzeuge](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ed47eb4f-1511-40e5-9b32-acfb00bef52b) | 31.03.2021 | Keine
-TBD | 31.03.2021
+[Werkzeuge - Demo Slack und git](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1b1da892-02ce-4f8d-8a3a-acfb00dd8255) | 31.03.2021 | Keine
+[Werkzeuge - Demo Wiki](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8a4de324-364b-46bf-84a2-acfb00c86752) | 31.03.2021 | Keine
+[Ideenentwicklung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=47a33c85-d5ee-47bd-aaae-acfb00de0f83) | 31.03.2021 | Keine
+[Anforderungsmanagement](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=fd25e48f-de43-4d1b-94e3-acfb00de0fbf) | 14.04.2021 | Keine
 TBD | 14.04.2021
 TBD | 21.04.2021
 TBD | 28.04.2021
