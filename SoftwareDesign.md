@@ -17,7 +17,7 @@ Video | Terminliche Zuordnung | Änderungen zum Vorjahr
 [Werkzeuge - Demo Wiki](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8a4de324-364b-46bf-84a2-acfb00c86752) | 31.03.2021 | Keine
 [Ideenentwicklung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=47a33c85-d5ee-47bd-aaae-acfb00de0f83) | 31.03.2021 | Keine
 [Anforderungsmanagement](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=fd25e48f-de43-4d1b-94e3-acfb00de0fbf) | 14.04.2021 | Keine
-TBD | 14.04.2021
+[Umsetzungskonzeption](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ee95b974-15ba-4122-902d-acfb01228c84) | 14.04.2021 | Keine
 TBD | 21.04.2021
 TBD | 28.04.2021
 TBD | 05.05.2021
