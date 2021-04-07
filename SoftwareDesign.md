@@ -18,6 +18,9 @@ Video | Terminliche Zuordnung | Änderungen zum Vorjahr
 [Ideenentwicklung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=47a33c85-d5ee-47bd-aaae-acfb00de0f83) | 31.03.2021 | Keine
 [Anforderungsmanagement](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=fd25e48f-de43-4d1b-94e3-acfb00de0fbf) | 14.04.2021 | Keine
 [Umsetzungskonzeption](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ee95b974-15ba-4122-902d-acfb01228c84) | 14.04.2021 | Keine
+[Umsetzungskonzeption - Demo Axure XP](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e7771197-a192-4c28-84d3-ad030080bb43) | 14.04.2021 | Keine
+[Umsetzungskonzeption - Demo Figma](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b83fa912-7dc0-4766-a5b8-ad030080bb17) | 14.04.2021 | Keine
+[Lernmodul Anforderungsmanagement](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d1cf209c-3511-4faa-8900-ad030097ec03) | 21.04.2021 | Neu
 TBD | 21.04.2021
 TBD | 28.04.2021
 TBD | 05.05.2021
@@ -43,6 +46,7 @@ Video |
 [Anforderungsmanagement](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6a0cf8ad-dc17-422a-8c6d-acf400a043b1)
 [Umsetzungskonzeption](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f488920a-2648-4d44-aeee-acf400ab648a)
 [Umsetzungskonzeption - Demo Axure RP](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=176208c8-29a2-4ad4-8bd9-acf400b16568)
+[Umsetzungskonzeption - Demo Figma](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=424e3e60-a179-4d72-b412-ad030097dd3f)
 [Clean Architecture](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=bc8cb11f-7f56-4370-9e7c-acf400ba4811)
 [Clean Architecture - Minimalbeispiel](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1f201ed3-0902-4524-9637-acf400bf3e2f)
 [Vorgehensmodelle - Software](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a919c945-e728-4931-b488-acf400d0467f)
