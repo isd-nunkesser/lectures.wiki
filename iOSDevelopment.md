@@ -13,7 +13,10 @@ Video | Terminliche Zuordnung | Änderungen zum Vorjahr
 [Einleitung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=73160810-db02-47a7-bfa5-acfb00eab806) | 31.03.2021 | Minimal
 [Grundlagen - iOS](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0adbc43f-e456-4b35-90d2-acfb00eac655) | 31.03.2021 | Keine
 [Grundlagen - Swift](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7ffabbc5-b55d-4010-bbba-acfb00eac633) | 31.03.2021 | Keine
-TBD | 14.04.2021
+[Grundlagen - Hello World](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7abb9860-51f2-456d-a170-ad0300cf0b0b) | 14.04.2021 | Mittel
+[Grundlagen - Basic Interaction](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4c4f2a3e-3294-4dbb-b5e6-ad0300d06a6f) | 14.04.2021 | Keine
+[Grundlagen - MVX](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a02ec63a-6b90-4bb5-b56f-ad0300d0bb1c) | 14.04.2021 | Keine
+[Grundlagen - Navigation](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=aaff355f-a463-476a-8bbc-ad0300d0f6a3) | 14.04.2021 | Keine
 TBD | 21.04.2021
 TBD | 28.04.2021
 TBD | 05.05.2021
