@@ -21,18 +21,18 @@ Video | Terminliche Zuordnung | Änderungen zum Vorjahr
 [Umsetzungskonzeption - Demo Axure XP](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e7771197-a192-4c28-84d3-ad030080bb43) | 14.04.2021 | Keine
 [Umsetzungskonzeption - Demo Figma](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b83fa912-7dc0-4766-a5b8-ad030080bb17) | 14.04.2021 | Keine
 [Lernmodul Anforderungsmanagement](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d1cf209c-3511-4faa-8900-ad030097ec03) | 21.04.2021 | Neu
-[Explicit Architecture](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=29d69cb8-e690-45ad-9123-ad0a0091e923) | 21.04.2021
-[Explicit Architecture - Minimalbeispiel](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5003a964-27fd-476f-9fd7-ad0a0096773b) | 21.04.2021
-TBD | 28.04.2021
-TBD | 05.05.2021
-TBD | 12.05.2021
-TBD | 19.05.2021
-TBD | 26.05.2021
-TBD | 02.06.2021
-TBD | 09.06.2021
-TBD | 16.06.2021
-TBD | 23.06.2021
-TBD | 30.06.2021
+[Explicit Architecture](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=29d69cb8-e690-45ad-9123-ad0a0091e923) | 21.04.2021 | Neu
+[Explicit Architecture - Minimalbeispiel](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5003a964-27fd-476f-9fd7-ad0a0096773b) | 21.04.2021 | Neu
+TBD | 28.04.2021 | 
+TBD | 05.05.2021 | 
+TBD | 12.05.2021 | 
+TBD | 19.05.2021 | 
+TBD | 26.05.2021 | 
+TBD | 02.06.2021 | 
+TBD | 09.06.2021 | 
+TBD | 16.06.2021 | 
+TBD | 23.06.2021 | 
+TBD | 30.06.2021 | 
 
 ## Videos des Vorjahres
 
