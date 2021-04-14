@@ -14,7 +14,10 @@ Video | Terminliche Zuordnung | Änderungen zum Vorjahr
 [Mobile](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b909d867-656f-49bb-b95c-acfb00865044) | 30.03.2021 | Keine
 [Grundlagen - Android](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8b4a0c4e-2c8b-4dff-9a9f-ad0300a5d3f4) | 13.04.2021 | Minimal
 [Grundlagen - Kotlin](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=49494015-0d89-4eca-9eca-ad0300a47f0b) | 13.04.2021 | Keine
-TBD | 20.04.2021 | 
+[Grundlagen - Hello World](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8b894e49-336b-49e4-9ca0-ad0a00d45fed) | 20.04.2021 | Neu
+[Grundlagen - Basic Interaction](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=073631c6-6a72-4f3d-a79c-ad0a00e340b4) | 20.04.2021 | Neu
+[Grundlagen - MVX](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e2ad9f8b-6707-49a8-a89d-ad0a00f09a3b) | 20.04.2021 | Neu
+[Grundlagen - Navigation](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b5a37b99-58a7-47c0-8d4c-ad0a00fa4cd2) | 20.04.2021 | Neu
 TBD | 27.04.2021 | 
 TBD | 04.05.2021 | 
 TBD | 11.05.2021 | 
