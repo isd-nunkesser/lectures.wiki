@@ -17,17 +17,18 @@ Video | Terminliche Zuordnung | Änderungen zum Vorjahr
 [Grundlagen - Basic Interaction](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4c4f2a3e-3294-4dbb-b5e6-ad0300d06a6f) | 14.04.2021 | Keine
 [Grundlagen - MVX](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a02ec63a-6b90-4bb5-b56f-ad0300d0bb1c) | 14.04.2021 | Keine
 [Grundlagen - Navigation](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=aaff355f-a463-476a-8bbc-ad0300d0f6a3) | 14.04.2021 | Keine
-TBD | 21.04.2021
-TBD | 28.04.2021
-TBD | 05.05.2021
-TBD | 12.05.2021
-TBD | 19.05.2021
-TBD | 26.05.2021
-TBD | 02.06.2021
-TBD | 09.06.2021
-TBD | 16.06.2021
-TBD | 23.06.2021
-TBD | 30.06.2021
+[Quiz - Aufgabenstellung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=fe6e3a84-ec95-4f12-8ac1-ad0a00b5657c) | 21.04.2021 | Keine
+[Quiz - Musterlösung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4f2e56c9-656c-4db5-8c58-ad0a00b5653d) | 21.04.2021 | Keine
+TBD | 28.04.2021 | 
+TBD | 05.05.2021 | 
+TBD | 12.05.2021 | 
+TBD | 19.05.2021 | 
+TBD | 26.05.2021 | 
+TBD | 02.06.2021 | 
+TBD | 09.06.2021 | 
+TBD | 16.06.2021 | 
+TBD | 23.06.2021 | 
+TBD | 30.06.2021 | 
 
 ## Videos des Vorjahres
 
