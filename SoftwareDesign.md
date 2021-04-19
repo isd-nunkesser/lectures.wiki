@@ -25,10 +25,22 @@ Video | Terminliche Zuordnung | Änderungen zum Vorjahr
 [Explicit Architecture - Minimalbeispiel](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5003a964-27fd-476f-9fd7-ad0a0096773b) | 21.04.2021 | Neu
 [Vorgehensmodelle - Software](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d912155f-1caf-4034-a391-ad0b00b9684e) | 28.04.2021 | Keine
 [Unternehmensvorstellungen](Unternehmensvorstellungen) | 28.04.2021 | Neu
-TBD | 05.05.2021 | 
-TBD | 12.05.2021 | 
-TBD | 19.05.2021 | 
-TBD | 26.05.2021 | 
+[Corona-Warn-App](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=06545ee8-0da6-49a6-bd53-ad0f00c96b69) | 05.05.2021 | Mittel
+[Golden Rules](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=dc22f896-f1c1-4f7c-a0da-acf400e234e9) | 05.05.2021 | Keine
+[Architektur](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=54a03f3d-3cfd-4406-91c0-acf400eda58d) | 05.05.2021 | Keine
+[Entwurfsmuster - Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=bddb857f-4bb6-4aac-8455-acf4011306b9) | 05.05.2021 | Keine
+[Entwurfsmuster - Strategy](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3d8c7f8c-76f8-4c69-8f5e-acf401130765) | 05.05.2021 | Keine
+[Entwurfsmuster - Adapter](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d4d70ea6-8d77-4569-a3fb-acf401130727) | 12.05.2021 | Keine
+[Entwurfsmuster - Observer](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=04910aa9-725e-48fd-a7d0-acf4011306f2) | 12.05.2021 | Keine
+[Entwurfsmuster - Composite](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ba8eb1f9-45da-4dcf-9dc9-acf401143a95) | 12.05.2021 | Keine
+[Entwurfsmuster - Decorator](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d291281e-8482-4fa0-a127-acf40116fbcd) | 12.05.2021 | Keine
+[Entwurfsmuster - Factory Method](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2682ec8c-c2ed-4e4d-8dc4-acf40121a55c) | 19.05.2021 | Keine
+[Entwurfsmuster - Proxy](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0714cd85-e438-4c03-a66a-acf40121ff28) | 19.05.2021 | Keine
+[Entwurfsmuster - Command](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d537606a-8b5c-4164-833c-acf4012364f1) | 19.05.2021 | Keine
+[Entwurfsmuster - Facade](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=34ad7f35-f476-4bc4-9f17-acf401238209) | 19.05.2021 | Keine
+[Entwurfsmuster - Template Method](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0c01a8dd-d8bd-45e9-a03e-acf40124b206) | 19.05.2021 | Keine
+[Faktor Mensch](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0ff8830a-99b0-4f2c-94d3-acf50088dd7a) | 26.05.2021 | Keine
+[Qualitätssicherung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=410f26a5-7d61-4aac-996c-acf500991b33) | 26.05.2021 | Keine 
 TBD | 02.06.2021 | 
 TBD | 09.06.2021 | 
 TBD | 16.06.2021 | 
