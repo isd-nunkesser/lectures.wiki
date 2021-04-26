@@ -18,7 +18,9 @@ Video | Terminliche Zuordnung | Änderungen zum Vorjahr
 [Grundlagen - Basic Interaction](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=073631c6-6a72-4f3d-a79c-ad0a00e340b4) | 20.04.2021 | Neu
 [Grundlagen - MVX](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e2ad9f8b-6707-49a8-a89d-ad0a00f09a3b) | 20.04.2021 | Neu
 [Grundlagen - Navigation](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b5a37b99-58a7-47c0-8d4c-ad0a00fa4cd2) | 20.04.2021 | Neu
-TBD | 27.04.2021 | 
+[Grundlagen - Navigation Component](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1c61624f-ea29-4463-b5ec-ad1600a626ed) | 27.04.2021 | Neu
+[Quiz - Aufgabenstellung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=329bb123-b830-4fd8-9188-ad1100758b53) | 27.04.2021 | Keine
+[Quiz - Musterlösung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b3e846e0-fa63-483f-8d46-ad1600d09438) | 27.04.2021 | Neu
 TBD | 04.05.2021 | 
 TBD | 11.05.2021 | 
 TBD | 18.05.2021 | 
