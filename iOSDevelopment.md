@@ -23,7 +23,7 @@ Video | Terminliche Zuordnung | Änderungen zum Vorjahr
 [TuneSearch - Aufgabenstellung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1c7ebd1b-e30d-4868-afdf-ad17008a6db0) | 28.04.2021 | Minimal
 [Rezepte - Listen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1e10c633-94b2-4bed-847a-ad0f00ad7b4c) | 28.04.2021 | Keine
 [TuneSearch - Inkrement 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=df1a1552-7cf1-41cf-b0f9-ad1700a9854a) | 05.05.2021 | Neu
-TBD | 05.05.2021 | 
+[Explicit Architecture](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=569f173f-6975-427b-9547-ad1700b65f43) | 05.05.2021 | Neu
 TBD | 12.05.2021 | 
 TBD | 19.05.2021 | 
 TBD | 26.05.2021 | 
