@@ -20,7 +20,9 @@ Video | Terminliche Zuordnung | Änderungen zum Vorjahr
 [Quiz - Aufgabenstellung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=fe6e3a84-ec95-4f12-8ac1-ad0a00b5657c) | 21.04.2021 | Keine
 [Quiz - Musterlösung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4f2e56c9-656c-4db5-8c58-ad0a00b5653d) | 21.04.2021 | Keine
 [Informationsquellen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=79935848-610e-40e0-8cd5-ad0f00ad7b7a) | 28.04.2021 | Keine
+[TuneSearch - Aufgabenstellung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1c7ebd1b-e30d-4868-afdf-ad17008a6db0) | 28.04.2021 | Minimal
 [Rezepte - Listen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1e10c633-94b2-4bed-847a-ad0f00ad7b4c) | 28.04.2021 | Keine
+[TuneSearch - Inkrement 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=df1a1552-7cf1-41cf-b0f9-ad1700a9854a) | 05.05.2021 | Neu
 TBD | 05.05.2021 | 
 TBD | 12.05.2021 | 
 TBD | 19.05.2021 | 
