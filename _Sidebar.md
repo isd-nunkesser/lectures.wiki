@@ -2,11 +2,12 @@
 #### [Abgabekriterien für Softwareprojekte](Abgabekriterien)
 #### [Kostenlose Screen Recording Tools](ScreenRecordings)
 ### Vorlesungsspezifische Informationen
-#### Semester
-Inhalt
-#### [Netzwerke](Netzwerke)
-#### [Software Design](SoftwareDesign)
-#### [Android Development](AndroidDevelopment)
-#### [iOS Development](iOSDevelopment)
+#### 3. Semester
+[Netzwerke](Netzwerke)
+#### 4. Semester
+[Software Design](SoftwareDesign)
+[Android Development](AndroidDevelopment)
+#### 6. Semester
+[iOS Development](iOSDevelopment)
 ### Informationen zum Praktikum
 #### [Unternehmensvorstellungen](Unternehmensvorstellungen)
