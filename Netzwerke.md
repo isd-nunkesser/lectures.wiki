@@ -1,0 +1,30 @@
+# Allgemeine Informationen
+
+# Vorlesungsvideos
+
+Im Folgenden finden Sie aktuell die Videos des Wintersemesters 2020/2021.
+
+## Wintersemester 2020/2021
+
+Video |
+--- |
+[Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e09b2015-9fcb-4f63-a68f-ac36009eaed0)
+[Grundlagen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=67c7ae6b-69de-4a54-9918-ac3a0094cbf0)
+[Grundlagen - Globalübung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=88ca26ed-fc48-486b-9a90-ac4400dbb566)
+[Grundlagen - Protokolle](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3e29f18c-423e-4d43-94a1-ac4400d948a9)
+[Bitübertragungsschicht](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=aba6795f-bee2-475f-895a-ac4400ddc69b)
+[Bitübertragungsschicht - Globalübung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b1d1321d-2c3d-45fc-b961-ac8300bf278f)
+[Sicherungsschicht](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4fae3070-5c71-4aef-b40e-ac59008f4d98)
+[Sicherungsschicht - Globalübung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=906dbd14-a48e-4519-b315-ac590097e91b)
+[Vermittlungsschicht](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=57b9ed39-5596-405c-850d-ac6100a11508)
+[Vermittlungsschicht - Globalübung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=df55c0b1-151b-4f0e-9619-ac6100ac7f5a)
+[Transportschicht](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a69921b7-4f74-4bb7-a3d4-ac6700a3c520)
+[Transportschicht - Globalübung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5e2e0205-5ca1-450e-b411-ac6700b141a2)
+[Anwendungsschicht](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3cc29f49-caf1-4fb8-a720-ac6e00cb9739)
+[Anwendungsschicht - Globalübung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e763a748-0b55-44b9-8b70-ac6e00ebadd2)
+[Netzwerkvirtualisierung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7d17f77f-c40e-43ca-8be0-ac7200c667d5)
+[Kommandozeilenwerkzeuge](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b01f5c09-5445-4c85-be3a-ac7200d1c598)
+[Wrap Up](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=394d1c00-a00d-4fc1-b26d-ac7c00a15643)
+[Wrap Up - Probeklausur](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8389d92f-90db-4021-a235-ac7c00b27b91)
+[World Wide Web](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b02973a9-60db-4f73-8afe-ac830150d894)
+[Sicherheit](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=88552988-665b-4f86-8da3-ac8400d49efb)

@@ -5,8 +5,17 @@
 
 # Vorlesungsspezifische Informationen
 
+## 3. Semester
+
+- [Netzwerke](Netzwerke)
+
+## 4. Semester
+
 - [Software Design](SoftwareDesign)
 - [Android Development](AndroidDevelopment)
+
+## 6. Semester
+
 - [iOS Development](iOSDevelopment)
 
 # Informationen zum Praktikum
