@@ -1,0 +1,27 @@
+# Allgemeine Informationen
+
+# Vorlesungsvideos
+
+Im Folgenden finden Sie aktuell die Videos des Wintersemesters 2020/2021.
+
+## Wintersemester 2020/2021
+
+Video |
+--- |
+[Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=84700db8-bdc2-4691-8c9c-ac3700970a14)
+[Grundlagen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=42139bcd-2448-4fe8-904e-ac4b00872721)
+[Grundlagen - Flutter - Hello World](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3a9ce203-922f-45e0-9305-ac4b00edb978)
+[Grundlagen - Flutter - Hello Themed World](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f25e2a6d-6c20-49af-ba97-ac4d00b9ade8)
+[Grundlagen - Flutter - Basic Interaction](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4c43997b-49bf-43c7-8eae-ac4d00c22b5e)
+[Grundlagen - Flutter - Models and Views](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=073b2049-40d7-4f9f-ac17-ac4d00ca5fcd)
+[Grundlagen - Flutter - Navigation](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=92430b43-3c9e-4ceb-ab90-ac4d00d7b8f4)
+[Quiz - Aufgabenstellung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=728b605b-1e8b-416a-bbbe-ac4d00e03b4b)
+[Quiz - Flutter Beispielimplementierung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2a4b0aa5-b7ea-444c-8a00-ac5b00a486f6)
+[TuneSearch - Aufgabenstellung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4461ed88-600d-41e4-958e-ac62008c2bbc)
+[Flutter Informationsquellen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=42dda680-580b-4953-8026-ac620090ff73)
+[Rezepte - Flutter - Listen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2271b5bc-31c1-457f-acb2-ac6200a6027f)
+[TuneSearch - Flutter Beispielimplementierung UI](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=71316f39-4c30-47d2-a77b-ac6400be13ec)
+[Explicit Architecture](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=257d8938-711d-46e7-9119-ac3d00d493cc)
+[Explicit Architecture - Flutter](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7a1596eb-5274-41fe-aab1-ac6800d34468)
+[Rezepte - Flutter - REST/JSON](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c471660b-88f5-4a57-8e0d-ac6b00eaae8b)
+[TuneSearch - Flutter Beispielimplementierung Core / Infra](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ab9d1769-9eac-46f8-8692-ac7000a7460d)

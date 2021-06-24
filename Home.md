@@ -19,6 +19,12 @@
 
 - [iOS Development](iOSDevelopment)
 
+## 7. Semester
+
+- [Cross-Platform Development](CPD)
+- [Intelligent Systems in Theory and Practice](ISTP)
+- [IT Consulting](ITConsulting)
+
 # Informationen zum Praktikum
 
 - [Unternehmensvorstellungen](Unternehmensvorstellungen)
