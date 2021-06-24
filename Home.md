@@ -7,6 +7,7 @@
 
 ## 3. Semester
 
+- [Betriebssysteme](Betriebssysteme)
 - [Netzwerke](Netzwerke)
 
 ## 4. Semester

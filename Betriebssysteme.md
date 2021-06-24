@@ -1,0 +1,29 @@
+# Allgemeine Informationen
+
+# Vorlesungsvideos
+
+Im Folgenden finden Sie aktuell die Videos des Wintersemesters 2020/2021.
+
+## Wintersemester 2020/2021
+
+Video |
+--- |
+[Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2ab0a02d-2fdc-4ac3-a004-ac3600b92262)
+[Grundlagen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0537dc20-709e-4f18-b7c4-ac3900b6f22d)
+[Grundlagen - Globalübung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=70ca6e35-cb53-4837-b59a-ac400086cd97)
+[Unix 101](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=97068fac-8600-4174-a6d4-ac4500d59ddc)
+[Speicherverwaltung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=9dd35b89-3868-4e88-8aec-ac4c00a7f81b)
+[Speicherverwaltung - Globalübung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=48b64467-9b4e-40d8-a4ca-ac4c00b8cb9a)
+[Dateisysteme](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=428e6b1d-849a-4388-b548-ac5a008ac7c5)
+[Dateisysteme - Globalübung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d0924a4a-3925-43d5-bb7a-ac5a00944b2e)
+[Prozessverwaltung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a8f0e622-a5e5-4741-ab7e-ac6100de8fa6)
+[Prozessverwaltung - Globalübung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3b5bf5dc-7f4d-4888-84ba-ac6100f7660f)
+[Interprozesskommunikation](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d3c32ab8-65c4-4cc9-a3b7-ac6701083560)
+[Interprozesskommunikation - Globalübung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=fba33ec7-e7d3-479b-b34e-ac68009b020c)
+[Virtualisierung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0fbfdfca-e32b-41a6-b2ca-ac6f009cea0c)
+[Virtualisierung - Globalübung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0fbfdfca-e32b-41a6-b2ca-ac6f009cea0c)
+[Ein- und Ausgabe](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a680f013-e44e-4b0b-afa0-ac7200e06ac1)
+[Ein- und Ausgabe - Globalübung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4766922a-ee22-4f20-90f7-ac7200e31187)
+[Wrap Up](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c2a0b386-d631-44ca-bfda-ac7600cb683c)
+[Wrap Up - Probeklausur](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=296cbb8f-f8fe-46dd-b45c-ac7c00e32099)
+[Multiprozessorsysteme](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7cbdfba2-c950-4fcd-84a7-ac8300cd82fd)
