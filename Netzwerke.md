@@ -1,5 +1,9 @@
 # Allgemeine Informationen
 
+# Lehrbuch
+
+Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/2021 den Vorlesungsstoff stärker auf das Buch [Computernetze kompakt](https://link.springer.com/book/10.1007%2F978-3-662-59897-9) von Christian Baun abgestimmt (aus dem HSHL-Netz kostenlos herunterladbar).
+
 # Vorlesungsvideos
 
 Im Folgenden finden Sie aktuell die Videos des Wintersemesters 2020/2021.
