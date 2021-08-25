@@ -6,7 +6,14 @@ Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/202
 
 # Vorlesungsvideos
 
-Im Folgenden finden Sie aktuell die Videos des Wintersemesters 2020/2021.
+Im Folgenden finden Sie Links zu den Vorlesungsvideos und eine ungefähre zeitliche Zuordnung auf den Semesterverlauf. 
+Weiterhin finden Sie auch noch die Videos des Wintersemesters 2020/2021. Aller Voraussicht nach werde ich daran nur minimale Änderungen vornehmen, daher können diese zum Vorarbeiten genutzt werden.
+
+## Wintersemester 2021/2022
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Begrüßung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=bd56802d-7e58-4622-952b-ad8f00a38bc3) | 22.09.2021
 
 ## Wintersemester 2020/2021
 
