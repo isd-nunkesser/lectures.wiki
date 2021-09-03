@@ -13,7 +13,8 @@ Weiterhin finden Sie auch noch die Videos des Wintersemesters 2020/2021. Aller V
 
 Video | Terminliche Zuordnung 
 --- | --- 
-[Begrüßung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=bd56802d-7e58-4622-952b-ad8f00a38bc3) | 22.09.2021
+<!--- [Begrüßung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=bd56802d-7e58-4622-952b-ad8f00a38bc3) | 22.09.2021 -->
+[Einleitung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=871f6a06-0d5d-427d-af82-ad90008b8138) | 22.09.2021
 
 ## Wintersemester 2020/2021
 
