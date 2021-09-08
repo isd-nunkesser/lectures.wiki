@@ -13,4 +13,14 @@ Video | Erstellt von
 [Ionic](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5e1c166d-8ce1-4048-a7ad-ac4e0162d930) | Robin Nunkesser
 [Machine Learning on Mobile](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c0962409-b404-4881-9683-ac5e01091c61) | Robin Nunkesser
 [Spieleentwicklung mit Unity für eine mobile Plattform](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=43a89532-fe60-412c-9499-ac64008b7ed3) | Pierre Sucker
-
+[Movie App für Android TV](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3e6cb1c9-22d2-4529-bbc8-ac7500840d87) | Jan Berz
+[No-Code Spieleentwicklung für Mobile Plattformen mit BuildBox](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=27936424-e030-4456-bdf5-ac8400e543ff) | Fabian Vistorin
+[Implementieren einer Video Call Funktion in Android](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c9679fd1-b37e-42a6-b4a1-ac8500d5b009) | Christin Marotzke
+[Space Invasion](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1cee6040-eb34-4798-b8d9-ac8d00ed7e78) | Meik Domachowski
+[API Programmieren mit node.js und Exporess](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=9af65c80-1c1e-4655-9af5-acad00a16cdf) | Moritz Reuter
+[Ionic und Firebase](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e4d5c87f-8a2f-41d8-8a67-acb00094f3c6) | Julian Vorbrink
+[Pacman mit GDevelop](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ee2ce88a-5a75-401c-af65-acb600b18053) | Sara Detering
+[Watchface für wearOS](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1f1e170a-cb16-43cb-a560-acb9009b983a) | Tobias Klaar
+[Demonstration der Programmierung mit der Android Spracherkennung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8ddae073-d33f-4a03-8497-acbb009b49fd) | Christian Bause
+[Simple Mailing Service Tutorial](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b7ed1329-0b7e-4876-8c98-acbb0107678e) | James Welsh
+[ToDo App in React Native](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a7ef4f18-6e4a-49df-8ac8-acc9014edd22) | Felix Moroni
