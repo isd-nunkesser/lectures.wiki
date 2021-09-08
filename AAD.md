@@ -1,4 +1,22 @@
-# Allgemeine Informationen
+# Organisatorisches
+
+## Modulzugehörigkeit
+
+- ISD FPO 2013: Studienschwerpunkt III: Mobile Computing
+- ISD FPO 2018: Studienschwerpunkt III: Mobile Computing
+
+## Prüfungsform
+
+- Präsentation und Demonstrationscode zu einem ausgewählten Thema
+- Möglichst schnelle Themenwahl
+- Bei Durchführung als Onlineveranstaltung
+    + Präsentation als Screen Recording
+    + Freie Terminwahl
+
+## Literatur 
+
+Enough Software GmbH & Co.KG. Mobile Developer's Guide To The Galaxy. [http://mobiledevelopersguide.com/](http://mobiledevelopersguide.com/)
+
 
 # Vorlesungsvideos
 

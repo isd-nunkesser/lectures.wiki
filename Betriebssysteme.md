@@ -1,6 +1,18 @@
-# Allgemeine Informationen
+# Organisatorisches
 
-# Lehrbuch
+## Modulzugehörigkeit
+
+- ISD FPO 2013: Moderne Computersysteme I
+- ISD FPO 2018: Betriebssysteme und Netzwerke
+- ETR FPO 2016: Studienschwerpunkt IIIb: Energieinformatik
+
+## Prüfungsform
+
+- Klausur im Prüfungszeitraum
+- Zusammen mit Netzwerke
+- Anteil 1 Stunde
+
+## Lehrbuch
 
 Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/2021 den Vorlesungsstoff stärker auf das Buch [Betriebssysteme kompakt](https://link.springer.com/book/10.1007%2F978-3-662-61411-2) von Christian Baun abgestimmt (aus dem HSHL-Netz kostenlos herunterladbar).
 

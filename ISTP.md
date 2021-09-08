@@ -1,4 +1,20 @@
-# Allgemeine Informationen
+# Organisatorisches
+
+## Modulzugehörigkeit
+
+- ISD FPO 2013: Studienschwerpunkt III: Mobile Computing
+- ISD FPO 2018: Ausgewählte Anwendungen und Praxisfelder
+
+## Prüfungsform
+
+
+Präsentation zu einem ausgewählten Thema (45 Minuten inklusive Fragen/Diskussion)
+
+- Basierend auf z.B. Fallstudien von echten Projekten oder
+- Basierend auf einer wissenschaftlichen Publikation
+- Bei Durchführung als Onlineveranstaltung
+    + Präsentation als Screen Recording
+    + Freie Terminwahl
 
 # Vorlesungsvideos
 

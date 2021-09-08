@@ -1,4 +1,17 @@
-# Allgemeine Informationen
+# Organisatorisches
+
+## Modulzugehörigkeit
+
+- ISD FPO 2013: Studienschwerpunkt III: Mobile Computing
+- ISD FPO 2018: Ausgewählte Anwendungen und Praxisfelder
+
+## Prüfungsform
+
+- Abgabe und Präsentation eines Design Thinking Projekts
+- Bei Durchführung als Onlineveranstaltung
+    + Präsentation als Screen Recording
+    + Freie Terminwahl
+
 
 # Vorlesungsvideos
 

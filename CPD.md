@@ -1,4 +1,20 @@
-# Allgemeine Informationen
+# Organisatorisches
+
+## Modulzugehörigkeit
+
+- FPO 2013: Studienschwerpunkt III: Mobile Computing
+- FPO 2018: Studienschwerpunkt III: Mobile Computing
+
+## Lehrbuch
+
+[https://github.com/RobinNunkesser/mobile-book/wiki](https://github.com/RobinNunkesser/mobile-book/wiki)
+
+## Prüfungsform
+
+- Abgabe eines Projekt(artefakt)s bis zum Beginn der Prüfungsphase
+    + Vorlesungsinhalt: Xamarin, MAUI oder Flutter
+    + Auf Anfrage andere Frameworks möglich 
+- Teams bis 3 Personen möglich 
 
 # Vorlesungsvideos
 
