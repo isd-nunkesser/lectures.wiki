@@ -13,6 +13,8 @@
 #### 6. Semester
 [iOS Development](iOSDevelopment)
 #### 7. Semester
+[Advanced App Development](AAD)
+
 [Cross-Platform Development](CPD)
 
 [Intelligent Systems in Theory and Practice](ISTP)

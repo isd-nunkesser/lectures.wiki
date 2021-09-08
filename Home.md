@@ -22,6 +22,7 @@
 
 ## 7. Semester
 
+- [Advanced App Development](AAD)
 - [Cross-Platform Development](CPD)
 - [Intelligent Systems in Theory and Practice](ISTP)
 - [IT Consulting](ITConsulting)
