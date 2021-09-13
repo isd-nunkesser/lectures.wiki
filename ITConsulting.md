@@ -7,10 +7,15 @@
 
 ## Prüfungsform
 
-- Abgabe und Präsentation eines Design Thinking Projekts
-- Bei Durchführung als Onlineveranstaltung
-    + Präsentation als Screen Recording
-    + Freie Terminwahl
+Wie lässt sich Beratung überhaupt prüfen? Im Vergleich zu Softwareentwicklungsprojekten bieten Beratungsprojekte oft heterogenere Lösungsoptionen. In diesem Setting gelten Kreativitätstechniken, die auf Phasen von divergentem und konvergentem Denken setzen als hilfreich. Bekannt sind hier vor allem [Design Thinking](https://designthinking.ideo.com), [Design Sprints](https://designsprintkit.withgoogle.com) und [d.School](https://dschool.stanford.edu).
+
+Für die Prüfung sollten Teams gebildet werden. Bestandteil der Prüfung sind:
+
+- Identifizieren eines Problems, dass durch ein neuartiges Produkts oder eine neuartige Dienstleistung angegangen werden kann
+- Entwicklung von Lösungsoptionen mittels Kreativitätstechniken
+- Präsentation von Problem und Prototyp für die Problemlösung
+
+Als Prüfungsleistung geben sie eine Dokumentation des Prozesses und eine Präsentation ab (bei Onlineveranstaltung Screen Recording und Freie Terminwahl). Die Form der Durchführung und Dokumentation können sie selbst bestimmen. In der Vorlesung werde ich eine sehr strukturierte Variante vorschlagen ([Designer's Workbook](https://page.ideo.com/design-thinking-edu-toolkit)).
 
 
 # Vorlesungsvideos
