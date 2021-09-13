@@ -11,11 +11,11 @@ Wie lässt sich Beratung überhaupt prüfen? Im Vergleich zu Softwareentwicklung
 
 Für die Prüfung sollten Teams gebildet werden. Bestandteil der Prüfung sind:
 
-- Identifizieren eines Problems, dass durch ein neuartiges Produkts oder eine neuartige Dienstleistung angegangen werden kann
+- Identifizieren eines Problems, das durch ein neuartiges Produkt oder eine neuartige Dienstleistung angegangen werden kann
 - Entwicklung von Lösungsoptionen mittels Kreativitätstechniken
 - Präsentation von Problem und Prototyp für die Problemlösung
 
-Als Prüfungsleistung geben sie eine Dokumentation des Prozesses und eine Präsentation ab (bei Onlineveranstaltung Screen Recording und Freie Terminwahl). Die Form der Durchführung und Dokumentation können sie selbst bestimmen. In der Vorlesung werde ich eine sehr strukturierte Variante vorschlagen ([Designer's Workbook](https://page.ideo.com/design-thinking-edu-toolkit)).
+Als Prüfungsleistung geben sie eine Dokumentation des Prozesses und eine Präsentation ab (bei Onlineveranstaltung Screen Recording und Freie Terminwahl). Die Form der Durchführung und Dokumentation können sie selbst bestimmen. In der Vorlesung werde ich eine sehr strukturierte Variante vorschlagen ([Designer's Workbook](https://page.ideo.com/design-thinking-edu-toolkit)). Eine Möglichkeit den Prozess zu dokumentieren ist ein Wiki. Ein entsprechendes Repository können sie wie gewohnt über ein [GitHub Assignment](https://classroom.github.com/g/RJeoZ_-e) bekommen.
 
 
 # Vorlesungsvideos
