@@ -25,10 +25,10 @@ Weiterhin finden Sie auch noch die Videos des Wintersemesters 2020/2021.
 
 ## Wintersemester 2021/2022
 
-Video | Terminliche Zuordnung 
---- | --- 
-[Begrüßung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a1c55844-8b49-4774-8a0a-ad9d00e775ac) | 22.09.2021
-
+Video | Terminliche Zuordnung | Erstellt von 
+----- | --------------------- | ------------
+[Begrüßung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a1c55844-8b49-4774-8a0a-ad9d00e775ac) | 22.09.2021 | Robin Nunkesser
+[Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=78bddbac-58d5-48e1-a546-ad9d00fa5d0d) | 22.09.2021 | Robin Nunkesser
 
 ## Wintersemester 2020/2021
 
