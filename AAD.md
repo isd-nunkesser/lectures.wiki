@@ -15,7 +15,7 @@
 
 ## Literatur 
 
-Enough Software GmbH & Co.KG. [Mobile Developer's Guide To The Galaxy](https://www.open-xchange.com/resources/mobile-developers-guide-to-the-galaxy/). 
+[Mobile Developer's Guide To The Galaxy](https://www.open-xchange.com/resources/mobile-developers-guide-to-the-galaxy/). 
 
 
 # Vorlesungsvideos

@@ -15,6 +15,7 @@
     + Vorlesungsinhalt: Xamarin, MAUI oder Flutter
     + Auf Anfrage andere Frameworks möglich 
 - Teams bis 3 Personen möglich 
+- [GitHub](https://classroom.github.com/g/38IJD23_)
 
 # Vorlesungsvideos
 
