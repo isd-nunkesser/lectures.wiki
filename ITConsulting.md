@@ -9,6 +9,8 @@
 
 Wie lässt sich Beratung überhaupt prüfen? Im Vergleich zu Softwareentwicklungsprojekten bieten Beratungsprojekte oft heterogenere Lösungsoptionen. In diesem Setting gelten Kreativitätstechniken, die auf Phasen von divergentem und konvergentem Denken setzen als hilfreich. Bekannt sind hier vor allem [Design Thinking](https://designthinking.ideo.com), [Design Sprints](https://designsprintkit.withgoogle.com) und [d.School](https://dschool.stanford.edu).
 
+![Test](./images/DT-2-Converge_diverge.svg)
+
 Für die Prüfung sollten Teams gebildet werden. Bestandteil der Prüfung sind:
 
 - Identifizieren eines Problems, das durch ein neuartiges Produkt oder eine neuartige Dienstleistung angegangen werden kann
