@@ -9,7 +9,7 @@
 
 Wie lässt sich Beratung überhaupt prüfen? Im Vergleich zu Softwareentwicklungsprojekten bieten Beratungsprojekte oft heterogenere Lösungsoptionen. In diesem Setting gelten Kreativitätstechniken, die auf Phasen von divergentem und konvergentem Denken setzen als hilfreich. Bekannt sind hier vor allem [Design Thinking](https://designthinking.ideo.com), [Design Sprints](https://designsprintkit.withgoogle.com) und [d.School](https://dschool.stanford.edu).
 
-![Test](./images/DT-2-Converge_diverge.svg)
+![](./images/DT-2-Converge_diverge.svg)
 
 Für die Prüfung sollten Teams gebildet werden. Bestandteil der Prüfung sind:
 
@@ -17,7 +17,7 @@ Für die Prüfung sollten Teams gebildet werden. Bestandteil der Prüfung sind:
 - Entwicklung von Lösungsoptionen mittels Kreativitätstechniken
 - Präsentation von Problem und Prototyp für die Problemlösung
 
-Als Prüfungsleistung geben sie eine Dokumentation des Prozesses und eine Präsentation ab (bei Onlineveranstaltung Screen Recording und Freie Terminwahl). Die Form der Durchführung und Dokumentation können sie selbst bestimmen. In der Vorlesung werde ich eine sehr strukturierte Variante vorschlagen ([Designer's Workbook](https://page.ideo.com/design-thinking-edu-toolkit)). Eine Möglichkeit den Prozess zu dokumentieren ist ein Wiki. Ein entsprechendes Repository können sie wie gewohnt über ein [GitHub Assignment](https://classroom.github.com/g/RJeoZ_-e) bekommen.
+Als Prüfungsleistung geben sie eine Dokumentation des Prozesses und eine Präsentation ab (bei Onlineveranstaltung Screen Recording und freie Terminwahl). Die Form der Durchführung und Dokumentation können sie selbst bestimmen. In der Vorlesung werde ich eine sehr strukturierte Variante vorschlagen ([Designer's Workbook](https://page.ideo.com/design-thinking-edu-toolkit)). Eine Möglichkeit den Prozess zu dokumentieren ist ein Wiki. Ein entsprechendes Repository können sie wie gewohnt über ein [GitHub Assignment](https://classroom.github.com/g/RJeoZ_-e) bekommen.
 
 
 # Vorlesungsvideos
