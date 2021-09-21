@@ -27,10 +27,11 @@ Weiterhin finden Sie auch noch die Videos des Wintersemesters 2020/2021.
 
 ## Wintersemester 2021/2022
 
-Video | Terminliche Zuordnung 
---- | --- 
-[Begrüßung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a1c55844-8b49-4774-8a0a-ad9d00e775ac) | 22.09.2021
-[Prüfungsform](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=19528334-fe96-4f7c-af4a-ada4008caad7) | 22.09.2021
+Video | Terminliche Zuordnung | Erstellt von
+----- | --------------------- | ------------
+[Begrüßung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a1c55844-8b49-4774-8a0a-ad9d00e775ac) | 22.09.2021 | Robin Nunkesser
+[Prüfungsform](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=19528334-fe96-4f7c-af4a-ada4008caad7) | 22.09.2021 | Robin Nunkesser
+[Design Thinking](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=29c85562-c2bb-4f87-935a-ac3d00968401) | 22.09.2021 | Robin Nunkesser
 
 ## Wintersemester 2020/2021
 
