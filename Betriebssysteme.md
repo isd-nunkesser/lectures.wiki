@@ -16,6 +16,13 @@
 
 Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/2021 den Vorlesungsstoff stärker auf das Buch [Betriebssysteme kompakt](https://link.springer.com/book/10.1007%2F978-3-662-61411-2) von Christian Baun abgestimmt (aus dem HSHL-Netz kostenlos herunterladbar).
 
+# Globalübungen
+
+Übung | Lösung
+----- | ------
+[Grundlagen](./artifacts/os/BS01Grundlagen.pdf) | [Grundlagen - Lösung](./artifacts/os/BS01Grundlagen_Loesung.pdf)
+[Speicherverwaltung](./artifacts/os/BS02Speicherverwaltung.pdf) | [Speicherverwaltung - Lösung](./artifacts/os/BS02Speicherverwaltung_Loesung.pdf)
+
 # Vorlesungsvideos
 
 Im Folgenden finden Sie Links zu den ungeschnittenen Vorlesungsvideos des Wintersemesters 2021/2022. Weiterhin finden Sie auch noch die geschnittenen Videos des Wintersemesters 2020/2021. Aller Voraussicht nach werde ich daran nur minimale Änderungen vornehmen, daher können diese alterntativ genutzt werden. 
