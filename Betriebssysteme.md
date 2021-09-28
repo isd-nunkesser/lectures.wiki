@@ -22,6 +22,7 @@ Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/202
 ----- | ------
 [Grundlagen](./artifacts/os/BS01Grundlagen.pdf) | [Grundlagen - Lösung](./artifacts/os/BS01Grundlagen_Loesung.pdf)
 [Speicherverwaltung](./artifacts/os/BS02Speicherverwaltung.pdf) | [Speicherverwaltung - Lösung](./artifacts/os/BS02Speicherverwaltung_Loesung.pdf)
+[Dateisysteme](./artifacts/os/BS03Dateisysteme.pdf) | [Dateisysteme - Lösung](./artifacts/os/BS03Dateisysteme_Loesung.pdf)
 
 # Vorlesungsvideos
 
