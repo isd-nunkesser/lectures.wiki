@@ -30,3 +30,7 @@
 # Informationen zum Praktikum
 
 - [Unternehmensvorstellungen](Unternehmensvorstellungen)
+
+# Themen für Projekt- oder Bachelorarbeiten
+
+- [ISD Companion App](ISDCompanion)

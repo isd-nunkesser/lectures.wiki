@@ -1,0 +1,3 @@
+# Beschreibung
+
+Zum Wintersemester 2021 / 2022 habe ich die ISD Companion App ([App Store](https://apps.apple.com/app/id1457002064), [Google Play](https://play.google.com/store/apps/details?id=de.hshl.isd.isdcompanion), [Source Code](https://github.com/RobinNunkesser/isd-companion)) auf Xamarin Forms umgestellt. Einige Teile wie der Stundenplan haben dabei noch nicht den Funktionsumfang der Vorgängerapps, andere Teile wie der Übungsbereich bieten enormes Potential weiterentwickelt zu werden. Dies könnte im Rahmen einer Projekt- oder Bachelorarbeit bearbeitet werden.
