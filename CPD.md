@@ -32,6 +32,9 @@ Video | Terminliche Zuordnung
 [Grundlagen - Xamarin - Basic Interaction](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8b0d11ce-180c-4dbb-94b6-adb000ab1c0e) | 06.10.2021
 [Grundlagen - Xamarin - Controls Reference](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=cc624759-97fa-4b64-9e70-adb000ab1c10) | 06.10.2021
 [Grundlagen - Xamarin - Basic Navigation](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=bfe4ea5f-8987-4316-9278-adb000ab1c15) | 06.10.2021
+[Grundlagen - Xamarin - MVVM](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a020a986-fcfd-48d3-9dd1-adb700aef8bd) | 06.10.2021
+[Quiz - Aufgabenstellung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=728b605b-1e8b-416a-bbbe-ac4d00e03b4b) | 13.10.2021
+[Quiz - Xamarin Beispielimplementierung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c72d0139-bf96-49be-8be3-adb700aef8bd) | 13.10.2021
 
 ## Wintersemester 2020/2021
 

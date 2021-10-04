@@ -27,6 +27,8 @@ Video | Terminliche Zuordnung | Erstellt von
 ----- | --------------------- | ------------
 [Begrüßung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a1c55844-8b49-4774-8a0a-ad9d00e775ac) | 22.09.2021 | Robin Nunkesser
 [Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=04fbabce-8df7-4a57-a8da-ada20089ec86) | 22.09.2021 | Robin Nunkesser
+[IoT - Foundations and Vision](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=48601da2-8686-4057-9aad-ac6b00a9243f) | 29.09.2021 | Robin Nunkesser
+[Node-RED und IBM Watson IoT](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=efaf9068-3e2b-487f-ba07-adb7009a41ed) | 06.10.2021 | Robin Nunkesser
 
 ## Wintersemester 2020/2021
 
