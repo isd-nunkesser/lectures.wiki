@@ -34,6 +34,8 @@ Video | Terminliche Zuordnung | Erstellt von
 [Design Thinking](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=29c85562-c2bb-4f87-935a-ac3d00968401) | 22.09.2021 | Robin Nunkesser
 [Designers Workbook](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d90d0b38-e48d-4499-8b55-ac3e00a734db) | 29.09.2021 | Robin Nunkesser
 [Planungs- und Kreativitätstechniken](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e82c50bd-ea25-46d2-a067-ac4b008b3841) | 29.09.2021 | Robin Nunkesser
+[Beratung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4322dd0f-376b-4e58-82f9-ac5c00b08d6e) | 06.10.2021 | Robin Nunkesser
+[Beratungswerkzeuge](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ec75eb20-eb16-47e6-8ac6-ac6400f5a68c) | 13.10.2021 & 20.10.2021 | Robin Nunkesser
 
 ## Wintersemester 2020/2021
 
