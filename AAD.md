@@ -31,6 +31,17 @@ Video | Terminliche Zuordnung | Erstellt von
 [Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=78bddbac-58d5-48e1-a546-ad9d00fa5d0d) | 22.09.2021 | Robin Nunkesser
 [React-native API Tutorial](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4c7001a7-0525-4ab4-b73d-adbb0130f5d2) | 13.10.2021 | Eric Epp  
 
+### Geplante Themen
+
+Thema | Wird erstellt von 
+----- | -----------------
+App Programmierung für HarmonyOS | Nora Fletschinger
+BuildBox "Create 3D & 2D videos games without coding" | Colin Kühn
+Paypal Bezahlvorgang mit Webhooks in einer Restful Api | Michael Krysmalski
+Angular Web-App mit Angular Material und .NET GraphQL-Server | Youssef Hassan
+So migrieren Sie mit Nativescript eine Web-App zu einer mobilen App | Michael Zapa Fongang
+
+
 ## Wintersemester 2020/2021
 
 Video | Erstellt von
