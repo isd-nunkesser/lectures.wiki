@@ -36,6 +36,8 @@ Video | Terminliche Zuordnung | Erstellt von
 [Planungs- und Kreativitätstechniken](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e82c50bd-ea25-46d2-a067-ac4b008b3841) | 29.09.2021 | Robin Nunkesser
 [Beratung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4322dd0f-376b-4e58-82f9-ac5c00b08d6e) | 06.10.2021 | Robin Nunkesser
 [Beratungswerkzeuge](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ec75eb20-eb16-47e6-8ac6-ac6400f5a68c) | 13.10.2021 & 20.10.2021 | Robin Nunkesser
+[Beratungswerkzeuge - BPMN](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1a5d4200-652e-4931-bfbd-ac6800a9f39f) | 20.10.2021 | Robin Nunkesser
+[Beratungsfeld IT - BI und Social Media](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ca75b25a-817a-43da-a12b-ac7200983d39) | 27.10.2021 | Robin Nunkesser
 
 ## Wintersemester 2020/2021
 

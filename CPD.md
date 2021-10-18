@@ -35,6 +35,8 @@ Video | Terminliche Zuordnung
 [Grundlagen - Xamarin - MVVM](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a020a986-fcfd-48d3-9dd1-adb700aef8bd) | 06.10.2021
 [Quiz - Aufgabenstellung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=728b605b-1e8b-416a-bbbe-ac4d00e03b4b) | 13.10.2021
 [Quiz - Xamarin Beispielimplementierung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c72d0139-bf96-49be-8be3-adb700aef8bd) | 13.10.2021
+[Rezepte - Xamarin - Shell](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7abf9fe9-3250-4a63-84cb-adc4016f2ba7) | 20.10.2021
+[Rezepte - Xamarin - Asynchronität](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1836cdc4-1d2a-4b82-831d-adc4016f2ba9) | 20.10.2021
 
 ## Wintersemester 2020/2021
 
