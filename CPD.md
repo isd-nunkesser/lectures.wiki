@@ -37,6 +37,9 @@ Video | Terminliche Zuordnung
 [Quiz - Xamarin Beispielimplementierung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c72d0139-bf96-49be-8be3-adb700aef8bd) | 13.10.2021
 [Rezepte - Xamarin - Shell](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7abf9fe9-3250-4a63-84cb-adc4016f2ba7) | 20.10.2021
 [Rezepte - Xamarin - Asynchronität](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1836cdc4-1d2a-4b82-831d-adc4016f2ba9) | 20.10.2021
+[Rezepte - Xamarin - Listen / Tabellen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=28cf98b5-8b5b-4701-af53-adc500b67f51) | 27.10.2021
+[Explicit Architecture](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=257d8938-711d-46e7-9119-ac3d00d493cc) | 03.11.2021
+
 
 ## Wintersemester 2020/2021
 
