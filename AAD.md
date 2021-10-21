@@ -40,6 +40,7 @@ BuildBox "Create 3D & 2D videos games without coding" | Colin Kühn
 Paypal Bezahlvorgang mit Webhooks in einer Restful Api | Michael Krysmalski
 Angular Web-App mit Angular Material und .NET GraphQL-Server | Youssef Hassan
 So migrieren Sie mit Nativescript eine Web-App zu einer mobilen App | Michael Zapa Fongang
+Erstellen/Programmieren von Skills für Alexa | Kai Hennlein
 
 
 ## Wintersemester 2020/2021
