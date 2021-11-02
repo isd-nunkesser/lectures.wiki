@@ -23,6 +23,9 @@ Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/202
 [Grundlagen](./artifacts/os/BS01Grundlagen.pdf) | [Grundlagen - Lösung](./artifacts/os/BS01Grundlagen_Loesung.pdf)
 [Speicherverwaltung](./artifacts/os/BS02Speicherverwaltung.pdf) | [Speicherverwaltung - Lösung](./artifacts/os/BS02Speicherverwaltung_Loesung.pdf)
 [Dateisysteme](./artifacts/os/BS03Dateisysteme.pdf) | [Dateisysteme - Lösung](./artifacts/os/BS03Dateisysteme_Loesung.pdf)
+[Prozessverwaltung](./artifacts/os/BS04Prozessverwaltung.pdf) | [Prozessverwaltung - Lösung](./artifacts/os/BS04Prozessverwaltung_Loesung.pdf)
+[Interprozesskommunikation](./artifacts/os/BS05Interprozesskommunikation.pdf) | [Interprozesskommunikation - Lösung](./artifacts/os/BS05Interprozesskommunikation_Loesung.pdf)
+[Virtualisierung](./artifacts/os/BS06Virtualisierung.pdf) | [Virtualisierung - Lösung](./artifacts/os/BS06Virtualisierung_Loesung.pdf)
 
 # Vorlesungsvideos
 

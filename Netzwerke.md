@@ -23,6 +23,9 @@ Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/202
 [Grundlagen](./artifacts/cn/CN01Grundlagen.pdf) | [Grundlagen - Lösung](./artifacts/cn/CN01Grundlagen_Loesung.pdf)
 [Bitübertragungsschicht](./artifacts/cn/CN02Bituebertragungsschicht.pdf) | [Bitübertragungsschicht - Lösung](./artifacts/cn/CN02Bituebertragungsschicht_Loesung.pdf)
 [Sicherungsschicht](./artifacts/cn/CN03Sicherungsschicht.pdf) | [Sicherungsschicht - Lösung](./artifacts/cn/CN03Sicherungsschicht_Loesung.pdf)
+[Vermittlungsschicht](./artifacts/cn/CN04Vermittlungsschicht.pdf) | [Vermittlungsschicht - Lösung](./artifacts/cn/CN04Vermittlungsschicht_Loesung.pdf)
+[Transportschicht](./artifacts/cn/CN05Transportschicht.pdf) | [Transportschicht - Lösung](./artifacts/cn/CN05Transportschicht_Loesung.pdf)
+[Anwendungsschicht](./artifacts/cn/CN06Anwendungsschicht.pdf) | [Anwendungsschicht - Lösung](./artifacts/cn/CN06Anwendungsschicht_Loesung.pdf)
 
 
 # Vorlesungsvideos
