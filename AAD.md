@@ -30,6 +30,7 @@ Video | Terminliche Zuordnung | Erstellt von
 [Begrüßung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a1c55844-8b49-4774-8a0a-ad9d00e775ac) | 22.09.2021 | Robin Nunkesser
 [Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=78bddbac-58d5-48e1-a546-ad9d00fa5d0d) | 22.09.2021 | Robin Nunkesser
 [React-native API Tutorial](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4c7001a7-0525-4ab4-b73d-adbb0130f5d2) | 13.10.2021 | Eric Epp  
+Angular Web-App mit Angular Material und .NET GraphQL-Server [Teil 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=9867e9c3-27ea-4adc-a3db-add400c4360a) [Teil 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e87b7f73-3675-4b8e-a0a5-add400c43602) | 03.11.2021 | Youssef Hassan 
 
 ### Geplante Themen
 
@@ -38,7 +39,6 @@ Thema | Wird erstellt von
 App Programmierung für HarmonyOS | Nora Fletschinger
 BuildBox "Create 3D & 2D videos games without coding" | Colin Kühn
 Paypal Bezahlvorgang mit Webhooks in einer Restful Api | Michael Krysmalski
-Angular Web-App mit Angular Material und .NET GraphQL-Server | Youssef Hassan
 So migrieren Sie mit Nativescript eine Web-App zu einer mobilen App | Michael Zapa Fongang
 Erstellen/Programmieren von Skills für Alexa | Kai Hennlein
 
