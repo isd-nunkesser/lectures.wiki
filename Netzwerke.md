@@ -42,7 +42,7 @@ Video | Terminliche Zuordnung
 [Vorlesung 4 (Aufnahme unvollständig)](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=98be37c8-8388-49c3-892a-adc700abeb14) | 20.10.2021
 [Sicherungsschicht](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4fae3070-5c71-4aef-b40e-ac59008f4d98) | 20.10.2021
 [Vorlesung 5](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=9ad66d2a-649c-465b-b1e2-adce00d97ef2) | 27.10.2021
-
+[Vorlesung 6](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a699851c-2811-4019-a6a1-add500dc229b) | 03.11.2021
 
 ## Wintersemester 2020/2021
 
