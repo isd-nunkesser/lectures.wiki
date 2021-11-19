@@ -23,7 +23,7 @@ Hier ein paar ausgewählte konkrete Verbesserungsmöglichkeiten:
 
 - Grafische Anzeige der Graphen. Mögliche Lösungen:
     + Finden eines passenden nugets
-    + Integration der Graphviz-Bibliothek (In C geschrieben (Dokumentation)[https://www.graphviz.org/pdf/libguide.pdf]; Einen Ansatz für die Integration von C Code gibt es (hier)[https://kerry.lothrop.de/c-libraries/#:~:text=However%2C%20it%20is%20entirely%20possible%20to%20call%20C,call%20to%20compile%20it%20for%20iOS%20and%20Android.])
+    + Integration der Graphviz-Bibliothek (In C geschrieben [Dokumentation](https://www.graphviz.org/pdf/libguide.pdf); Einen Ansatz für die Integration von C Code gibt es [hier](https://kerry.lothrop.de/c-libraries/#:~:text=However%2C%20it%20is%20entirely%20possible%20to%20call%20C,call%20to%20compile%20it%20for%20iOS%20and%20Android))
     + Aufbau eines Graphviz-Servers
 
 ### Quiz
