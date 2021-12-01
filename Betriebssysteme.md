@@ -26,6 +26,7 @@ Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/202
 [Prozessverwaltung](./artifacts/os/BS04Prozessverwaltung.pdf) | [Prozessverwaltung - Lösung](./artifacts/os/BS04Prozessverwaltung_Loesung.pdf)
 [Interprozesskommunikation](./artifacts/os/BS05Interprozesskommunikation.pdf) | [Interprozesskommunikation - Lösung](./artifacts/os/BS05Interprozesskommunikation_Loesung.pdf)
 [Virtualisierung](./artifacts/os/BS06Virtualisierung.pdf) | [Virtualisierung - Lösung](./artifacts/os/BS06Virtualisierung_Loesung.pdf)
+[Probeklausur](./artifacts/os/BS07Probeklausur.pdf) | [Probeklausur - Lösung](./artifacts/os/BS07Probeklausur_Loesung.pdf)
 
 # Vorlesungsvideos
 
@@ -43,6 +44,8 @@ Video | Terminliche Zuordnung
 [Vorlesung 6](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=583ce7c0-f78b-49dd-8ea7-add500e877de) | 03.11.2021
 [Vorlesung 7](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=cc365fdf-75d9-4edb-bf0b-ade300ddd8c6) | 17.11.2021
 [Vorlesung 8](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=55a1944b-387f-4baa-8ab9-adea01135267) | 24.11.2021
+[Vorlesung 9](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=32faf6c8-e25e-473b-af94-adf1009e0ebd) | 01.12.2021
+
 
 ## Wintersemester 2020/2021
 

@@ -26,6 +26,7 @@ Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/202
 [Vermittlungsschicht](./artifacts/cn/CN04Vermittlungsschicht.pdf) | [Vermittlungsschicht - Lösung](./artifacts/cn/CN04Vermittlungsschicht_Loesung.pdf)
 [Transportschicht](./artifacts/cn/CN05Transportschicht.pdf) | [Transportschicht - Lösung](./artifacts/cn/CN05Transportschicht_Loesung.pdf)
 [Anwendungsschicht](./artifacts/cn/CN06Anwendungsschicht.pdf) | [Anwendungsschicht - Lösung](./artifacts/cn/CN06Anwendungsschicht_Loesung.pdf)
+[Probeklausur](./artifacts/cn/CN07Probeklausur.pdf) | [Anwendungsschicht - Lösung](./artifacts/cn/CN07Probeklausur_Loesung.pdf)
 
 
 # Vorlesungsvideos
@@ -45,6 +46,7 @@ Video | Terminliche Zuordnung
 [Vorlesung 6](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a699851c-2811-4019-a6a1-add500dc229b) | 03.11.2021
 [Vorlesung 7](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=edfad2c8-cccb-4fc0-a600-ade300e608aa) | 17.11.2021
 [Vorlesung 8](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ea9986c0-6230-4000-ab7b-adea00efe646) | 24.11.2021
+[Vorlesung 9](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=83228736-6ebc-4990-9728-adf1009e8f14) | 01.12.2021
 
 ## Wintersemester 2020/2021
 
