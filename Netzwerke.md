@@ -26,7 +26,7 @@ Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/202
 [Vermittlungsschicht](./artifacts/cn/CN04Vermittlungsschicht.pdf) | [Vermittlungsschicht - Lösung](./artifacts/cn/CN04Vermittlungsschicht_Loesung.pdf)
 [Transportschicht](./artifacts/cn/CN05Transportschicht.pdf) | [Transportschicht - Lösung](./artifacts/cn/CN05Transportschicht_Loesung.pdf)
 [Anwendungsschicht](./artifacts/cn/CN06Anwendungsschicht.pdf) | [Anwendungsschicht - Lösung](./artifacts/cn/CN06Anwendungsschicht_Loesung.pdf)
-[Probeklausur](./artifacts/cn/CN07Probeklausur.pdf) | [Anwendungsschicht - Lösung](./artifacts/cn/CN07Probeklausur_Loesung.pdf)
+[Probeklausur](./artifacts/cn/CN07Probeklausur.pdf) | [Probeklausur - Lösung](./artifacts/cn/CN07Probeklausur_Loesung.pdf)
 
 
 # Vorlesungsvideos
