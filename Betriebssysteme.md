@@ -27,6 +27,7 @@ Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/202
 [Interprozesskommunikation](./artifacts/os/BS05Interprozesskommunikation.pdf) | [Interprozesskommunikation - Lösung](./artifacts/os/BS05Interprozesskommunikation_Loesung.pdf)
 [Virtualisierung](./artifacts/os/BS06Virtualisierung.pdf) | [Virtualisierung - Lösung](./artifacts/os/BS06Virtualisierung_Loesung.pdf)
 [Probeklausur](./artifacts/os/BS07Probeklausur.pdf) | [Probeklausur - Lösung](./artifacts/os/BS07Probeklausur_Loesung.pdf)
+[Zweite Probeklausur](./artifacts/os/BS07Probeklausur02.pdf) | [Zweite Probeklausur - Lösung](./artifacts/os/BS07Probeklausur02_Loesung.pdf)
 
 # Vorlesungsvideos
 
