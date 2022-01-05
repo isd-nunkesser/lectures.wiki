@@ -38,6 +38,7 @@ Video | Terminliche Zuordnung | Erstellt von
 [Beratungswerkzeuge](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ec75eb20-eb16-47e6-8ac6-ac6400f5a68c) | 13.10.2021 & 20.10.2021 | Robin Nunkesser
 [Beratungswerkzeuge - BPMN](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1a5d4200-652e-4931-bfbd-ac6800a9f39f) | 20.10.2021 | Robin Nunkesser
 [Beratungsfeld IT - BI und Social Media](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ca75b25a-817a-43da-a12b-ac7200983d39) | 27.10.2021 | Robin Nunkesser
+[App für Prospekte](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e2cfd6cc-1e63-45f5-be37-ae1300c46cf2) | | Marcel Felix, Alexander Strauch
 
 ## Wintersemester 2020/2021
 
