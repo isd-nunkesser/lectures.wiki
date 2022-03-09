@@ -14,6 +14,8 @@
     + Android Development / Embedded Systems II (Code)		
 - [GitHub Assignment](https://classroom.github.com/a/9wwnETii)
 
+![](./images/timeline.svg)
+
 ## Lehrbuch
 
 [App Engineering](https://github.com/RobinNunkesser/mobile-book/wiki)

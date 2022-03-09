@@ -7,7 +7,7 @@
 
 ## Lehrbuch
 
-[https://github.com/RobinNunkesser/mobile-book/wiki](https://github.com/RobinNunkesser/mobile-book/wiki)
+[App Engineering](https://github.com/RobinNunkesser/mobile-book/wiki)
 
 ## Prüfungsform
 
