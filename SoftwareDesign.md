@@ -1,4 +1,22 @@
-# Allgemeine Informationen
+# Organisatorisches
+
+## Modulzugehörigkeit
+
+- ISD FPO 2013: Moderne Computersysteme II
+- ISD FPO 2018: Software Design
+- ETR FPO 2016: Studienschwerpunkt IIa: Energieinformatik
+
+## Prüfungsform
+
+- Abgabe eines Projekt(artefakt)s bis zum Beginn der Prüfungsphase
+- Teams bis 4 Personen möglich 
+- Vorlesungsübergreifendes Projekt
+    + Software Design (Wiki) 
+    + Android Development / Embedded Systems II (Code)		
+
+## Lehrbuch
+
+[App Engineering](https://github.com/RobinNunkesser/mobile-book/wiki)
 
 # Vorlesungsvideos
 

@@ -1,4 +1,21 @@
-# Allgemeine Informationen
+# Organisatorisches
+
+## Modulzugehörigkeit
+
+- FPO 2013: Studienschwerpunkt I: Mobile Computing
+- FPO 2018: Studienschwerpunkt I: Mobile Computing
+
+## Prüfungsform
+
+- Abgabe eines Projekt(artefakt)s bis zum Beginn der Prüfungsphase
+- Teams bis 4 Personen möglich 
+- Vorlesungsübergreifendes Projekt
+    + Software Design (Wiki) 
+    + Android Development / Embedded Systems II (Code)		
+
+## Lehrbuch
+
+[App Engineering](https://github.com/RobinNunkesser/mobile-book/wiki)
 
 # Vorlesungsvideos
 
