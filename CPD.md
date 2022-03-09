@@ -12,7 +12,7 @@
 ## Prüfungsform
 
 - Abgabe eines Projekt(artefakt)s bis zum Beginn der Prüfungsphase
-    + Vorlesungsinhalt: Xamarin, MAUI oder Flutter
+    + Vorlesungsinhalt: .NET MAUI oder Flutter
     + Auf Anfrage andere Frameworks möglich 
 - Teams bis 3 Personen möglich 
 - [GitHub Assignment](https://classroom.github.com/g/38IJD23_)

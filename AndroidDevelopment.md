@@ -12,6 +12,7 @@
 - Vorlesungsübergreifendes Projekt
     + Software Design (Wiki) 
     + Android Development / Embedded Systems II (Code)		
+- [GitHub Assignment](https://classroom.github.com/a/9wwnETii)
 
 ## Lehrbuch
 
