@@ -14,6 +14,14 @@
     + Android Development / Embedded Systems II (Code)		
 - [GitHub Assignment](https://classroom.github.com/a/9wwnETii)
 
+### Prüfungsvariante
+
+Ab 2023 wird diese Vorlesung sich stärker auf UI fokussieren. Wer jetzt schon einen stärkeren Fokus auf UI legen möchte, kann das gerne tun. Eine Möglichkeit dazu sind Apps, die vor allem dem Abrufen und Darstellen von Daten dienen. Dazu könnten sie beispielsweise
+
+1. Interessante APIs ohne Authentifizierung unter [Public APIs](https://github.com/public-apis/public-apis) heraussuchen
+2. Mögliche Kandidaten mit mir besprechen
+3. Ein Projekt auf Basis einer fertigen API-Anbindung / eines Mocks umsetzen. Je nach Teamgröße wäre dafür ein Teammitglied zuständig, alternativ würde ich dies bereitstellen.
+
 ![](./images/timeline.svg)
 
 ## Lehrbuch
