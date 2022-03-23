@@ -30,7 +30,14 @@ Ab 2023 wird diese Vorlesung sich stärker auf UI fokussieren. Wer jetzt schon e
 
 # Vorlesungsvideos
 
-Im Folgenden finden Sie Links zu den Vorlesungsvideos und eine ungefähre zeitliche Zuordnung auf den Semesterverlauf. 
+Im Folgenden finden Sie Links zu den ungeschnittenen Vorlesungsvideos des Sommersemesters 2022. Weiterhin finden Sie auch noch die geschnittenen Videos des Sommersemesters 2021. Aller Voraussicht nach werde ich daran nur minimale Änderungen vornehmen, daher können diese alterntativ genutzt werden.
+
+## Sommersemester 2022
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5a37cb0c-4fd5-42b4-8ff2-ae610130f087) | 23.03.2022
+
 
 ## Sommersemester 2021 
 
