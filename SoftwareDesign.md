@@ -23,7 +23,14 @@
 
 # Vorlesungsvideos
 
-Im Folgenden finden Sie Links zu den Vorlesungsvideos und eine ungefähre zeitliche Zuordnung auf den Semesterverlauf. 
+Im Folgenden finden Sie Links zu den ungeschnittenen Vorlesungsvideos des Sommersemesters 2022. Weiterhin finden Sie auch noch die geschnittenen Videos des Sommersemesters 2021. Aller Voraussicht nach werde ich daran nur minimale Änderungen vornehmen, daher können diese alterntativ genutzt werden.
+
+## Sommersemester 2022
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1 - Teil 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=153b0df1-654e-4c7b-a7fd-ae6201339d99) | 24.03.2022
+[Vorlesung 1 - Teil 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ab5efdee-7662-4d4b-92e4-ae6201339d94) | 24.03.2022
 
 ## Sommersemester 2021 
 
