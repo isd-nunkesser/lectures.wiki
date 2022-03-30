@@ -37,7 +37,7 @@ Im Folgenden finden Sie Links zu den ungeschnittenen Vorlesungsvideos des Sommer
 Video | Terminliche Zuordnung 
 --- | --- 
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5a37cb0c-4fd5-42b4-8ff2-ae610130f087) | 23.03.2022
-
+[Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=69a23445-8dc6-40a7-a84a-ae6800f35e43) | 30.03.2022
 
 ## Sommersemester 2021 
 
