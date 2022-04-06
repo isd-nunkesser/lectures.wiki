@@ -38,6 +38,9 @@ Video | Terminliche Zuordnung
 --- | --- 
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5a37cb0c-4fd5-42b4-8ff2-ae610130f087) | 23.03.2022
 [Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=69a23445-8dc6-40a7-a84a-ae6800f35e43) | 30.03.2022
+[Grundlagen - Kotlin](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=49494015-0d89-4eca-9eca-ad0300a47f0b) | 06.04.2021 
+[Grundlagen - Hello World](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8b894e49-336b-49e4-9ca0-ad0a00d45fed) | 13.04.2021 
+[Grundlagen - Basic Interaction](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=073631c6-6a72-4f3d-a79c-ad0a00e340b4) | 13.04.2021 
 
 ## Sommersemester 2021 
 
