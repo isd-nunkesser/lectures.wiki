@@ -33,6 +33,9 @@ Video | Terminliche Zuordnung
 [Vorlesung 1 - Teil 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ab5efdee-7662-4d4b-92e4-ae6201339d94) | 24.03.2022
 [Ideenentwicklung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=47a33c85-d5ee-47bd-aaae-acfb00de0f83) | 31.03.2022 
 [Vorlesung 2 - Teil 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f00abb97-e891-40e6-87bf-ae690123bd2d) | 31.03.2022 
+[Vorlesung 3 - Teil 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=12734bfe-1a5b-4553-bb01-ae710068687c) | 07.04.2022 
+[Vorlesung 3 - Teil 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=efbc60ef-ad0c-473f-9315-ae710068687d) | 07.04.2022 
+[Unternehmensvorstellungen](Unternehmensvorstellungen) | 14.04.2022
 
 ## Sommersemester 2021 
 
