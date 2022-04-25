@@ -38,9 +38,12 @@ Video | Terminliche Zuordnung
 --- | --- 
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5a37cb0c-4fd5-42b4-8ff2-ae610130f087) | 23.03.2022
 [Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=69a23445-8dc6-40a7-a84a-ae6800f35e43) | 30.03.2022
-[Grundlagen - Kotlin](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=49494015-0d89-4eca-9eca-ad0300a47f0b) | 06.04.2021 
-[Grundlagen - Hello World](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8b894e49-336b-49e4-9ca0-ad0a00d45fed) | 13.04.2021 
-[Grundlagen - Basic Interaction](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=073631c6-6a72-4f3d-a79c-ad0a00e340b4) | 13.04.2021 
+[Grundlagen - Kotlin](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=49494015-0d89-4eca-9eca-ad0300a47f0b) | 06.04.2022
+[Grundlagen - Hello World](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8b894e49-336b-49e4-9ca0-ad0a00d45fed) | 13.04.2022
+[Grundlagen - Basic Interaction](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=073631c6-6a72-4f3d-a79c-ad0a00e340b4) | 13.04.2022
+[Grundlagen - MVX](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e2ad9f8b-6707-49a8-a89d-ad0a00f09a3b) | 25.04.2022
+[Grundlagen - Navigation](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b5a37b99-58a7-47c0-8d4c-ad0a00fa4cd2) | 25.04.2022
+[Grundlagen - Navigation Component](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1c61624f-ea29-4463-b5ec-ad1600a626ed) | 25.04.2022
 
 ## Sommersemester 2021 
 
