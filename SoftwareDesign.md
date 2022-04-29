@@ -36,6 +36,8 @@ Video | Terminliche Zuordnung
 [Vorlesung 3 - Teil 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=12734bfe-1a5b-4553-bb01-ae710068687c) | 07.04.2022 
 [Vorlesung 3 - Teil 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=efbc60ef-ad0c-473f-9315-ae710068687d) | 07.04.2022 
 [Unternehmensvorstellungen](Unternehmensvorstellungen) | 14.04.2022
+[Vorlesung 5 - Teil 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3e43cd98-bc0b-4bec-bc23-ae8600ca67e7) | 28.04.2022
+[Vorlesung 5 - Teil 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=fdf23aed-d392-4cfd-9075-ae8600ca67f3) | 28.04.2022
 
 ## Sommersemester 2021 
 
