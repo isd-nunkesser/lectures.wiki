@@ -44,6 +44,7 @@ Video | Terminliche Zuordnung
 [Grundlagen - MVX](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e2ad9f8b-6707-49a8-a89d-ad0a00f09a3b) | 25.04.2022
 [Grundlagen - Navigation](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b5a37b99-58a7-47c0-8d4c-ad0a00fa4cd2) | 25.04.2022
 [Grundlagen - Navigation Component](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1c61624f-ea29-4463-b5ec-ad1600a626ed) | 25.04.2022
+[Vorlesung 6](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=03a54d73-f8f1-466e-9c39-ae8900bc9a71) | 02.05.2022
 
 ## Sommersemester 2021 
 
