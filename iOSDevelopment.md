@@ -29,7 +29,7 @@ Video | Terminliche Zuordnung
 [Quiz - Aufgabenstellung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=fe6e3a84-ec95-4f12-8ac1-ad0a00b5657c) | 12.04.2022 
 [Quiz - Musterlösung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4f2e56c9-656c-4db5-8c58-ad0a00b5653d) | 12.04.2022 
 [Vorlesung 5](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8fd02c05-c213-4f03-a113-ae8300a760f6) | 26.04.2022
-
+[Vorlesung 6](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=638ef7aa-c90c-43b2-88a3-ae8a008f7e63) | 03.05.2022
 
 ## Sommersemester 2021 
 
