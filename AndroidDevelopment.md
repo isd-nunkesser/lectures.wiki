@@ -45,6 +45,10 @@ Video | Terminliche Zuordnung
 [Grundlagen - Navigation](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b5a37b99-58a7-47c0-8d4c-ad0a00fa4cd2) | 25.04.2022
 [Grundlagen - Navigation Component](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1c61624f-ea29-4463-b5ec-ad1600a626ed) | 25.04.2022
 [Vorlesung 6](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=03a54d73-f8f1-466e-9c39-ae8900bc9a71) | 02.05.2022
+[Quiz - Musterlösung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b3e846e0-fa63-483f-8d46-ad1600d09438) | 09.05.2022 
+[Informationsquellen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6934ff0e-d2d9-4f81-97b5-acf9017b4f3d) | 09.05.2022 
+[Rezepte - Listen](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8c0c9fcd-26ec-47a8-9656-ad1800e67ec2) | 16.05.2022 
+[Rezepte - Asynchrone Aufrufe](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=868e18dc-21ed-42ea-ba4e-ad2400cd65c0) | 16.05.2022
 
 ## Sommersemester 2021 
 
