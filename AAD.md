@@ -23,6 +23,12 @@
 Im Folgenden finden Sie Links zu den Vorlesungsvideos und eine ungefähre zeitliche Zuordnung auf den Semesterverlauf. 
 Weiterhin finden Sie auch noch die Videos des Wintersemesters 2020/2021.
 
+## Wintersemester 2022/2023
+
+Video | Terminliche Zuordnung | Erstellt von 
+----- | --------------------- | ------------
+[Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8eaacd34-3b47-4d74-80a3-af150082f716) | 19.09.2022 | Robin Nunkesser
+
 ## Wintersemester 2021/2022
 
 Video | Terminliche Zuordnung | Erstellt von 
@@ -32,15 +38,6 @@ Video | Terminliche Zuordnung | Erstellt von
 [React-native API Tutorial](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4c7001a7-0525-4ab4-b73d-adbb0130f5d2) | 13.10.2021 | Eric Epp  
 Angular Web-App mit Angular Material und .NET GraphQL-Server [Teil 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=9867e9c3-27ea-4adc-a3db-add400c4360a) [Teil 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e87b7f73-3675-4b8e-a0a5-add400c43602) | 03.11.2021 | Youssef Hassan 
 So migrieren Sie mit Nativescript eine Web-App zu einer mobilen App [Teil 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0a596da5-18e0-4bdb-a715-addc008624b8) [Teil 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e05be9a7-6ea0-4c51-9200-addc008624b6) [Teil 3](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4a2e4561-a230-41a0-8076-addc008624af) [Teil 4](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=eb94b6f5-5393-4a3b-9318-addc008624b6) | 10.11.2021 | Michael Zapa Fongang
-
-### Geplante Themen
-
-Thema | Wird erstellt von 
------ | -----------------
-App Programmierung für HarmonyOS | Nora Fletschinger
-BuildBox "Create 3D & 2D videos games without coding" | Colin Kühn
-Paypal Bezahlvorgang mit Webhooks in einer Restful Api | Michael Krysmalski
-Erstellen/Programmieren von Skills für Alexa | Kai Hennlein
 
 
 ## Wintersemester 2020/2021
