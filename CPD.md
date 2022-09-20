@@ -15,7 +15,7 @@
     + Vorlesungsinhalt: .NET MAUI oder Flutter
     + Auf Anfrage andere Frameworks möglich 
 - Teams bis 3 Personen möglich 
-- [GitHub Assignment](https://classroom.github.com/g/38IJD23_)
+- [GitHub Assignment](https://classroom.github.com/a/Xv8l4Vle)
 
 # Vorlesungsvideos
 
