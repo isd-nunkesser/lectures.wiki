@@ -18,9 +18,9 @@ Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/202
 
 ## ISD Companion App
 
-In der ISD Companion App sind viele Übungen zur Vorlesung Betriebssysteme zu finden.
+In der ISD Companion App sind viele Übungen zur Vorlesung zu finden.
 
-[<img src="./images/Download_on_the_App_Store_Badge_DE_blk_092917.png" height="40">](https://apps.apple.com/app/id1457002064)
+[<img src="./images/Download_on_the_App_Store_Badge_DE_blk_092917.png" height="40">](https://apps.apple.com/app/id1457002064) [<img src="./images/google-play-badge.png" height="40">](https://play.google.com/store/apps/details?id=de.hshl.isd.isdcompanion)
 
 # Globalübungen
 
@@ -43,7 +43,7 @@ Im Folgenden finden Sie Links zu Vorlesungsvideos.
 
 Video | Terminliche Zuordnung 
 --- | --- 
-[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=bd129167-f991-4e9f-99e0-adab00af608d) | 21.09.2022
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8304f9da-5a59-4b1d-a060-af1700d3a00c) | 21.09.2022
 
 ## Wintersemester 2021/2022
 
