@@ -16,6 +16,12 @@
 
 Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/2021 den Vorlesungsstoff stärker auf das Buch [Betriebssysteme kompakt](https://link.springer.com/book/10.1007%2F978-3-662-61411-2) von Christian Baun abgestimmt (aus dem HSHL-Netz kostenlos herunterladbar).
 
+## ISD Companion App
+
+In der ISD Companion App sind viele Übungen zur Vorlesung Betriebssysteme zu finden.
+
+[![](./images/Download_on_the_App_Store_Badge_DE_blk_092917.png)](https://apps.apple.com/app/id1457002064)
+
 # Globalübungen
 
 Übung | Lösung
