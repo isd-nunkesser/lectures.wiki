@@ -16,6 +16,13 @@
 
 Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/2021 den Vorlesungsstoff stärker auf das Buch [Computernetze kompakt](https://link.springer.com/book/10.1007%2F978-3-662-59897-9) von Christian Baun abgestimmt (aus dem HSHL-Netz kostenlos herunterladbar).
 
+## ISD Companion App
+
+In der ISD Companion App sind viele Übungen zur Vorlesung zu finden.
+
+[<img src="./images/Download_on_the_App_Store_Badge_DE_blk_092917.png" height="60">](https://apps.apple.com/app/id1457002064) [<img src="./images/google-play-badge.png" height="60">](https://play.google.com/store/apps/details?id=de.hshl.isd.isdcompanion)
+
+
 # Globalübungen
 
 Übung | Lösung
@@ -32,7 +39,14 @@ Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/202
 
 # Vorlesungsvideos
 
-Im Folgenden finden Sie Links zu den ungeschnittenen Vorlesungsvideos des Wintersemesters 2021/2022. Weiterhin finden Sie auch noch die geschnittenen Videos des Wintersemesters 2020/2021. Aller Voraussicht nach werde ich daran nur minimale Änderungen vornehmen, daher können diese alterntativ genutzt werden. 
+Im Folgenden finden Sie Links zu Vorlesungsvideos. 
+
+## Wintersemester 2022/2023
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=75cf03dd-6163-4a58-952a-af1700dc9abf) | 21.09.2022
+
 
 ## Wintersemester 2021/2022
 
