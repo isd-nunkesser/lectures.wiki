@@ -20,7 +20,7 @@ Zur einfacheren Vor- und Nachbereitung habe ich seit dem Wintersemester 2020/202
 
 In der ISD Companion App sind viele Übungen zur Vorlesung zu finden.
 
-[<img src="./images/Download_on_the_App_Store_Badge_DE_blk_092917.png" height="40">](https://apps.apple.com/app/id1457002064) [<img src="./images/google-play-badge.png" height="40">](https://play.google.com/store/apps/details?id=de.hshl.isd.isdcompanion)
+[<img src="./images/Download_on_the_App_Store_Badge_DE_blk_092917.png" height="60">](https://apps.apple.com/app/id1457002064) [<img src="./images/google-play-badge.png" height="60">](https://play.google.com/store/apps/details?id=de.hshl.isd.isdcompanion)
 
 # Globalübungen
 
