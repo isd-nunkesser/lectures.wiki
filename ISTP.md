@@ -26,6 +26,13 @@ Video | Terminliche Zuordnung | Erstellt von
 ----- | --------------------- | ------------
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b16cea31-6da9-4eb6-9e11-af1800e6196f) | 22.09.2022 | Robin Nunkesser
 
+### Geplante Themen
+
+Thema | Termin | Vortrag von
+----- | --------------------- | ------------
+Schwarmintelligenz | 12.01.2023 | Marcel Fitz
+
+
 ## Wintersemester 2021/2022
 
 Video | Terminliche Zuordnung | Erstellt von 

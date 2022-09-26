@@ -29,6 +29,12 @@ Video | Terminliche Zuordnung | Erstellt von
 ----- | --------------------- | ------------
 [Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8eaacd34-3b47-4d74-80a3-af150082f716) | 19.09.2022 | Robin Nunkesser
 
+### Geplante Themen
+
+Thema | Termin | Vortrag von
+----- | --------------------- | ------------
+Kotlin Multiplatform Mobile | 09.01.2023 | Marcel Fitz
+
 ## Wintersemester 2021/2022
 
 Video | Terminliche Zuordnung | Erstellt von 
