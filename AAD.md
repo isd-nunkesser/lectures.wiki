@@ -35,6 +35,8 @@ Video | Terminliche Zuordnung | Erstellt von
 Thema | Termin | Vortrag von
 ----- | --------------------- | ------------
 Buildbox | - | Colin Kühn
+Unity | 14.11.2022 | Beyza Demiray
+GDevelop | 19.12.2022 | Nora Fletschinger
 Kotlin Multiplatform Mobile | 09.01.2023 | Marcel Fitz
 
 ## Wintersemester 2021/2022
