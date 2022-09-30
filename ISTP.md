@@ -25,6 +25,8 @@ Im Folgenden finden Sie Links zu den Vorlesungsvideos.
 Video | Terminliche Zuordnung | Erstellt von 
 ----- | --------------------- | ------------
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b16cea31-6da9-4eb6-9e11-af1800e6196f) | 22.09.2022 | Robin Nunkesser
+[Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d321ef26-71de-4846-976c-af2000bb518a) | 29.09.2022 | Robin Nunkesser
+
 
 ### Geplante Themen
 
