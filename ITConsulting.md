@@ -30,7 +30,7 @@ Video | Terminliche Zuordnung
 ----- | --------------------- 
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5bd56931-a7ef-44b4-9719-af1800df38be) | 22.09.2022
 [Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=71886bab-e53a-472e-96e7-af2000b3780b) | 29.09.2022
-
+[Vorlesung 3](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e9c39b7c-6ce3-4894-99cd-af26008a127b) | 06.10.2022
 
 ## Wintersemester 2021/2022
 
