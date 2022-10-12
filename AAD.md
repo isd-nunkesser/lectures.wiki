@@ -29,14 +29,14 @@ Video | Terminliche Zuordnung | Erstellt von
 ----- | --------------------- | ------------
 [Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8eaacd34-3b47-4d74-80a3-af150082f716) | 19.09.2022 | Robin Nunkesser
 [Backends for Mobile](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b144945a-5d4c-4743-9c07-af1c008b51ac) | 26.09.2022 | Robin Nunkesser
+Django | 10.10.2022 | Jannik Lipke
 
 ### Geplante Themen
 
 Thema | Termin | Vortrag von
 ----- | --------------------- | ------------
-Buildbox | - | Colin Kühn
-Django | 10.10.2022 | Jannik Lipke
 Unity | 14.11.2022 | Beyza Demiray
+Buildbox | 21.11.2022 | Colin Kühn
 GDevelop | 19.12.2022 | Nora Fletschinger
 Kotlin Multiplatform | 09.01.2023 | Marcel Fitz
 
