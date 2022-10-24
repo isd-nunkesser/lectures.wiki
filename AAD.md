@@ -31,6 +31,7 @@ Video | Terminliche Zuordnung | Erstellt von
 [Backends for Mobile](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b144945a-5d4c-4743-9c07-af1c008b51ac) | 26.09.2022 | Robin Nunkesser
 Django | 10.10.2022 | Jannik Lipke
 [Ionic](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c611e140-79f2-45bb-9d95-af31008e8a04) | 17.10.2022 | Robin Nunkesser
+[tvOS](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=41da0308-ad59-43a0-bcc8-af38008f519b) | 24.10.2022 | Robin Nunkesser
 
 ### Geplante Themen
 
