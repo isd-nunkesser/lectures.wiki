@@ -33,6 +33,7 @@ Video | Terminliche Zuordnung | Erstellt von
 Thema | Termin | Vortrag von
 ----- | --------------------- | ------------
 Schwarmintelligenz | 12.01.2023 | Marcel Fitz
+Seuster Smartcontrol | 12.01.2023 | Fabian Trautmann
 
 
 ## Wintersemester 2021/2022
