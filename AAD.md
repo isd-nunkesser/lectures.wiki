@@ -39,6 +39,7 @@ Thema | Termin | Vortrag von
 ----- | --------------------- | ------------
 Unity | 14.11.2022 | Beyza Demiray
 Buildbox | 21.11.2022 | Colin Kühn
+T3 Stack | 28.11.2022 | Florian Juretzko
 GDevelop | 19.12.2022 | Nora Fletschinger
 Kotlin Multiplatform | 09.01.2023 | Marcel Fitz
 
