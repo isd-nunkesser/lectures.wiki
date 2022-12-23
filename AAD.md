@@ -35,16 +35,17 @@ Django | 10.10.2022 | Jannik Lipke
 [Machine Learning on Mobile](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b55a925e-f445-4a68-a03d-af46009900d8) | 07.11.2022 | Robin Nunkesser
 Unity | 14.11.2022 | Beyza Demiray
 Buildbox | 21.11.2022 | Colin Kühn
+T3 Stack | 05.12.2022 | Florian Juretzko
+Flutter Bloc | 12.12.2022 | Kushtrim Prcani
+GDevelop | 19.12.2022 | Nora Fletschinger
 
 ### Geplante Themen
 
 Thema | Termin | Vortrag von
 ----- | --------------------- | ------------
-T3 Stack | 05.12.2022 | Florian Juretzko
-Flutter Bloc | 12.12.2022 | Kushtrim Prcani
-GDevelop | 19.12.2022 | Nora Fletschinger
-TensorFlow | 02.01.2023 | Robin Nunkesser
+Interacting with Other Apps | 02.01.2023 | Resat Örnek
 Kotlin Multiplatform | 09.01.2023 | Marcel Fitz
+TensorFlow | ? | Robin Nunkesser
 
 ## Wintersemester 2021/2022
 
