@@ -53,6 +53,8 @@ Video | Terminliche Zuordnung
 [Vorlesung 8](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=360787d9-b198-46ee-8431-af4800c5a781) | 09.11.2022
 [Vorlesung 9](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=eb11d5d8-c3ac-4d40-b735-af4f00e191ee) | 16.11.2022
 [Vorlesung 10](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3122eb76-b002-42e9-b964-af5600da06be) | 23.11.2022
+[Probeklausur 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1434efda-b5e0-4da3-9525-af8001048689) | 04.01.2023
+
 
 ## Wintersemester 2021/2022
 
