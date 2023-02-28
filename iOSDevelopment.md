@@ -9,7 +9,7 @@
 
 - Abgabe eines Projekts bis zum Beginn der Prüfungsphase
 - Teams bis 3 Personen möglich 
-- [GitHub Assignment](https://classroom.github.com/a/I4LCE6uw)
+- [GitHub Assignment](https://classroom.github.com/a/B2XnfhBF)
 
 ## Lehrbuch
 
@@ -17,7 +17,7 @@
 
 # Vorlesungsvideos
 
-Im Folgenden finden Sie Links zu den ungeschnittenen Vorlesungsvideos des Sommersemesters 2022. Weiterhin finden Sie auch noch die geschnittenen Videos des Sommersemesters 2021. Aller Voraussicht nach werde ich daran nur minimale Änderungen vornehmen, daher können diese alterntativ genutzt werden. Auch bei technischen Problemen oder Abwesenheiten ist teilweise das Material des Vorsemesters nutzbar.
+Im Folgenden finden Sie Links zu den ungeschnittenen Vorlesungsvideos des Sommersemesters 2022. Weiterhin finden Sie auch noch die geschnittenen Videos des Sommersemesters 2021. Aller Voraussicht nach werde ich daran nur minimale Änderungen vornehmen, daher können diese alternativ genutzt werden. Auch bei technischen Problemen oder Abwesenheiten ist teilweise das Material des Vorsemesters nutzbar.
 
 ## Sommersemester 2022
 

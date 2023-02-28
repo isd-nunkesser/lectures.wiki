@@ -14,7 +14,7 @@
 ## 4. Semester
 
 - [Software Design](SoftwareDesign)
-- [Android Development](AndroidDevelopment)
+- [App Frontends](AppFrontends)
 
 ## 6. Semester
 
