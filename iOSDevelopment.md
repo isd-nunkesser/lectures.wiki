@@ -13,7 +13,7 @@
 
 ## Lehrbuch
 
-[App Engineering](https://github.com/RobinNunkesser/mobile-book/wiki)
+[App Engineering](Book)
 
 # Vorlesungsvideos
 
