@@ -26,3 +26,4 @@ Im Folgenden finden Sie Links zu ungeschnittenen Vorlesungsvideos.
 
 Video | Terminliche Zuordnung 
 --- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c5609b79-5892-4ac8-aa53-afcd00eef207) | 22.03.2023
