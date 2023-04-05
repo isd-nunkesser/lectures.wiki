@@ -23,7 +23,8 @@
 Video | Terminliche Zuordnung 
 --- | --- 
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3ca18635-e864-4ae3-9f0d-afcc00f95f09) | 21.03.2023
-[Vorlesung 2 - Alte Aufnahme wegen Absturz](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7ffabbc5-b55d-4010-bbba-acfb00eac633) | 28.03.2023
+[Vorlesung 2 - Unvollständig wegen Absturz](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6aee70a2-cef8-46e4-a743-afdb008fa108) | 28.03.2023
+[Vorlesung 3](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6c10fe5c-390b-4f83-b25f-afdb00987522) | 04.04.2023
 
 ## Sommersemester 2022
 
