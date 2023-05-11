@@ -32,3 +32,5 @@ Video | Terminliche Zuordnung
 [Vorlesung 4](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=637b3e67-dae8-4d69-ae07-afe9011442dc) | 19.04.2023
 [Vorlesung 5](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=713feea0-676d-4832-ab29-aff1006ee4c7) | 26.04.2023
 [Vorlesung 6](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ce2ea63a-fb37-4f35-9e15-aff9007ec141) | 03.05.2023
+[Vorlesung 7](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c4e4719f-e2fd-48e8-940b-afff00496f1a) | 10.05.2023
+
