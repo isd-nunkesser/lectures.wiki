@@ -18,12 +18,12 @@
 
 ## 6. Semester
 
-- [iOS Development](iOSDevelopment)
+- [App Development](iOSDevelopment)
 
 ## 7. Semester
 
 - [Advanced App Development](AAD)
-- [Cross-Platform Development](CPD)
+- [Interaktive Grafikanwendungen](IGA)
 - [Intelligent Systems in Theory and Practice](ISTP)
 - [IT Consulting](ITConsulting)
 
