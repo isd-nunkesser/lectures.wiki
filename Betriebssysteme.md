@@ -1,5 +1,12 @@
 # Organisatorisches
 
+## Termin im Wintersemester 2023/2024
+
+Tag | Zeit   | Raum  |
+--- | --- | ---
+Do | 9:30 - 11:00 | H4.2-E00-110
+
+
 ## Modulzugehörigkeit
 
 - ISD FPO 2013: Moderne Computersysteme I

@@ -1,5 +1,12 @@
 # Organisatorisches
 
+## Termin im Wintersemester 2023/2024
+
+Tag | Zeit   | Raum  |
+--- | --- | ---
+Mi | 12:00 - 13:30 | H1.1-E01-170
+
+
 ## Modulzugehörigkeit
 
 - ISD FPO 2013: Studienschwerpunkt III: Mobile Computing
