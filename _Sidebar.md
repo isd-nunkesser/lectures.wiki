@@ -11,11 +11,11 @@
 
 [App Frontends](AppFrontends)
 #### 6. Semester
-[iOS Development](iOSDevelopment)
+[App Development](AppDevelopment)
 #### 7. Semester
 [Advanced App Development](AAD)
 
-[Cross-Platform Development](CPD)
+[Interaktive Grafikanwendungen](IGA)
 
 [Intelligent Systems in Theory and Practice](ISTP)
 

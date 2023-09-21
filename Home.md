@@ -17,7 +17,7 @@
 
 ## 6. Semester
 
-- [App Development](iOSDevelopment)
+- [App Development](AppDevelopment)
 
 ## 7. Semester
 
