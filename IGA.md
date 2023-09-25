@@ -23,5 +23,5 @@ Fr | 11:15 - 12:45 | H4.2-E00-130
     + Vorlesungsinhalt: Unity
     + Auf Anfrage andere Frameworks möglich 
 - Teams bis 3 Personen möglich 
-- [GitHub Assignment](https://classroom.github.com/a/Xv8l4Vle)
+- [GitHub Assignment](https://classroom.github.com/a/_U50CUr2)
 

@@ -24,7 +24,7 @@ Für die Prüfung sollten Teams gebildet werden. Bestandteil der Prüfung sind:
 - Entwicklung von Lösungsoptionen mittels Kreativitätstechniken
 - Präsentation von Problem und Prototyp für die Problemlösung
 
-Als Prüfungsleistung geben sie eine Dokumentation des Prozesses und eine Präsentation ab (bei Onlineveranstaltung Screen Recording und freie Terminwahl). Die Form der Durchführung und Dokumentation können sie selbst bestimmen. In der Vorlesung werde ich eine sehr strukturierte Variante vorschlagen ([Designer's Workbook](https://page.ideo.com/design-thinking-edu-toolkit)). Eine Möglichkeit den Prozess zu dokumentieren ist ein Wiki. Ein entsprechendes Repository können sie wie gewohnt über ein [GitHub Assignment](https://classroom.github.com/a/PSuU0HPi) bekommen.
+Als Prüfungsleistung geben sie eine Dokumentation des Prozesses und eine Präsentation ab (bei Onlineveranstaltung Screen Recording und freie Terminwahl). Die Form der Durchführung und Dokumentation können sie selbst bestimmen. In der Vorlesung werde ich eine sehr strukturierte Variante vorschlagen ([Designer's Workbook](https://page.ideo.com/design-thinking-edu-toolkit)). Eine Möglichkeit den Prozess zu dokumentieren ist ein Wiki. Ein entsprechendes Repository können sie wie gewohnt über ein [GitHub Assignment](https://classroom.github.com/a/gRx6drMu) bekommen.
 
 
 # Vorlesungsvideos
