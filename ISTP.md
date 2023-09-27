@@ -27,6 +27,20 @@ Präsentation zu einem ausgewählten Thema (45 Minuten inklusive Fragen/Diskussi
 
 Im Folgenden finden Sie Links zu den Vorlesungsvideos. 
 
+## Wintersemester 2023/2024
+
+Video | Terminliche Zuordnung | Erstellt von 
+----- | --------------------- | ------------
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0e19a611-0bfe-4574-994a-b08a00918e07) | 27.09.2023 | Robin Nunkesser
+
+
+### Geplante Themen
+
+Thema | Termin | Vortrag von
+----- | --------------------- | ------------
+Schwarmintelligenz | 17.01.2024 | Marcel Fitz
+
+
 ## Wintersemester 2022/2023
 
 Video | Terminliche Zuordnung | Erstellt von 
@@ -34,13 +48,6 @@ Video | Terminliche Zuordnung | Erstellt von
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b16cea31-6da9-4eb6-9e11-af1800e6196f) | 22.09.2022 | Robin Nunkesser
 [Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d321ef26-71de-4846-976c-af2000bb518a) | 29.09.2022 | Robin Nunkesser
 
-
-### Geplante Themen
-
-Thema | Termin | Vortrag von
------ | --------------------- | ------------
-Schwarmintelligenz | 12.01.2023 | Marcel Fitz
-Seuster Smartcontrol | 12.01.2023 | Fabian Trautmann
 
 
 ## Wintersemester 2021/2022

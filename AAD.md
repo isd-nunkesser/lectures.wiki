@@ -30,6 +30,15 @@ Mo | 14:00 - 14:45 | H3.3-E01-220
 Im Folgenden finden Sie Links zu den Vorlesungsvideos und eine ungefähre zeitliche Zuordnung auf den Semesterverlauf. 
 Weiterhin finden Sie auch noch die Videos des Wintersemesters 2020/2021.
 
+## Wintersemester 2023/2024
+
+### Geplante Themen
+
+Thema | Termin | Vortrag von
+----- | --------------------- | ------------
+Kotlin Multiplatform | 15.01.2024 | Marcel Fitz
+
+
 ## Wintersemester 2022/2023
 
 Video | Terminliche Zuordnung | Erstellt von 
