@@ -31,6 +31,12 @@ Als Prüfungsleistung geben sie eine Dokumentation des Prozesses und eine Präse
 
 Im Folgenden finden Sie Links zu den Vorlesungsvideos. 
 
+## Wintersemester 2023/2024
+
+Video | Terminliche Zuordnung 
+----- | --------------------- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=14b0ec7d-af2b-40df-bd87-b08a01533b08) | 27.09.2023
+
 ## Wintersemester 2022/2023
 
 Video | Terminliche Zuordnung 
