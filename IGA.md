@@ -25,3 +25,11 @@ Fr | 11:15 - 12:45 | H4.2-E00-130
 - Teams bis 3 Personen möglich 
 - [GitHub Assignment](https://classroom.github.com/a/_U50CUr2)
 
+
+## Wintersemester 2022/2023
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1 (unvollständig)](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2aa60381-9361-43df-ae44-b08c009debd2) | 29.09.2023
+
+
