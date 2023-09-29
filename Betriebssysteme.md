@@ -39,14 +39,18 @@ In der ISD Companion App sind viele Übungen zur Vorlesung zu finden.
 [Prozessverwaltung](./artifacts/os/BS04Prozessverwaltung.pdf) | [Prozessverwaltung - Lösung](./artifacts/os/BS04Prozessverwaltung_Loesung.pdf)
 [Interprozesskommunikation](./artifacts/os/BS05Interprozesskommunikation.pdf) | [Interprozesskommunikation - Lösung](./artifacts/os/BS05Interprozesskommunikation_Loesung.pdf)
 [Virtualisierung](./artifacts/os/BS06Virtualisierung.pdf) | [Virtualisierung - Lösung](./artifacts/os/BS06Virtualisierung_Loesung.pdf)
-[Probeklausur 1 (unvollständig)](./artifacts/os/BS07Probeklausur.pdf) | [Probeklausur 1 - Lösung](./artifacts/os/BS07Probeklausur_Loesung.pdf)
-[Probeklausur 2 (unvollständig)](./artifacts/os/BS07Probeklausur02.pdf) | [Probeklausur 2 - Lösung](./artifacts/os/BS07Probeklausur02_Loesung.pdf)
-[Probeklausur 3](./artifacts/os/BS07Probeklausur03.pdf) | [Probeklausur 3 - Lösung](./artifacts/os/BS07Probeklausur03_Loesung.pdf)
-[Probeklausur 4](./artifacts/os/BS07Probeklausur04.pdf) | [Probeklausur 4 - Lösung](./artifacts/os/BS07Probeklausur04_Loesung.pdf)
+[Probeklausur](./artifacts/os/BS07Probeklausur03.pdf) | [Probeklausur - Lösung](./artifacts/os/BS07Probeklausur03_Loesung.pdf)
+[Zweite Probeklausur](./artifacts/os/BS07Probeklausur04.pdf) | [Zweite Probeklausur - Lösung](./artifacts/os/BS07Probeklausur04_Loesung.pdf)
 
 # Vorlesungsvideos
 
 Im Folgenden finden Sie Links zu Vorlesungsvideos. 
+
+## Wintersemester 2022/2023
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a2157f36-8b80-4674-96cb-b08b015401bf) | 28.09.2023
 
 ## Wintersemester 2022/2023
 
