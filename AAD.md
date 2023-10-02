@@ -37,6 +37,7 @@ Weiterhin finden Sie auch noch die Videos des Wintersemesters 2020/2021.
 Thema | Termin | Vortrag von
 ----- | --------------------- | ------------
 Machine Learning on Mobile | 23.10.2023 | Robin Nunkesser
+Ionic | 30.10.2023 | Robin Nunkesser
 Kotlin Multiplatform | 15.01.2024 | Marcel Fitz
 
 
