@@ -31,5 +31,6 @@ Fr | 11:15 - 12:45 | H4.2-E00-130
 Video | Terminliche Zuordnung 
 --- | --- 
 [Vorlesung 1 (unvollständig)](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2aa60381-9361-43df-ae44-b08c009debd2) | 29.09.2023
+[Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f2f9517e-2cff-4265-98be-b09300a9d197) | 06.10.2023
 
 
