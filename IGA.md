@@ -26,12 +26,13 @@ Fr | 11:15 - 12:45 | H4.2-E00-130
 - [GitHub Assignment](https://classroom.github.com/a/_U50CUr2)
 
 
-## Wintersemester 2022/2023
+## Wintersemester 2023/2024
 
 Video | Terminliche Zuordnung 
 --- | --- 
 [Vorlesung 1 (unvollständig)](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2aa60381-9361-43df-ae44-b08c009debd2) | 29.09.2023
 [Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f2f9517e-2cff-4265-98be-b09300a9d197) | 06.10.2023
 [Vorlesung 3](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=01c7fcf2-05e8-4f9b-be71-b09a00a57078) | 13.10.2023
+[Vorlesung 4](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=68356a29-ce89-4cba-ad9e-b0a100cf5c2d) | 20.10.2023
 
 
