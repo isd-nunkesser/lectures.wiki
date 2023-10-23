@@ -41,6 +41,11 @@ Ionic | 30.10.2023 | Robin Nunkesser
 Buildbox | 08.01.2024 | Maeva Ngassa
 Kotlin Multiplatform | 15.01.2024 | Marcel Fitz
 
+## Wintersemester 2023/2024
+
+Video | Terminliche Zuordnung | Erstellt von 
+----- | --------------------- | ------------
+[Machine Learning on Mobile](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7bf665d4-e6f7-4afc-9cbf-b0a400e12ba8) | 23.10.2023 | Robin Nunkesser
 
 ## Wintersemester 2022/2023
 
