@@ -41,7 +41,7 @@ Thema | Termin | Vortrag von
 Internet of Things (IoT) - Foundation and Vision | 15.11.2023 | Robin Nunkesser
 Smart Mobility | 15.11.2023 | Robin Nunkesser 
 Schwarmintelligenz | 17.01.2024 | Marcel Fitz
- | 17.01.2024 | Jean Sokolov
+~ | 17.01.2024 | Jean Sokolov
 
 
 ## Wintersemester 2022/2023
