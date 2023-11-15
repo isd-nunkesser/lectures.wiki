@@ -32,7 +32,8 @@ Im Folgenden finden Sie Links zu den Vorlesungsvideos.
 Video | Terminliche Zuordnung | Erstellt von 
 ----- | --------------------- | ------------
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=0e19a611-0bfe-4574-994a-b08a00918e07) | 27.09.2023 | Robin Nunkesser
-
+[IoT - Foundations and Vision](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=28338905-9771-480c-bef5-b0bb0163aeb5) | 15.11.2023 | Robin Nunkesser
+[Smart Mobility](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=67e54843-7477-49fa-a75c-b0bb01684544) | 15.11.2023 | Robin Nunkesser
 
 ### Geplante Themen
 
