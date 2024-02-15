@@ -18,6 +18,7 @@
 ## 6. Semester
 
 - [App Development](AppDevelopment)
+- [Künstliche Intelligenz](AI)
 
 ## 7. Semester
 
