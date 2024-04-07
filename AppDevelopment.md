@@ -9,7 +9,7 @@
 
 - Abgabe eines Projekts bis zum Beginn der Prüfungsphase
 - Teams bis 3 Personen möglich 
-- [GitHub Assignment](https://classroom.github.com/a/sZO-vhzU)
+- [GitHub Assignment](https://classroom.github.com/a/LYXWretn)
 - [Abgabekriterien](Abgabekriterien)
 
 ## Lehrbuch
