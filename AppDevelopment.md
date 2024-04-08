@@ -16,3 +16,14 @@
 
 [App Engineering](https://link.springer.com/book/10.1007/978-3-662-67476-5)
 
+# Vorlesungsvideos
+
+Im Folgenden finden Sie Links zu ungeschnittenen Vorlesungsvideos.
+
+## Sommersemester 2024
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ce81f641-88e1-439c-8756-b14c00a9ff23) | 08.04.2024
+
+
