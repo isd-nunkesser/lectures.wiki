@@ -15,6 +15,10 @@
     + App Frontends / Embedded Systems II (Code)		
 - [GitHub Assignment](https://classroom.github.com/a/93iHNIc6)
 
+## Lehrbuch
+
+[App Engineering](https://link.springer.com/book/10.1007/978-3-662-67476-5)
+
 ![](./images/timeline.svg)
 
 # Vorlesungsvideos
