@@ -29,3 +29,9 @@
 
 [Artificial Intelligence: A Modern Approach](http://aima.cs.berkeley.edu)
 
+## Sommersemester 2024
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=98724eac-5d42-4b0d-8967-b14c00f212b8) | 08.04.2024
+
