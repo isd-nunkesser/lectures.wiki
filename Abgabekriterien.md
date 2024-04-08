@@ -18,7 +18,7 @@ Schwieriger ist es bei YouTube-Tutorials, Codeausschnitten aus Büchern, Snippet
 
 ## Abgabe
 
-Softwareprojekte müssen in einem git-Repository verwaltet werden. Abgegeben werden sie grundsätzlich durch den letzten Push auf den Masterbranch des Originrepositories vor der Prüfungsphase. Abgegebener Code muss fehlerfrei kompilierbar sein.
+Softwareprojekte müssen in einem git-Repository verwaltet werden. Abgegeben werden sie grundsätzlich durch den letzten Push auf den Masterbranch des Originrepositories vor der Prüfungsphase. Abgegebener Code muss fehlerfrei kompilierbar sein. Die muss ergänzend durch einen erfolgreich absolvierten GitHub Actions Workflow belegt werden, sofern keine schwerwiegenden Gründe dagegen sprechen.  
 
 Eine nicht kompilierbare Abgabe wird als nicht bestanden gewertet, Nutzung von Fremdcode ohne adäquate Quellenangabe führt ebenfalls zur Wertung als „nicht bestanden”. In schwerwiegenden Fällen kann dies als Täuschungsversuch gewertet werden. 
 
