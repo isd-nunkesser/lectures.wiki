@@ -16,6 +16,7 @@
 - Demonstratoren für den ISD Companion
 - Eigene Algorithmen auf Benchmarks
     + [UC Irvine Machine Learning Repository](https://archive.ics.uci.edu)
+    + ![](./images/mlalgtypes.svg)
     + [Open Speech and Language Resources](https://www.openslr.org/index.html)
     + [The MNIST database of handwritten digits](http://yann.lecun.com/exdb/mnist/)
     + [ImageNet](https://image-net.org)
