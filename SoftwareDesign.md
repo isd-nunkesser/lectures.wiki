@@ -13,7 +13,7 @@
 - Vorlesungsübergreifendes Projekt
     + Software Design (Wiki) 
     + App Frontends / Embedded Systems II (Code)		
-- [GitHub Assignment](https://classroom.github.com/a/93iHNIc6)
+- [GitHub Assignment](https://classroom.github.com/a/YkI-c4hZ)
 
 ## Lehrbuch
 
