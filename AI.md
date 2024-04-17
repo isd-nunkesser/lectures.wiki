@@ -29,6 +29,11 @@
 
 [Artificial Intelligence: A Modern Approach](http://aima.cs.berkeley.edu)
 
+## C\# Code
+
+- [Ports](https://github.com/Italbytz/nuget-ports-algorithms)
+- [Adapters](https://github.com/Italbytz/nuget-adapters-algorithms)
+
 ## Sommersemester 2024
 
 Video | Terminliche Zuordnung 
