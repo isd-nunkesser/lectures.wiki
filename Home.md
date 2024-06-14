@@ -5,6 +5,10 @@
 
 # Vorlesungsspezifische Informationen
 
+## 1. Semester
+
+- [Technische Informatik](TechnischeInformatik)
+
 ## 3. Semester
 
 - [Betriebssysteme](Betriebssysteme)
