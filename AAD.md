@@ -1,11 +1,11 @@
 # Organisatorisches
 
-## Termin im Wintersemester 2023/2024
+## Termin im Wintersemester 2024/2025
 
 Tag | Zeit   | Raum  |
 --- | --- | ---
-Mo | 12:15 - 13:45 | H4.1-E00-100
-Mo | 14:00 - 14:45 | H3.3-E01-220
+Mo | 09:30 - 11:00 | H1.1-E01-170
+Mo | 11:00 - 11:45 | H3.3-E01-220
 
 ## Modulzugehörigkeit
 

@@ -2,6 +2,9 @@
 #### [Abgabekriterien für Softwareprojekte](Abgabekriterien)
 #### [Kostenlose Screen Recording Tools](ScreenRecordings)
 ### Vorlesungsspezifische Informationen
+#### 1. Semester
+[Technische Informatik](TechnischeInformatik)
+
 #### 3. Semester
 [Betriebssysteme](Betriebssysteme)
 

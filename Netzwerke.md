@@ -4,7 +4,7 @@
 
 Tag | Zeit   | Raum  |
 --- | --- | ---
-Do | 11:15 - 12:45 | H4.2-E00-110
+Di | 12:00 - 13:30 | H1.1-E01-130
 
 ## Modulzugehörigkeit
 
