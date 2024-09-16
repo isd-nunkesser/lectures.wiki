@@ -18,3 +18,6 @@ Do | 11:00 - 12:30 | H4.2-E00-140
 - Zusammen mit Grundlagen der Programmierung
 - Anteil 90 Minuten
 
+## Folien
+
+- [Einführung](https://mymoodle.hshl.de/pluginfile.php/1995943/mod_resource/content/1/TI01Einfuehrung.pdf)
