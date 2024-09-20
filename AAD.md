@@ -2,10 +2,12 @@
 
 ## Termin im Wintersemester 2024/2025
 
-Tag | Zeit   | Raum  |
---- | --- | ---
-Mo | 09:30 - 11:00 | H1.1-E01-170
-Mo | 11:00 - 11:45 | H3.3-E01-220
+In der ersten Vorlesungswoche finden bei mir keine Übungen statt.
+
+Tag | Art | Zeit   | Raum  |
+--- | --- | --- | ---
+Mo | VL | 09:30 - 11:00 | H1.1-E01-170
+Mo | ÜB | 11:00 - 11:45 | H3.3-E01-220
 
 ## Modulzugehörigkeit
 
