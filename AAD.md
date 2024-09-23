@@ -42,6 +42,7 @@ Arificial Intelligence on Mobile | 30.09.2024 | Robin Nunkesser
 tvOS | 07.10.2024 | Robin Nunkesser
 Ionic | 28.10.2024 | Robin Nunkesser
 Interne iOS APIs | 04.11.2024 | Malte Ruff
+Buildbox | 16.12.2024 | Maeva Ngassa
 
 Der 21.10.2024 ist als Vortragstermin nicht möglich.
 
@@ -61,7 +62,6 @@ Video | Terminliche Zuordnung | Erstellt von
 Thema | Termin | Vortrag von
 ----- | --------------------- | ------------
 Machine Learning on Mobile | 23.10.2023 | Robin Nunkesser
-Buildbox | 08.01.2024 | Maeva Ngassa
 Kotlin Multiplatform | 15.01.2024 | Marcel Fitz
 Ionic | Video | Dirane Tsopzap Tsafack
 
