@@ -41,6 +41,7 @@ Thema | Termin | Vortrag von
 Arificial Intelligence on Mobile | 30.09.2024 | Robin Nunkesser
 tvOS | 07.10.2024 | Robin Nunkesser
 Ionic | 28.10.2024 | Robin Nunkesser
+Interne iOS APIs | 04.11.2024 | Malte Ruff
 
 Der 21.10.2024 ist als Vortragstermin nicht möglich.
 
