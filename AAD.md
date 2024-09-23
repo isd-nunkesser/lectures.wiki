@@ -32,6 +32,27 @@ Mo | ÜB | 11:00 - 11:45 | H3.3-E01-220
 Im Folgenden finden Sie Links zu den Vorlesungsvideos und eine ungefähre zeitliche Zuordnung auf den Semesterverlauf. 
 Weiterhin finden Sie auch noch die Videos des Wintersemesters 2020/2021.
 
+## Wintersemester 2024/2025
+
+### Geplante Themen
+
+Thema | Termin | Vortrag von
+----- | --------------------- | ------------
+Arificial Intelligence on Mobile | 30.09.2024 | Robin Nunkesser
+tvOS | 07.10.2024 | Robin Nunkesser
+Ionic | 28.10.2024 | Robin Nunkesser
+
+Der 21.10.2024 ist als Vortragstermin nicht möglich.
+
+### Vorlesungen
+
+Video | Terminliche Zuordnung | Erstellt von 
+----- | --------------------- | ------------
+[Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=9ff1200d-672c-42e3-81ca-b1f4008f2783) | 23.09.2024 | Robin Nunkesser
+
+
+
+
 ## Wintersemester 2023/2024
 
 ### Geplante Themen
@@ -44,7 +65,7 @@ Kotlin Multiplatform | 15.01.2024 | Marcel Fitz
 Ionic | Video | Dirane Tsopzap Tsafack
 
 
-## Wintersemester 2023/2024
+### Vorlesungen
 
 Video | Terminliche Zuordnung | Erstellt von 
 ----- | --------------------- | ------------
