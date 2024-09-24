@@ -46,7 +46,13 @@ In der ISD Companion App sind viele Übungen zur Vorlesung zu finden.
 
 Im Folgenden finden Sie Links zu Vorlesungsvideos. 
 
-## Wintersemester 2022/2023
+## Wintersemester 2024/2025
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6f581a41-0377-4dbd-9191-b1f500d5a391) | 24.09.2024
+
+## Wintersemester 2023/2024
 
 Video | Terminliche Zuordnung 
 --- | --- 
