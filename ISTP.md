@@ -4,7 +4,7 @@
 
 Tag | Zeit   | Raum  |
 --- | --- | ---
-Fr | 10:00 - 11:30 | H4.3-E00-110
+Fr | 10:00 - 11:30 | H4.1-E00-110
 
 ## Modulzugehörigkeit
 
