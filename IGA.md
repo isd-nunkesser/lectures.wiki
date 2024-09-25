@@ -27,6 +27,14 @@ Mi | ÜB | 13:15 - 14:45 | H4.2-E00-130
 - Teams bis 3 Personen möglich 
 - [GitHub Assignment](https://classroom.github.com/a/_U50CUr2)
 
+# Videos
+
+## Wintersemester 2024/2025
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=9b6823b5-8581-470d-8469-b1f601212617) | 25.09.2024
+
 
 ## Wintersemester 2023/2024
 
