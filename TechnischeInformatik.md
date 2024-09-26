@@ -29,3 +29,14 @@ In der ISD Companion App sind Übungen zur Vorlesung zu finden.
 ## Folien
 
 - [Einführung](https://mymoodle.hshl.de/pluginfile.php/1995943/mod_resource/content/1/TI01Einfuehrung.pdf)
+
+# Vorlesungsvideos
+
+Im Folgenden finden Sie Links zu Vorlesungsvideos. 
+
+## Wintersemester 2024/2025
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=9978ed30-f8b1-4767-9b1b-b1f7008fea49) | 26.09.2024
+
