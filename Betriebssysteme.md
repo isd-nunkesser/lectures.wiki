@@ -42,6 +42,18 @@ In der ISD Companion App sind viele Übungen zur Vorlesung zu finden.
 [Probeklausur](./artifacts/os/BS07Probeklausur03.pdf) | [Probeklausur - Lösung](./artifacts/os/BS07Probeklausur03_Loesung.pdf)
 [Zweite Probeklausur](./artifacts/os/BS07Probeklausur04.pdf) | [Zweite Probeklausur - Lösung](./artifacts/os/BS07Probeklausur04_Loesung.pdf)
 
+# Folien
+
+- [Grundlagen der Informationstechnik](https://mymoodle.hshl.de/pluginfile.php/1999140/mod_folder/content/0/BS01GrundlagenInformationstechnik.pdf)
+- [Grundlagen der Betriebssysteme](https://mymoodle.hshl.de/pluginfile.php/1999140/mod_folder/content/0/BS02Grundlagen.pdf)
+- [Grundlagen der Rechnerarchitektur]()
+- [Speicherverwaltung]()
+- [Dateisysteme]()
+- [Systemaufrufe]()
+- [Prozessverwaltung]()
+- [Interprozesskommunikation]()
+- [Virtualisierung]()
+
 # Vorlesungsvideos
 
 Im Folgenden finden Sie Links zu Vorlesungsvideos. 
