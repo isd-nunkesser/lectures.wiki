@@ -42,6 +42,19 @@ In der ISD Companion App sind viele Übungen zur Vorlesung zu finden.
 [Probeklausur](./artifacts/cn/CN07Probeklausur.pdf) | [Probeklausur - Lösung](./artifacts/cn/CN07Probeklausur_Loesung.pdf)
 [Zweite Probeklausur](./artifacts/cn/CN07Probeklausur02.pdf) | [Zweite Probeklausur - Lösung](./artifacts/cn/CN07Probeklausur02_Loesung.pdf)
 
+# Folien
+
+- [Grundlagen der Informationstechnik](https://mymoodle.hshl.de/pluginfile.php/1999142/mod_folder/content/0/CN01GrundlagenInformationstechnik.pdf)
+- [Grundlagen der Computervernetzung](https://mymoodle.hshl.de/pluginfile.php/1999142/mod_folder/content/0/CN02NetzwerkeGrundlagen.pdf)
+- [Protokolle und Protokollschichten](https://mymoodle.hshl.de/pluginfile.php/1999142/mod_folder/content/0/CN03Protokolle.pdf)
+- Bitübertragungsschicht
+- Sicherungsschicht
+- Vermittlungsschicht
+- Transportschicht
+- Anwendungsschicht
+- Netzwerkvirtualisierung
+- Kommandozeilenwerkzeuge
+
 
 # Vorlesungsvideos
 
