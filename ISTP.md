@@ -26,6 +26,14 @@ Präsentation zu einem ausgewählten Thema (45 Minuten inklusive Fragen/Diskussi
 
 Im Folgenden finden Sie Links zu den Vorlesungsvideos. 
 
+## Wintersemester 2024/2025
+
+Video | Terminliche Zuordnung | Erstellt von 
+----- | --------------------- | ------------
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d1dc6b4a-5a38-4d91-b2bc-b1f800aeeda7) | 27.09.2024 | Robin Nunkesser
+
+
+
 ## Wintersemester 2023/2024
 
 Video | Terminliche Zuordnung | Erstellt von 
