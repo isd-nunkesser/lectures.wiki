@@ -24,7 +24,7 @@ Do | ÜB | 11:00 - 12:30 | H4.2-E00-140
 
 In der ISD Companion App sind Übungen zur Vorlesung zu finden.
 
-[<img src="./images/Download_on_the_App_Store_Badge_DE_blk_092917.png" height="60">](https://apps.apple.com/app/id1457002064) [<img src="./images/Download_on_the_Mac_App_Store_Badge_DE_RGB_blk_092917.png" height="60" width="auto" max-height="50">](https://apps.apple.com/de/app/isd-companion/id1457002064) [<img src="./images/google-play-badge.png" height="60">](https://play.google.com/store/apps/details?id=de.hshl.isd.isdcompanion)
+[<img src="./images/Download_on_the_App_Store_Badge_DE_blk_092917.png" height="60">](https://apps.apple.com/app/id1457002064) [<img src="./images/Download_on_the_Mac_App_Store_Badge_DE_RGB_blk_092917.png" height="20">](https://apps.apple.com/de/app/isd-companion/id1457002064) [<img src="./images/google-play-badge.png" height="60">](https://play.google.com/store/apps/details?id=de.hshl.isd.isdcompanion)
 
 # Folien
 
