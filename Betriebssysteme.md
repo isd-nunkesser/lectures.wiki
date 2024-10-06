@@ -46,13 +46,13 @@ In der ISD Companion App sind viele Übungen zur Vorlesung zu finden.
 
 - [Grundlagen der Informationstechnik](https://mymoodle.hshl.de/pluginfile.php/1999140/mod_folder/content/0/BS01GrundlagenInformationstechnik.pdf)
 - [Grundlagen der Betriebssysteme](https://mymoodle.hshl.de/pluginfile.php/1999140/mod_folder/content/0/BS02Grundlagen.pdf)
-- Grundlagen der Rechnerarchitektur
-- Speicherverwaltung
-- Dateisysteme
-- Systemaufrufe
-- Prozessverwaltung
-- Interprozesskommunikation
-- Virtualisierung
+- [Grundlagen der Rechnerarchitektur](https://mymoodle.hshl.de/pluginfile.php/1999140/mod_folder/content/0/BS03GrundlagenRechnerarchitektur.pdf)
+- [Speicherverwaltung](https://mymoodle.hshl.de/pluginfile.php/1999140/mod_folder/content/0/BS04Speicherverwaltung.pdf)
+- [Dateisysteme](https://mymoodle.hshl.de/pluginfile.php/1999140/mod_folder/content/0/BS05Dateisysteme.pdf)
+- [Systemaufrufe](https://mymoodle.hshl.de/pluginfile.php/1999140/mod_folder/content/0/BS06Systemaufrufe.pdf)
+- [Prozessverwaltung](https://mymoodle.hshl.de/pluginfile.php/1999140/mod_folder/content/0/BS07Prozesse.pdf)
+- [Interprozesskommunikation](https://mymoodle.hshl.de/pluginfile.php/1999140/mod_folder/content/0/BS08Interprozesskommunikation.pdf)
+- [Virtualisierung](https://mymoodle.hshl.de/pluginfile.php/1999140/mod_folder/content/0/BS09Virtualisierung.pdf)
 
 # Vorlesungsvideos
 
