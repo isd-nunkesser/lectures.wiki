@@ -34,8 +34,8 @@ Mi | ÜB | 13:15 - 14:45 | H4.2-E00-130
 Video | Terminliche Zuordnung 
 --- | --- 
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=9b6823b5-8581-470d-8469-b1f601212617) | 25.09.2024
-[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=43ec860d-d914-43aa-a0ae-b1fd00f11c02) | 02.10.2024
-
+[Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=43ec860d-d914-43aa-a0ae-b1fd00f11c02) | 02.10.2024
+[Vorlesung 3](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8ebb5676-d052-4450-97f4-b20400cf8521) | 09.10.2024
 
 ## Wintersemester 2023/2024
 

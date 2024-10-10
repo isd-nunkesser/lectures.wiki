@@ -26,6 +26,13 @@ In der ISD Companion App sind Übungen zur Vorlesung zu finden.
 
 [<img src="./images/Download_on_the_App_Store_Badge_DE_blk_092917.png" height="60" align="top">](https://apps.apple.com/app/id1457002064) [<img src="./images/Download_on_the_Mac_App_Store_Badge_DE_RGB_blk_092917.png" height="60" align="top">](https://apps.apple.com/de/app/isd-companion/id1457002064) [<img src="./images/google-play-badge.png" height="60" align="top">](https://play.google.com/store/apps/details?id=de.hshl.isd.isdcompanion)
 
+# Übungen
+
+Übung | Lösung
+----- | ------
+[Übung 1](./artifacts/ti/TI01.pdf) | [Übung 1 - Lösung](./artifacts/ti/TI01_Loesung.pdf)
+
+
 # Folien
 
 - [Einführung](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI01Einfuehrung.pdf)
