@@ -36,6 +36,8 @@ In der ISD Companion App sind Übungen zur Vorlesung zu finden.
 # Folien
 
 - [Einführung](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI01Einfuehrung.pdf)
+- [Computersysteme](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI02Computersysteme.pdf)
+- [Informationsdarstellung](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI03Informationsdarstellung.pdf)
 
 # Vorlesungsvideos
 
