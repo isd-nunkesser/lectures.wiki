@@ -36,6 +36,7 @@ Im Folgenden finden Sie Links zu den Vorlesungsvideos.
 Video | Terminliche Zuordnung 
 ----- | --------------------- 
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=59a86683-4d6c-48d5-b61d-b1f700f38f88) | 26.09.2024
+[Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=abd7f479-e231-4752-8ba2-b206005c7d7b) | 10.10.2024
 
 
 
