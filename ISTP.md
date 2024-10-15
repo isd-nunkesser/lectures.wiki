@@ -32,6 +32,12 @@ Video | Terminliche Zuordnung | Erstellt von
 ----- | --------------------- | ------------
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d1dc6b4a-5a38-4d91-b2bc-b1f800aeeda7) | 27.09.2024 | Robin Nunkesser
 
+### Geplante Themen
+
+Thema | Termin | Vortrag von
+----- | --------------------- | ------------
+Post-Quanten-Kryptografie | 06.12.2024 | Niklas Niggemann
+Integration of Big Data Analysis and Digital Twins for Intelligent System Design | 06.12.2024 | Pinak Ganatra
 
 
 ## Wintersemester 2023/2024
