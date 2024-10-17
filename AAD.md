@@ -43,9 +43,9 @@ Interne iOS APIs | 04.11.2024 | Malte Ruff
 Ionic | 11.11.2024 | Robin Nunkesser
 Flutter | 18.11.2024 | Ahmad Furoogh
 Unreal Engine | 02.12.2024 | Alisha Blank
+Kotlin Compose Multiplatform | 09.12.2024 | Tim Quell
 Buildbox | 16.12.2024 | Maeva Ngassa
 
-Der 21.10.2024 ist als Vortragstermin nicht möglich.
 
 ### Vorlesungen
 
