@@ -40,6 +40,7 @@ In der ISD Companion App sind Übungen zur Vorlesung zu finden.
 - [Computersysteme](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI02Computersysteme.pdf)
 - [Informationsdarstellung](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI03Informationsdarstellung.pdf)
 - [Boolesche Algebra](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI04BoolescheAlgebra.pdf)
+- [Boolesche Minimierung](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI05BoolescheMinimierung.pdf)
 
 # Vorlesungsvideos
 
@@ -52,3 +53,5 @@ Video | Terminliche Zuordnung
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=9978ed30-f8b1-4767-9b1b-b1f7008fea49) | 26.09.2024
 [Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1e51846a-5929-405c-81d2-b205009be239) | 10.10.2024
 [Vorlesung 3](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2e330945-5d8a-4bb5-be1e-b20c00997e4f) | 17.10.2024
+[Vorlesung 4](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=23e7399a-c741-48fd-8e85-b21300a42d31) | 24.10.2024
+
