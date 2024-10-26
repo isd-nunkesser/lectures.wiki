@@ -42,6 +42,7 @@ Uno | 28.10.2024 | Aleyna Deveci
 Interne iOS APIs | 04.11.2024 | Malte Ruff
 Ionic | 11.11.2024 | Robin Nunkesser
 Flutter | 18.11.2024 | Ahmad Furoogh
+Maestro | 25.11.2024 | Patrycja Grzebski
 Unreal Engine | 02.12.2024 | Alisha Blank
 Kotlin Compose Multiplatform | 09.12.2024 | Tim Quell
 Buildbox | 16.12.2024 | Maeva Ngassa
