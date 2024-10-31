@@ -55,4 +55,5 @@ Video | Terminliche Zuordnung
 [Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1e51846a-5929-405c-81d2-b205009be239) | 10.10.2024
 [Vorlesung 3](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2e330945-5d8a-4bb5-be1e-b20c00997e4f) | 17.10.2024
 [Vorlesung 4](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=23e7399a-c741-48fd-8e85-b21300a42d31) | 24.10.2024
+[Vorlesung 5](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7dabfb7e-0b59-42d5-98cb-b21a00a66645) | 31.10.2024
 
