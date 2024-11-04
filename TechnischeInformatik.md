@@ -32,7 +32,7 @@ In der ISD Companion App sind Übungen zur Vorlesung zu finden.
 ----- | ------
 [Übung 1](./artifacts/ti/TI01.pdf) | [Übung 1 - Lösung](./artifacts/ti/TI01_Loesung.pdf)
 [Übung 2](./artifacts/ti/TI02.pdf) | [Übung 2 - Lösung](./artifacts/ti/TI02_Loesung.pdf)
-[Übung 3](./artifacts/ti/TI03.pdf) | [Übung 2 - Lösung](./artifacts/ti/TI03_Loesung.pdf)
+[Übung 3](./artifacts/ti/TI03.pdf) | [Übung 3 - Lösung](./artifacts/ti/TI03_Loesung.pdf)
 
 
 # Folien
@@ -42,6 +42,7 @@ In der ISD Companion App sind Übungen zur Vorlesung zu finden.
 - [Informationsdarstellung](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI03Informationsdarstellung.pdf)
 - [Boolesche Algebra](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI04BoolescheAlgebra.pdf)
 - [Boolesche Minimierung](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI05BoolescheMinimierung.pdf)
+- [Logische Schaltungen](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI06LogischeSchaltungen.pdf)
 
 # Vorlesungsvideos
 
