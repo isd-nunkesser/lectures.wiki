@@ -34,6 +34,7 @@ In der ISD Companion App sind Übungen zur Vorlesung zu finden.
 [Übung 2](./artifacts/ti/TI02.pdf) | [Übung 2 - Lösung](./artifacts/ti/TI02_Loesung.pdf)
 [Übung 3](./artifacts/ti/TI03.pdf) | [Übung 3 - Lösung](./artifacts/ti/TI03_Loesung.pdf)
 [Übung 4](./artifacts/ti/TI04.pdf) | [Übung 4 - Lösung](./artifacts/ti/TI04_Loesung.pdf)
+[Übung 5](./artifacts/ti/TI05.pdf) | [Übung 5 - Lösung](./artifacts/ti/TI05_Loesung.pdf)
 
 
 # Folien
