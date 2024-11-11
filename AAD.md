@@ -38,9 +38,6 @@ Weiterhin finden Sie auch noch die Videos des Wintersemesters 2020/2021.
 
 Thema | Termin | Vortrag von
 ----- | --------------------- | ------------
-Uno | 28.10.2024 | Aleyna Deveci
-Interne iOS APIs | 04.11.2024 | Malte Ruff
-Ionic | 11.11.2024 | Robin Nunkesser
 Flutter | 18.11.2024 | Ahmad Furoogh
 Maestro | 25.11.2024 | Patrycja Grzebski
 Unreal Engine | 02.12.2024 | Alisha Blank
@@ -55,6 +52,9 @@ Video | Terminliche Zuordnung | Erstellt von
 [Einführung](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=9ff1200d-672c-42e3-81ca-b1f4008f2783) | 23.09.2024 | Robin Nunkesser
 [Artificial Intelligence on Mobile](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1e0e818f-bcc9-42e0-99aa-b1fb00964bfb) | 30.09.2024 | Robin Nunkesser
 [tvOS](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f632f80e-487f-469e-b382-b2020099c948) | 07.10.2024 | Robin Nunkesser
+Uno | 28.10.2024 | Aleyna Deveci
+Interne iOS APIs | 04.11.2024 | Malte Ruff
+[Ionic](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=25ca3b09-33ae-4d76-a12e-b22500f39cb8) | 11.11.2024 | Robin Nunkesser
 
 
 
