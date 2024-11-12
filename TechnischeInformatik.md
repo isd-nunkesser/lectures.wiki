@@ -45,6 +45,7 @@ In der ISD Companion App sind Übungen zur Vorlesung zu finden.
 - [Boolesche Algebra](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI04BoolescheAlgebra.pdf)
 - [Boolesche Minimierung](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI05BoolescheMinimierung.pdf)
 - [Logische Schaltungen](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI06LogischeSchaltungen.pdf)
+- [Endliche Automaten](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI07EndlicheAutomaten.pdf)
 
 # Vorlesungsvideos
 
