@@ -69,6 +69,7 @@ Video | Terminliche Zuordnung
 [Vorlesung 5](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=9f44128c-07d5-46d7-8b9e-b21100dbefbd) | 22.10.2024
 Vorlesung 6 (Aufnahme defekt) | 29.10.2024
 [Vorlesung 7](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ddb0f98e-8acf-4f7a-9fb9-b21f00b422ef)  | 05.11.2024
+[Vorlesung 8](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=bab8f74b-553e-4902-875e-b22601052bca)  | 12.11.2024
 
 ## Wintersemester 2023/2024
 
