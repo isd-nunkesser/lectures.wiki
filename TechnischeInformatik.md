@@ -26,16 +26,21 @@ In der ISD Companion App sind Übungen zur Vorlesung zu finden.
 
 [<img src="./images/Download_on_the_App_Store_Badge_DE_blk_092917.png" height="60" align="top">](https://apps.apple.com/app/id1457002064) [<img src="./images/Download_on_the_Mac_App_Store_Badge_DE_RGB_blk_092917.png" height="60" align="top">](https://apps.apple.com/de/app/isd-companion/id1457002064) [<img src="./images/google-play-badge.png" height="60" align="top">](https://play.google.com/store/apps/details?id=de.hshl.isd.isdcompanion)
 
+In der aktuellen Version sind erst wenige Übungen integriert. Ergänzend gibt es gute externe Seiten zu einigen besprochenen Verfahren auf:
+
+- [Disjunctive Normal Form (DNF) and Conjunctive Normal Form (CNF)](https://www.mathematik.uni-marburg.de/~thormae/lectures/ti1/code/normalform/index.html)
+- [Karnaugh-Veitch Map](https://www.mathematik.uni-marburg.de/~thormae/lectures/ti1/code/karnaughmap/index.html)
+- [Quine–McCluskey algorithm](https://www.mathematik.uni-marburg.de/~thormae/lectures/ti1/code/qmc/index.html)
+
 # Übungen
 
 Übung | Lösung
 ----- | ------
-[Übung 1](./artifacts/ti/TI01.pdf) | [Übung 1 - Lösung](./artifacts/ti/TI01_Loesung.pdf)
-[Übung 2](./artifacts/ti/TI02.pdf) | [Übung 2 - Lösung](./artifacts/ti/TI02_Loesung.pdf)
-[Übung 3](./artifacts/ti/TI03.pdf) | [Übung 3 - Lösung](./artifacts/ti/TI03_Loesung.pdf)
-[Übung 4](./artifacts/ti/TI04.pdf) | [Übung 4 - Lösung](./artifacts/ti/TI04_Loesung.pdf)
-[Übung 5](./artifacts/ti/TI05.pdf) | [Übung 5 - Lösung](./artifacts/ti/TI05_Loesung.pdf)
-
+[Übung Informationsdarstellung](./artifacts/ti/TIUebung01Informationsdarstellung.pdf) | [Übung Informationsdarstellung - Lösung](./artifacts/ti/TIUebung01InformationsdarstellungLoesung.pdf)
+[Übung Boolesche Algebra](./artifacts/ti/TIUebung02BoolescheAlgebra.pdf) | [Übung Boolesche Algebra - Lösung](./artifacts/ti/TIUebung02BoolescheAlgebraLoesung.pdf)
+[Übung Boolesche Minimierung](./artifacts/ti/TIUebung03BoolescheMinimierung.pdf) | [Übung Boolesche Minimierung - Lösung](./artifacts/ti/TIUebung03BoolescheMinimierungLoesung.pdf)
+[Übung Logische Schaltungen](./artifacts/ti/TIUebung04LogischeSchaltungen.pdf) | [Übung Logische Schaltungen - Lösung](./artifacts/ti/TIUebung04LogischeSchaltungenLoesung.pdf)
+[Übung Endliche Automaten](./artifacts/ti/TIUebung05EndlicheAutomaten.pdf) | [Übung Endliche Automaten - Lösung](./artifacts/ti/TIUebung05EndlicheAutomatenLoesung.pdf)
 
 # Folien
 
