@@ -42,6 +42,7 @@ In der aktuellen Version sind erst wenige Übungen integriert. Ergänzend gibt e
 [Übung Logische Schaltungen](./artifacts/ti/TIUebung04LogischeSchaltungen.pdf) | [Übung Logische Schaltungen - Lösung](./artifacts/ti/TIUebung04LogischeSchaltungenLoesung.pdf)
 [Übung Endliche Automaten](./artifacts/ti/TIUebung05EndlicheAutomaten.pdf) | [Übung Endliche Automaten - Lösung](./artifacts/ti/TIUebung05EndlicheAutomatenLoesung.pdf)
 [Übung Zeitverhalten und Hazards](./artifacts/ti/TIUebung06ZeitverhaltenUndHazards.pdf) | [Übung Zeitverhalten und Hazards - Lösung](./artifacts/ti/TIUebung06ZeitverhaltenUndHazardsLoesung.pdf)
+[Übung Software](./artifacts/ti/TIUebung07Software.pdf) | [Übung Software - Lösung](./artifacts/ti/TIUebung07SoftwareLoesung.pdf)
 
 # Folien
 
@@ -53,6 +54,7 @@ In der aktuellen Version sind erst wenige Übungen integriert. Ergänzend gibt e
 - [Logische Schaltungen](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI06LogischeSchaltungen.pdf)
 - [Endliche Automaten](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI07EndlicheAutomaten.pdf)
 - [Zeitverhalten und Hazards](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI08ZeitverhaltenUndHazards.pdf)
+- [Software](https://mymoodle.hshl.de/pluginfile.php/1999141/mod_folder/content/0/TI09Software.pdf)
 
 # Vorlesungsvideos
 
