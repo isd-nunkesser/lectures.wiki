@@ -71,6 +71,7 @@ Vorlesung 6 (Aufnahme defekt) | 29.10.2024
 [Vorlesung 7](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ddb0f98e-8acf-4f7a-9fb9-b21f00b422ef)  | 05.11.2024
 [Vorlesung 8](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=bab8f74b-553e-4902-875e-b22601052bca)  | 12.11.2024
 [Vorlesung 9](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=48c4910c-3f96-4386-8be1-b23400ebb600)  | 26.11.2024
+[Vorlesung 10](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f8210243-f617-482f-a5b6-b23b0112be51) | 03.12.2024
 
 ## Wintersemester 2023/2024
 
