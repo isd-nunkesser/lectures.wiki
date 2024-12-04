@@ -36,7 +36,6 @@ Video | Terminliche Zuordnung | Erstellt von
 
 Thema | Termin | Vortrag von
 ----- | --------------------- | ------------
-Post-Quanten-Kryptografie | 06.12.2024 | Niklas Niggemann
 Integration of Big Data Analysis and Digital Twins for Intelligent System Design | 06.12.2024 | Pinak Ganatra
 HoloTile | 17.01.2025 | Anna-Marija Gen
 
