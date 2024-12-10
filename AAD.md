@@ -39,8 +39,8 @@ Weiterhin finden Sie auch noch die Videos des Wintersemesters 2020/2021.
 Thema | Termin | Vortrag von
 ----- | --------------------- | ------------
 Kotlin Compose Multiplatform | 09.12.2024 | Tim Quell
-Buildbox | 16.12.2024 | Maeva Ngassa
 Unreal Engine | 23.12.2024 | Alisha Blank
+Buildbox | Videoabgabe | Maeva Ngassa
 
 
 ### Vorlesungen
