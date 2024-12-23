@@ -43,6 +43,7 @@ In der aktuellen Version sind erst wenige Übungen integriert. Ergänzend gibt e
 [Übung Endliche Automaten](./artifacts/ti/TIUebung05EndlicheAutomaten.pdf) | [Übung Endliche Automaten - Lösung](./artifacts/ti/TIUebung05EndlicheAutomatenLoesung.pdf)
 [Übung Zeitverhalten und Hazards](./artifacts/ti/TIUebung06ZeitverhaltenUndHazards.pdf) | [Übung Zeitverhalten und Hazards - Lösung](./artifacts/ti/TIUebung06ZeitverhaltenUndHazardsLoesung.pdf)
 [Übung Software](./artifacts/ti/TIUebung07Software.pdf) | [Übung Software - Lösung](./artifacts/ti/TIUebung07SoftwareLoesung.pdf)
+[Probeklausur Teil 1](./artifacts/ti/TIProbeklausurTeil01.pdf) [Probeklausur Teil 1 - Lösung](./artifacts/ti/TIProbeklausurTeil01_Loesung.pdf)
 
 # Folien
 
