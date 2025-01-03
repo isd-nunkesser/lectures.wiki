@@ -38,9 +38,7 @@ Weiterhin finden Sie auch noch die Videos des Wintersemesters 2020/2021.
 
 Thema | Termin | Vortrag von
 ----- | --------------------- | ------------
-Kotlin Compose Multiplatform | 09.12.2024 | Tim Quell
-Unreal Engine | 23.12.2024 | Alisha Blank
-Buildbox | Videoabgabe | Maeva Ngassa
+Ionic / Firebase | 13.01.2025 | Brinda Aurelie Messu
 
 
 ### Vorlesungen
@@ -55,6 +53,8 @@ Interne iOS APIs | 04.11.2024 | Malte Ruff
 [Ionic](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=25ca3b09-33ae-4d76-a12e-b22500f39cb8) | 11.11.2024 | Robin Nunkesser
 Flutter | 18.11.2024 | Ahmad Furoogh
 Maestro | 25.11.2024 | Patrycja Grzebski
+Kotlin Compose Multiplatform | 09.12.2024 | Tim Quell
+Unreal Engine | 23.12.2024 | Alisha Blank
 
 
 
