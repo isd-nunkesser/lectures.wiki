@@ -1,5 +1,14 @@
 # Organisatorisches
 
+## Termin im Sommersemester 2025
+
+In der ersten Vorlesungswoche finden bei mir keine Übungen statt.
+
+Tag | Art | Zeit   | Raum  |
+--- | --- | --- | ---
+Mo | VL | 09:30 - 11:00 | H1.1-E01-140
+Mi | ÜB | 12:00 - 13:30 (gKW) | H4.2-E00-130
+
 ## Modulzugehörigkeit
 
 - FPO 2013: Studienschwerpunkt II

@@ -1,5 +1,14 @@
 # Organisatorisches
 
+## Termin im Sommersemester 2025
+
+In der ersten Vorlesungswoche finden bei mir keine Übungen statt.
+
+Tag | Art | Zeit   | Raum  |
+--- | --- | --- | ---
+Di | VL | 10:00 - 13:00 | H1.1-E01-160
+Fr | ÜB | 10:00 - 13:00 | H3.3-E01-160
+
 ## Modulzugehörigkeit
 
 - ISD FPO 2013: Moderne Computersysteme II
