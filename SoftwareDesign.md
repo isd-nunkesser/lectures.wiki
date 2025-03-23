@@ -22,7 +22,7 @@ Fr | ÜB | 10:00 - 13:00 | H3.3-E01-160
 - Vorlesungsübergreifendes Projekt
     + Software Design (Wiki) 
     + App Frontends / Embedded Systems II (Code)		
-- [GitHub Assignment](https://classroom.github.com/a/YkI-c4hZ)
+- [GitHub Assignment](https://classroom.github.com/a/AqJoqJqb)
 
 ## Lehrbuch
 

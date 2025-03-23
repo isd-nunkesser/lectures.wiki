@@ -18,7 +18,7 @@ Mi | ÜB | 12:00 - 13:30 (gKW) | H4.2-E00-130
 
 - Abgabe eines Projekts bis zum Beginn der Prüfungsphase
 - Teams bis 3 Personen möglich 
-- [GitHub Assignment](https://classroom.github.com/a/6X6R90wl)
+- [GitHub Assignment](https://classroom.github.com/a/XyfvJt2G)
 
 ### Mögliche Projekte
 
