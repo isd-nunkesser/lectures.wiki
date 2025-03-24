@@ -44,6 +44,13 @@ Mi | ÜB | 12:00 - 13:30 (gKW) | H4.2-E00-130
 - [Ports](https://github.com/Italbytz/nuget-ports-algorithms)
 - [Adapters](https://github.com/Italbytz/nuget-adapters-algorithms)
 
+## Sommersemester 2025
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d072bdd0-f186-4998-9044-b2aa00a84d78) | 24.03.2025
+
+
 ## Sommersemester 2024
 
 Video | Terminliche Zuordnung 
