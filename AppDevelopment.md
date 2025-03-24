@@ -16,6 +16,7 @@ Do | ÜB | 09:30 - 11:00 | H3.3-E01-220
 
 ## Prüfungsform
 
+- Präsentation (5-15 Minuten) einer Vorabgabeversion in der Vorlesung der letzten Vorlesungswoche
 - Abgabe eines Projekts bis zum Beginn der Prüfungsphase
 - Teams bis 3 Personen möglich 
 - [GitHub Assignment](https://classroom.github.com/a/h9na9l55)

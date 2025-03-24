@@ -16,6 +16,7 @@ Mi | ÜB | 12:00 - 13:30 (gKW) | H4.2-E00-130
 
 ## Prüfungsform
 
+- Präsentation (5-15 Minuten) einer Vorabgabeversion in der Vorlesung der letzten Vorlesungswoche
 - Abgabe eines Projekts bis zum Beginn der Prüfungsphase
 - Teams bis 3 Personen möglich 
 - [GitHub Assignment](https://classroom.github.com/a/XyfvJt2G)

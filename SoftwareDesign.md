@@ -17,6 +17,7 @@ Fr | ÜB | 10:00 - 13:00 | H3.3-E01-160
 
 ## Prüfungsform
 
+- Präsentation (5-15 Minuten) einer Vorabgabeversion in der Vorlesung der letzten Vorlesungswoche
 - Abgabe eines Projekt(artefakt)s bis zum Beginn der Prüfungsphase
 - Teams bis 4 Personen möglich 
 - Vorlesungsübergreifendes Projekt
