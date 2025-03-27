@@ -28,13 +28,23 @@ Mi | ÜB | 10:00 - 11:30 | H3.3-E01-160
 ## Lehrbuch
 
 - [App Engineering](https://link.springer.com/book/10.1007/978-3-662-67476-5)
-- [Folien](https://isd-nunkesser.github.io/slides/ISDBlackbook.html)
+- [Folien (online)](https://isd-nunkesser.github.io/slides/ISDBlackbook.html)
 
 ![](./images/timeline.svg)
+
+# Folien
+
+
 
 # Vorlesungsvideos
 
 Im Folgenden finden Sie Links zu ungeschnittenen Vorlesungsvideos.
+
+## Sommersemester 2025
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d2cf8912-4e9f-4931-87dd-b2ad00a7780f) | 25.03.2025
 
 ## Sommersemester 2024
 

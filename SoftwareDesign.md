@@ -28,9 +28,13 @@ Fr | ÜB | 10:00 - 13:00 | H3.3-E01-160
 ## Lehrbuch
 
 - [App Engineering](https://link.springer.com/book/10.1007/978-3-662-67476-5)
-- [Folien](https://isd-nunkesser.github.io/slides/ISDBlackbook.html)
+- [Folien (online)](https://isd-nunkesser.github.io/slides/ISDBlackbook.html)
 
 ![](./images/timeline.svg)
+
+# Folien
+
+
 
 # Vorlesungsvideos
 
