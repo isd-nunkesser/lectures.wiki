@@ -44,6 +44,12 @@ Mi | ÜB | 12:00 - 13:30 (gKW) | H4.2-E00-130
 - [Ports](https://github.com/Italbytz/nuget-ports-algorithms)
 - [Adapters](https://github.com/Italbytz/nuget-adapters-algorithms)
 
+# Folien
+
+- [Einführung](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI01Einfuehrung.pdf)
+
+# Vorlesungsvideos
+
 ## Sommersemester 2025
 
 Video | Terminliche Zuordnung 

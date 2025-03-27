@@ -34,6 +34,8 @@ Fr | ÜB | 10:00 - 13:00 | H3.3-E01-160
 
 # Folien
 
+- [App Engineering](https://mymoodle.hshl.de/pluginfile.php/2017631/mod_folder/content/0/SD01AppEngineering.pdf)
+- [Essence](https://mymoodle.hshl.de/pluginfile.php/2017631/mod_folder/content/0/SD02Essence.pdf)
 
 
 # Vorlesungsvideos
