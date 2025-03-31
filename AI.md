@@ -55,6 +55,7 @@ Mi | ÜB | 12:00 - 13:30 (gKW) | H4.2-E00-130
 Video | Terminliche Zuordnung 
 --- | --- 
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d072bdd0-f186-4998-9044-b2aa00a84d78) | 24.03.2025
+[Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=476f2e2e-d333-41ec-ac70-b2b10096a283) | 31.03.2025
 
 
 ## Sommersemester 2024
