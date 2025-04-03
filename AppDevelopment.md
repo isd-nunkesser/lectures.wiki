@@ -30,6 +30,13 @@ Do | ÜB | 09:30 - 11:00 | H3.3-E01-220
 
 Im Folgenden finden Sie Links zu ungeschnittenen Vorlesungsvideos.
 
+
+## Sommersemester 2025
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3696069b-cfa0-4f70-9679-b2b400af62fa) | 03.04.2025
+
 ## Sommersemester 2024
 
 Video | Terminliche Zuordnung 
