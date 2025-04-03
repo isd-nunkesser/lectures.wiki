@@ -35,6 +35,7 @@ Mi | ÜB | 10:00 - 11:30 | H3.3-E01-160
 # Folien
 
 - [Technik und Architektur (Mobile)](https://mymoodle.hshl.de/pluginfile.php/2017632/mod_folder/content/0/AF01TechnikUndArchitekturMobile.pdf)
+- [Navigation und Qualitätssicherung](https://mymoodle.hshl.de/pluginfile.php/2017632/mod_folder/content/0/AF02NavigationUndQS.pdf)
 
 
 # Vorlesungsvideos

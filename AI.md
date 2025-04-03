@@ -47,6 +47,8 @@ Mi | ÜB | 12:00 - 13:30 (gKW) | H4.2-E00-130
 # Folien
 
 - [Einführung](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI01Einfuehrung.pdf)
+- [Intelligente Agenten](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI02IntelligenteAgenten.pdf)
+- [Suchprobleme](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI03Suchprobleme.pdf)
 
 # Vorlesungsvideos
 
