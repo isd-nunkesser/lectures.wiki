@@ -45,6 +45,7 @@ Fr | ÜB | 10:00 - 13:00 | H3.3-E01-160
 Video | Terminliche Zuordnung 
 --- | --- 
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=55ec403f-cd3f-41a0-80a8-b2ac00950692) | 25.03.2025
+[Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=75368cfa-225c-413f-8542-b2b4007ab7d3) | 01.04.2025
 
 ## Sommersemester 2024
 
