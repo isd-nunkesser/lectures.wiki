@@ -42,6 +42,7 @@ Im Folgenden finden Sie Links zu ungeschnittenen Vorlesungsvideos.
 Video | Terminliche Zuordnung 
 --- | --- 
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3696069b-cfa0-4f70-9679-b2b400af62fa) | 03.04.2025
+[Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=240c7b2c-2312-4ddb-9a47-b2bb00c332d0) | 10.04.2025
 
 ## Sommersemester 2024
 
