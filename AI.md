@@ -50,6 +50,7 @@ Mi | ÜB | 12:00 - 13:30 (gKW) | H4.2-E00-130
 - [Intelligente Agenten](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI02IntelligenteAgenten.pdf)
 - [Suchprobleme](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI03Suchprobleme.pdf)
 - [Suchen in komplexen Umgebungen](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI04SucheInKomplexenUmgebungen.pdf)
+- [Beschränkte Optimierung](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI05BeschraenkteOptimierung.pdf)
 
 # Vorlesungsvideos
 
@@ -60,6 +61,7 @@ Video | Terminliche Zuordnung
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d072bdd0-f186-4998-9044-b2aa00a84d78) | 24.03.2025
 [Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=476f2e2e-d333-41ec-ac70-b2b10096a283) | 31.03.2025
 [Vorlesung 3](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=17920411-d5a9-4315-abab-b2b80097fb5b) | 07.04.2025
+[Vorlesung 4](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=c137abc0-47f2-47dc-9fd6-b2bf00922f09) | 14.04.2025
 
 
 ## Sommersemester 2024
