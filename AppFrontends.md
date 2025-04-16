@@ -36,6 +36,7 @@ Mi | ÜB | 10:00 - 11:30 | H3.3-E01-160
 
 - [Technik und Architektur (Mobile)](https://mymoodle.hshl.de/pluginfile.php/2017632/mod_folder/content/0/AF01TechnikUndArchitekturMobile.pdf)
 - [Navigation und Qualitätssicherung](https://mymoodle.hshl.de/pluginfile.php/2017632/mod_folder/content/0/AF02NavigationUndQS.pdf)
+- [UI-Grundlagen](https://mymoodle.hshl.de/pluginfile.php/2017632/mod_folder/content/0/AF03UIGrundlagen.pdf)
 
 
 # Vorlesungsvideos
@@ -49,6 +50,7 @@ Video | Terminliche Zuordnung
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d2cf8912-4e9f-4931-87dd-b2ad00a7780f) | 25.03.2025
 [Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7934d1a0-b86f-43e5-b756-b2b400945529) | 01.04.2025
 [Vorlesung 3](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f3f6e1e8-f043-421e-a65f-b2ba00bfa5fc) | 08.04.2025
+[Vorlesung 4](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a5d54b2d-8b04-4161-a9c5-b2c100766e04) | 15.04.2025
 
 ## Sommersemester 2024
 
