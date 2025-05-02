@@ -40,6 +40,8 @@ Fr | ÜB | 10:00 - 13:00 | H3.3-E01-160
 - [Ideenentwicklung](https://mymoodle.hshl.de/pluginfile.php/2017631/mod_folder/content/0/SD04Ideenentwicklung.pdf)
 - [Anforderungsmanagement](https://mymoodle.hshl.de/pluginfile.php/2017631/mod_folder/content/0/SD05Anforderungsmanagement.pdf)
 - [Technik und Architektur](https://mymoodle.hshl.de/pluginfile.php/2017631/mod_folder/content/0/SD06TechnikUndArchitektur.pdf)
+- [GitHub Copilot](https://mymoodle.hshl.de/pluginfile.php/2017631/mod_folder/content/0/SD07GitHubCopilot.pdf)
+- [Benutzerschnittstelle](https://mymoodle.hshl.de/pluginfile.php/2017631/mod_folder/content/0/SD08Benutzerschnittstelle.pdf)
 
 
 # Vorlesungsvideos
