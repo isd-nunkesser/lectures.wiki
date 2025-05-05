@@ -51,6 +51,10 @@ Mi | ÜB | 12:00 - 13:30 (gKW) | H4.2-E00-130
 - [Suchprobleme](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI03Suchprobleme.pdf)
 - [Suchen in komplexen Umgebungen](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI04SucheInKomplexenUmgebungen.pdf)
 - [Beschränkte Optimierung](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI05BeschraenkteOptimierung.pdf)
+- [Adversariale Suche und Spiele](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI06AdversarialeSuche.pdf)
+- [Constraint-Satisfaction Probleme](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI07ConstraintSatisfaction.pdf)
+- [Automatisches Planen](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI08AutomatischesPlanen.pdf)
+- [Lernen aus Beispielen](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI09LernenAusBeispielen.pdf)
 
 # Vorlesungsvideos
 
