@@ -42,6 +42,8 @@ Fr | ÜB | 10:00 - 13:00 | H3.3-E01-160
 - [Technik und Architektur](https://mymoodle.hshl.de/pluginfile.php/2017631/mod_folder/content/0/SD06TechnikUndArchitektur.pdf)
 - [GitHub Copilot](https://mymoodle.hshl.de/pluginfile.php/2017631/mod_folder/content/0/SD07GitHubCopilot.pdf)
 - [Benutzerschnittstelle](https://mymoodle.hshl.de/pluginfile.php/2017631/mod_folder/content/0/SD08Benutzerschnittstelle.pdf)
+- [Faktor Mensch](https://mymoodle.hshl.de/pluginfile.php/2017631/mod_folder/content/0/SDFaktorMensch.pdf) 
+- [Golden Rules](https://mymoodle.hshl.de/pluginfile.php/2017631/mod_folder/content/0/SDGoldenRules.pdf) 
 
 
 # Vorlesungsvideos
