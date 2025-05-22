@@ -1,7 +1,7 @@
 # Themen für Projekt- oder Bachelorarbeiten
 
 - [ISD Companion App](ISDCompanion)
-- [ML.NEt](MLNET)
+- [ML.NET](MLNET)
 
 Interessante Themen und Technologien, auf deren Basis ggfs. auch Arbeiten möglich wären:
 

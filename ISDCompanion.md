@@ -23,6 +23,14 @@ Hier ein paar ausgewählte konkrete Verbesserungsmöglichkeiten:
 - Erweiterung um Aufgaben oder Demonstratoren außerhalb von Betriebssysteme / Netzwerke
 - Welche Aufgaben oder Demonstratoren hätten sie oder ihre Kommilitonen im Studium als hilfreich empfunden?
 
+#### Technische Informatik
+
+- Seit dem Wintersemester 2024 / 2025 gibt es auch erste Übungsaufgaben zur Vorlesung Technische Informatik
+- Hier fehlen auf jeden Fall noch gute Aufgaben beispielsweise zu
+    + KV-Diagramme
+    + QuineMcCluskey Algorithmus
+    + ...
+
 ### Existierende Übungsaufgaben aufwerten
 
 - Mindestens das Quiz könnte noch deutlich verbessert werden
