@@ -5,7 +5,6 @@ Im Folgenden finden sie eine Liste von Unternehmen, bei denen Studierende der HS
 Unternehmen | Kontaktaufnahme
 ----------- | ---------------
 [adesso](https://www.adesso.de/de/) | [Kontaktaufnahme](https://www.adesso.de/de/kontakt/kontakt-karriere.jsp)
-[adesso mobile](https://www.adesso-mobile.de) | [Kontaktaufnahme](https://www.adesso-mobile.de/karriere/bewerbungsprozess/)
 [arvato](https://www.arvato-systems.de) | [Kontaktaufnahme](https://www.arvato-systems.de/loesungen-technologien/loesungen/scm-logistik/platbricks#668) 
 [Conciso](https://conciso.de) | [Kontaktaufnahme](https://conciso.de/jobs/)
 [Davaso](https://www.davaso.de) | [Kontaktaufnahme](https://www.davaso.de/arbeiten-bei-davaso/)
@@ -13,3 +12,4 @@ Unternehmen | Kontaktaufnahme
 [itemis](https://www.itemis.com) | [Kontaktaufnahme](https://www.itemis.com/karriere#it-headline-lebe-deine-passion)
 [Programmierbude Geduhn](https://www.programmierbu.de) | [Kontaktaufnahme](https://www.programmierbu.de/kontakt/)
 [reimedia](https://reimedia.de) |  [Kontaktaufnahme](https://reimedia.de/digitalagentur/jobs/)
+[vitroconnect](https://www.vitroconnect.com) | [Kontaktaufnahme](https://www.vitroconnect.com/de/karriere/)
