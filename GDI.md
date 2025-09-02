@@ -1,0 +1,34 @@
+# Organisatorisches
+
+## Termin im Wintersemester 2025/2026
+
+In der ersten Vorlesungswoche finden bei mir keine Übungen statt.
+
+Tag | Art | Zeit   | Raum  |
+--- | --- | --- | ---
+Di | VL | 10:00 - 11:30 | Hörsaal HAM 4
+Di | ÜB | 12:00 - 13:30 | PC-Pool H4.1-E00-130
+
+## Modulzugehörigkeit
+
+- ISD FPO 2013: Grundlagen der Informatik I
+- ISD FPO 2018: Grundlagen der Informatik I
+
+## Prüfungsform
+
+- Klausur im Prüfungszeitraum
+- Zusammen mit Grundlagen der Programmierung
+- Anteil 90 Minuten
+
+## ISD Companion App
+
+In der ISD Companion App sind Übungen zur Vorlesung zu finden.
+
+[<img src="./images/Download_on_the_App_Store_Badge_DE_blk_092917.png" height="60" align="top">](https://apps.apple.com/app/id1457002064) [<img src="./images/Download_on_the_Mac_App_Store_Badge_DE_RGB_blk_092917.png" height="60" align="top">](https://apps.apple.com/de/app/isd-companion/id1457002064) [<img src="./images/google-play-badge.png" height="60" align="top">](https://play.google.com/store/apps/details?id=de.hshl.isd.isdcompanion)
+
+In der aktuellen Version sind erst wenige Übungen integriert. Ergänzend gibt es gute externe Seiten zu einigen besprochenen Verfahren auf:
+
+- [Disjunctive Normal Form (DNF) and Conjunctive Normal Form (CNF)](https://www.mathematik.uni-marburg.de/~thormae/lectures/ti1/code/normalform/index.html)
+- [Karnaugh-Veitch Map](https://www.mathematik.uni-marburg.de/~thormae/lectures/ti1/code/karnaughmap/index.html)
+- [Quine–McCluskey algorithm](https://www.mathematik.uni-marburg.de/~thormae/lectures/ti1/code/qmc/index.html)
+

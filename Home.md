@@ -7,7 +7,7 @@
 
 ## 1. Semester
 
-- [Technische Informatik](TechnischeInformatik)
+- [Grundlagen der Informatik](GDI)
 
 ## 3. Semester
 
