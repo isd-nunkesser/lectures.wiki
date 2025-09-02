@@ -26,7 +26,7 @@
 
 ## 7. Semester
 
-- [Advanced App Development](AAD)
+- [Angewandte Künstliche Intelligenz](AKI)
 - [Interaktive Grafikanwendungen](IGA)
 - [Intelligent Systems in Theory and Practice](ISTP)
 - [IT Consulting](ITConsulting)

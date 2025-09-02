@@ -18,7 +18,7 @@
 
 [Künstliche Intelligenz](AI)
 #### 7. Semester
-[Advanced App Development](AAD)
+[Angewandte Künstliche Intelligenz](AKI)
 
 [Interaktive Grafikanwendungen](IGA)
 

@@ -12,8 +12,7 @@ Mi | ÜB | 13:15 - 14:45 | H4.2-E00-130
 
 ## Modulzugehörigkeit
 
-- FPO 2013: Studienschwerpunkt III: Mobile Computing
-- FPO 2018: Studienschwerpunkt III: Mobile Computing
+- FPO 2018: Studienschwerpunkt III: KI-gestützte Softwareentwicklung
 
 ## Lehrbuch
 

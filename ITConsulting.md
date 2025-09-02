@@ -4,12 +4,11 @@
 
 Tag | Zeit   | Raum  |
 --- | --- | ---
-Do | 13:00 - 14:30 | H1.1-E01-160
+Mo | 11:00 - 12:30 | H4.2-E00-100
 
 
 ## Modulzugehörigkeit
 
-- ISD FPO 2013: Studienschwerpunkt III: Mobile Computing
 - ISD FPO 2018: Ausgewählte Anwendungen und Praxisfelder
 
 ## Prüfungsform
