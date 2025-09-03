@@ -20,6 +20,11 @@ Di | ÜB | 12:00 - 13:30 | PC-Pool H4.1-E00-130
 - Zusammen mit Grundlagen der Programmierung
 - Anteil 90 Minuten
 
+## Lehrbuch
+
+- [Grundlagen der Technischen Informatik](https://doi.org/10.3139/9783446478138)
+- [Theoretische Informatik](https://doi.org/10.3139/9783446472563)
+
 ## ISD Companion App
 
 In der ISD Companion App sind Übungen zur Vorlesung zu finden.
