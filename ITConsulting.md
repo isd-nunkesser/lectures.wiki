@@ -1,6 +1,6 @@
 # Organisatorisches
 
-## Termin im Wintersemester 2024/2025
+## Termin im Wintersemester 2025/2026
 
 Tag | Zeit   | Raum  |
 --- | --- | ---

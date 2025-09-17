@@ -1,13 +1,13 @@
 # Organisatorisches
 
-## Termin im Wintersemester 2024/2025
+## Termin im Wintersemester 2025/2026
 
 In der ersten Vorlesungswoche finden bei mir keine Übungen statt.
 
 Tag | Art | Zeit   | Raum  |
 --- | --- | --- | ---
-Mi | VL | 11:15 - 12:45 | HS1-E02-010
-Mi | ÜB | 13:15 - 14:45 | H4.2-E00-130
+Mi | VL | 09:30 - 11:00 | H7.2-E00-020
+Fr | ÜB | 09:30 - 11:00 | H4.2-E00-140
 
 
 ## Modulzugehörigkeit
