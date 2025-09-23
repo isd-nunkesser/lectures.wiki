@@ -42,6 +42,16 @@ In der aktuellen Version sind erst wenige Übungen integriert. Ergänzend gibt e
 - [Einführung](https://mymoodle.hshl.de/pluginfile.php/2036853/mod_folder/content/0/GDI01Einfuehrung.pdf)
 - [Computersysteme](https://mymoodle.hshl.de/pluginfile.php/2036853/mod_folder/content/0/GDI02Computersysteme.pdf)
 
+# Vorlesungsvideos
+
+Im Folgenden finden Sie Links zu Vorlesungsvideos. 
+
+## Wintersemester 2025/2026
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7c97e9cf-7d2c-4824-98d3-b36100ca36e2) | 23.09.2025
+
 
 
 
