@@ -6,7 +6,7 @@ In der ersten Vorlesungswoche finden bei mir keine Übungen statt.
 
 Tag | Art | Zeit   | Raum  |
 --- | --- | --- | ---
-Di | VL | 10:00 - 11:30 | Hörsaal HAM 4
+Di | VL | 10:00 - 11:30 | Hörsaal HAM 3
 Di | ÜB | 12:00 - 13:30 | PC-Pool H4.1-E00-130
 
 ## Modulzugehörigkeit

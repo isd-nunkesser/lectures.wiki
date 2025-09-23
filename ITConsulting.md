@@ -30,6 +30,12 @@ Als Prüfungsleistung geben sie eine Dokumentation des Prozesses ab. Zusätzlich
 
 Im Folgenden finden Sie Links zu den Vorlesungsvideos. 
 
+## Wintersemester 2025/2026
+
+Video | Terminliche Zuordnung 
+----- | --------------------- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e7594adc-53ff-4d7b-a960-b361007ef819) | 23.09.2025
+
 ## Wintersemester 2024/2025
 
 Video | Terminliche Zuordnung 
