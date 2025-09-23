@@ -37,3 +37,11 @@ In der aktuellen Version sind erst wenige Übungen integriert. Ergänzend gibt e
 - [Karnaugh-Veitch Map](https://www.mathematik.uni-marburg.de/~thormae/lectures/ti1/code/karnaughmap/index.html)
 - [Quine–McCluskey algorithm](https://www.mathematik.uni-marburg.de/~thormae/lectures/ti1/code/qmc/index.html)
 
+# Folien
+
+- [Einführung](https://mymoodle.hshl.de/pluginfile.php/2036853/mod_folder/content/0/GDI01Einfuehrung.pdf)
+- [Computersysteme](https://mymoodle.hshl.de/pluginfile.php/2036853/mod_folder/content/0/GDI02Computersysteme.pdf)
+
+
+
+
