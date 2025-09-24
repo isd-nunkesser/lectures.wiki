@@ -25,6 +25,14 @@ Für die Prüfung sollten Teams gebildet werden. Bestandteil der Prüfung sind:
 
 Als Prüfungsleistung geben sie eine Dokumentation des Prozesses ab. Zusätzlich halten sie eine Präsentation (5-15 Minuten) einer Vorabgabeversion in der Vorlesung der letzten Vorlesungswoche. Die Form der Durchführung und Dokumentation können sie selbst bestimmen. In der Vorlesung werde ich eine sehr strukturierte Variante vorschlagen ([Designer's Workbook](https://page.ideo.com/design-thinking-edu-toolkit)). Eine Möglichkeit den Prozess zu dokumentieren ist ein Wiki. Ein entsprechendes Repository können sie wie gewohnt über ein [GitHub Assignment](https://classroom.github.com/a/Qa4QYt4a) bekommen. Als Grundlage können Sie dann gerne das [Beispiel-Wiki](https://github.com/RobinNunkesser/designers-workbook/wiki) nutzen.
 
+# Folien
+
+- [Kreative Problemlösung](https://mymoodle.hshl.de/pluginfile.php/2036868/mod_folder/content/0/ITC01KreativeProblemloesung.pdf)
+- [Design Thinking](https://mymoodle.hshl.de/pluginfile.php/2036868/mod_folder/content/0/ITC02DesignThinking.pdf)
+- [Designer's Workbook](https://mymoodle.hshl.de/pluginfile.php/2036868/mod_folder/content/0/ITC03DesignersWorkbook.pdf)
+
+
+
 
 # Vorlesungsvideos
 
