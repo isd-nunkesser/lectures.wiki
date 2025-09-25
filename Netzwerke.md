@@ -44,16 +44,16 @@ In der ISD Companion App sind viele Übungen zur Vorlesung zu finden.
 
 # Folien
 
-- [Grundlagen der Informationstechnik](https://mymoodle.hshl.de/pluginfile.php/1999142/mod_folder/content/0/CN01GrundlagenInformationstechnik.pdf)
-- [Grundlagen der Computervernetzung](https://mymoodle.hshl.de/pluginfile.php/1999142/mod_folder/content/0/CN02NetzwerkeGrundlagen.pdf)
-- [Protokolle und Protokollschichten](https://mymoodle.hshl.de/pluginfile.php/1999142/mod_folder/content/0/CN03Protokolle.pdf)
-- [Bitübertragungsschicht](https://mymoodle.hshl.de/pluginfile.php/1999142/mod_folder/content/0/CN04Bituebertragungsschicht.pdf)
-- [Sicherungsschicht](https://mymoodle.hshl.de/pluginfile.php/1999142/mod_folder/content/0/CN05Sicherungsschicht.pdf)
-- [Vermittlungsschicht](https://mymoodle.hshl.de/pluginfile.php/1999142/mod_folder/content/0/CN06Vermittlungsschicht.pdf)
-- [Transportschicht](https://mymoodle.hshl.de/pluginfile.php/1999142/mod_folder/content/0/CN07Transportschicht.pdf)
-- [Anwendungsschicht](https://mymoodle.hshl.de/pluginfile.php/1999142/mod_folder/content/0/CN08Anwendungsschicht.pdf)
-- [Netzwerkvirtualisierung](https://mymoodle.hshl.de/pluginfile.php/1999142/mod_folder/content/0/CN09Netzwerkvirtualisierung.pdf)
-- [Kommandozeilenwerkzeuge](https://mymoodle.hshl.de/pluginfile.php/1999142/mod_folder/content/0/CN10Kommandozeilenwerkzeuge.pdf)
+- [Grundlagen der Informationstechnik](https://mymoodle.hshl.de/pluginfile.php/2037415/mod_folder/content/0/CN01GrundlagenInformationstechnik.pdf)
+- [Grundlagen der Computervernetzung](https://mymoodle.hshl.de/pluginfile.php/2037415/mod_folder/content/0/CN02NetzwerkeGrundlagen.pdf)
+- [Protokolle und Protokollschichten](https://mymoodle.hshl.de/pluginfile.php/2037415/mod_folder/content/0/CN03Protokolle.pdf)
+- [Bitübertragungsschicht](https://mymoodle.hshl.de/pluginfile.php/2037415/mod_folder/content/0/CN04Bituebertragungsschicht.pdf)
+- [Sicherungsschicht](https://mymoodle.hshl.de/pluginfile.php/2037415/mod_folder/content/0/CN05Sicherungsschicht.pdf)
+- [Vermittlungsschicht](https://mymoodle.hshl.de/pluginfile.php/2037415/mod_folder/content/0/CN06Vermittlungsschicht.pdf)
+- [Transportschicht](https://mymoodle.hshl.de/pluginfile.php/2037415/mod_folder/content/0/CN07Transportschicht.pdf)
+- [Anwendungsschicht](https://mymoodle.hshl.de/pluginfile.php/2037415/mod_folder/content/0/CN08Anwendungsschicht.pdf)
+- [Netzwerkvirtualisierung](https://mymoodle.hshl.de/pluginfile.php/2037415/mod_folder/content/0/CN09Netzwerkvirtualisierung.pdf)
+- [Kommandozeilenwerkzeuge](https://mymoodle.hshl.de/pluginfile.php/2037415/mod_folder/content/0/CN10Kommandozeilenwerkzeuge.pdf)
 
 
 # Vorlesungsvideos
