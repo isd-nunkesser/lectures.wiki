@@ -42,6 +42,8 @@ In der aktuellen Version sind erst wenige Übungen integriert. Ergänzend gibt e
 Übung | Lösung
 ----- | ------
 [Übung Informationsdarstellung](./artifacts/gdi/GDIUebung01Informationsdarstellung.pdf) | [Übung Informationsdarstellung - Lösung](./artifacts/gdi/GDIUebung01InformationsdarstellungLoesung.pdf)
+[Übung Boolesche Algebra](./artifacts/gdi/GDIUebung02BoolescheAlgebra.pdf) | [Übung Boolesche Algebra - Lösung](./artifacts/gdi/GDIUebung02BoolescheAlgebraLoesung.pdf)
+
 
 
 # Folien
