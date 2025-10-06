@@ -30,6 +30,8 @@ Als Prüfungsleistung geben sie eine Dokumentation des Prozesses ab. Zusätzlich
 - [Kreative Problemlösung](https://mymoodle.hshl.de/pluginfile.php/2036868/mod_folder/content/0/ITC01KreativeProblemloesung.pdf)
 - [Design Thinking](https://mymoodle.hshl.de/pluginfile.php/2036868/mod_folder/content/0/ITC02DesignThinking.pdf)
 - [Designer's Workbook](https://mymoodle.hshl.de/pluginfile.php/2036868/mod_folder/content/0/ITC03DesignersWorkbook.pdf)
+- [Planungs- und Kreativitätstechniken](https://mymoodle.hshl.de/pluginfile.php/2036868/mod_folder/content/0/ITC04Kreativitaetstechniken.pdf)
+- [Beratung](https://mymoodle.hshl.de/pluginfile.php/2036868/mod_folder/content/0/ITC05Beratung.pdf)
 
 
 
