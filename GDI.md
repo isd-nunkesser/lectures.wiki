@@ -51,6 +51,7 @@ In der aktuellen Version sind erst wenige Übungen integriert. Ergänzend gibt e
 - [Einführung](https://mymoodle.hshl.de/pluginfile.php/2036853/mod_folder/content/0/GDI01Einfuehrung.pdf)
 - [Computersysteme](https://mymoodle.hshl.de/pluginfile.php/2036853/mod_folder/content/0/GDI02Computersysteme.pdf)
 - [Informationsdarstellung](https://mymoodle.hshl.de/pluginfile.php/2036853/mod_folder/content/0/GDI03Informationsdarstellung.pdf)
+- [Boolesche Algebra](https://mymoodle.hshl.de/pluginfile.php/2036853/mod_folder/content/0/GDI04BoolescheAlgebra.pdf)
 
 # Vorlesungsvideos
 
@@ -62,6 +63,7 @@ Video | Terminliche Zuordnung
 --- | --- 
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7c97e9cf-7d2c-4824-98d3-b36100ca36e2) | 23.09.2025
 [Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ca5e7273-4142-46e0-ba29-b36800a8c40f) | 30.09.2025
+[Vorlesung 3](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3b48c06d-4c09-480d-b8e1-b36f00ad953f) | 07.10.2025
 
 
 
