@@ -47,6 +47,7 @@ Video | Terminliche Zuordnung
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=e7594adc-53ff-4d7b-a960-b361007ef819) | 22.09.2025
 [Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6f5b9d75-b8db-433f-97ae-b3680079e732) | 29.09.2025
 [Vorlesung 3](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2fb0a409-5424-4160-9791-b36e00b9148a) | 06.10.2025
+[Vorlesung 4](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=5ad5f4b8-5d3c-4d2d-a716-b37500d1aea7) | 13.10.2025
 
 ## Wintersemester 2024/2025
 
