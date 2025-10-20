@@ -17,3 +17,11 @@ Mi | ÜB | 11:00 - 11:45 | H3.3-E01-220
 
 - Präsentation und Demonstrationscode zu einem ausgewählten Thema
 - Möglichst schnelle Themenwahl
+
+## Wintersemester 2025/2026
+
+### Geplante Themen
+
+Thema | Termin | Vortrag von
+----- | --------------------- | ------------
+ DuckDB / MotherDuck | 28.11.2025 | Niklas Niggemann
