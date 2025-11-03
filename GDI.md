@@ -45,6 +45,7 @@ In der aktuellen Version sind erst wenige Übungen integriert. Ergänzend gibt e
 [Übung Boolesche Algebra](./artifacts/gdi/GDIUebung02BoolescheAlgebra.pdf) | [Übung Boolesche Algebra - Lösung](./artifacts/gdi/GDIUebung02BoolescheAlgebraLoesung.pdf)
 [Übung Boolesche Minimierung](./artifacts/gdi/GDIUebung03BoolescheMinimierung.pdf) |  [Übung Boolesche Minimierung - Lösung](./artifacts/gdi/GDIUebung03BoolescheMinimierung_Loesung.pdf)
 [Übung Logische Schaltungen](./artifacts/gdi/GDIUebung04LogischeSchaltungen.pdf) [Übung Logische Schaltungen - Lösung](./artifacts/gdi/GDIUebung04LogischeSchaltungen_Loesung.pdf)
+[Übung Endliche Automaten](./artifacts/gdi/GDIUebung05EndlicheAutomaten.pdf) [Übung Endliche Automaten - Lösung](./artifacts/gdi/GDIUebung05EndlicheAutomaten_Loesung.pdf)
 
 
 
