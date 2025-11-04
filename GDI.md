@@ -44,8 +44,8 @@ In der aktuellen Version sind erst wenige Übungen integriert. Ergänzend gibt e
 [Übung Informationsdarstellung](./artifacts/gdi/GDIUebung01Informationsdarstellung.pdf) | [Übung Informationsdarstellung - Lösung](./artifacts/gdi/GDIUebung01InformationsdarstellungLoesung.pdf)
 [Übung Boolesche Algebra](./artifacts/gdi/GDIUebung02BoolescheAlgebra.pdf) | [Übung Boolesche Algebra - Lösung](./artifacts/gdi/GDIUebung02BoolescheAlgebraLoesung.pdf)
 [Übung Boolesche Minimierung](./artifacts/gdi/GDIUebung03BoolescheMinimierung.pdf) |  [Übung Boolesche Minimierung - Lösung](./artifacts/gdi/GDIUebung03BoolescheMinimierung_Loesung.pdf)
-[Übung Logische Schaltungen](./artifacts/gdi/GDIUebung04LogischeSchaltungen.pdf) [Übung Logische Schaltungen - Lösung](./artifacts/gdi/GDIUebung04LogischeSchaltungen_Loesung.pdf)
-[Übung Endliche Automaten](./artifacts/gdi/GDIUebung05EndlicheAutomaten.pdf) [Übung Endliche Automaten - Lösung](./artifacts/gdi/GDIUebung05EndlicheAutomaten_Loesung.pdf)
+[Übung Logische Schaltungen](./artifacts/gdi/GDIUebung04LogischeSchaltungen.pdf) | [Übung Logische Schaltungen - Lösung](./artifacts/gdi/GDIUebung04LogischeSchaltungen_Loesung.pdf)
+[Übung Endliche Automaten](./artifacts/gdi/GDIUebung05EndlicheAutomaten.pdf) | [Übung Endliche Automaten - Lösung](./artifacts/gdi/GDIUebung05EndlicheAutomaten_Loesung.pdf)
 
 
 
@@ -71,7 +71,7 @@ Video | Terminliche Zuordnung
 [Vorlesung 3](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=3b48c06d-4c09-480d-b8e1-b36f00ad953f) | 07.10.2025
 [Vorlesung 4](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2a6a79ad-a0d9-4a0a-88dc-b37600abfe8c) | 14.10.2025
 [Vorlesung 5](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4e01c3cf-5e6f-478b-a769-b38400b9415a) | 28.10.2025
-
+[Vorlesung 6](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=24991596-2eaa-403a-8bd2-b38b00e583da) | 04.11.2025
 
 
 
