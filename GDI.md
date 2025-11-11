@@ -57,6 +57,8 @@ In der aktuellen Version sind erst wenige Übungen integriert. Ergänzend gibt e
 - [Boolesche Algebra](https://mymoodle.hshl.de/pluginfile.php/2036853/mod_folder/content/0/GDI04BoolescheAlgebra.pdf)
 - [Boolesche Minimierung](https://mymoodle.hshl.de/pluginfile.php/2036853/mod_folder/content/0/GDI05BoolescheMinimierung.pdf)
 - [Logische Schaltungen](https://mymoodle.hshl.de/pluginfile.php/2036853/mod_folder/content/0/GDI06LogischeSchaltungen.pdf)
+- [Endliche Automaten](https://mymoodle.hshl.de/pluginfile.php/2036853/mod_folder/content/0/GDI07EndlicheAutomaten.pdf)
+- [Zeitverhalten und Hazards](https://mymoodle.hshl.de/pluginfile.php/2036853/mod_folder/content/0/GDI08ZeitverhaltenUndHazards.pdf)
 
 # Vorlesungsvideos
 
