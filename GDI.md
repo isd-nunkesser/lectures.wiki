@@ -46,7 +46,8 @@ In der aktuellen Version sind erst wenige Übungen integriert. Ergänzend gibt e
 [Übung Boolesche Minimierung](./artifacts/gdi/GDIUebung03BoolescheMinimierung.pdf) |  [Übung Boolesche Minimierung - Lösung](./artifacts/gdi/GDIUebung03BoolescheMinimierung_Loesung.pdf)
 [Übung Logische Schaltungen](./artifacts/gdi/GDIUebung04LogischeSchaltungen.pdf) | [Übung Logische Schaltungen - Lösung](./artifacts/gdi/GDIUebung04LogischeSchaltungen_Loesung.pdf)
 [Übung Endliche Automaten](./artifacts/gdi/GDIUebung05EndlicheAutomaten.pdf) | [Übung Endliche Automaten - Lösung](./artifacts/gdi/GDIUebung05EndlicheAutomaten_Loesung.pdf)
-
+[Übung Zeitverhalten und Hazards](artifacts/gdi/GDIUebung06ZeitverhaltenUndHazards.pdf) | [Übung Zeitverhalten und Hazards - Lösung](artifacts/gdi/GDIUebung06ZeitverhaltenUndHazards_Loesung.pdf) 
+[Übung Software](artifacts/gdi/GDIUebung07Software.pdf) | [Übung Software - Lösung](artifacts/gdi/GDIUebung07Software_Loesung.pdf)
 
 
 # Folien
