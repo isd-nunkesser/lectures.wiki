@@ -80,6 +80,7 @@ Video | Terminliche Zuordnung
 [Vorlesung 7](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=2aa80c7e-954a-46f7-855a-b39200ba11b0) | 11.11.2025
 [Vorlesung 8](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=fcd1b246-9313-4372-b76e-b39900ba7e94) | 18.11.2025
 [Vorlesung 9](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8dc73c23-df97-41d7-a86b-b3a000bacb7a) | 25.11.2025
+[Vorlesung 10](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4ba7e827-972c-44f8-873b-b3a700e603ba) | 02.12.2025
 
 
 
