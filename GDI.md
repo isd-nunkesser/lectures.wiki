@@ -48,8 +48,8 @@ In der aktuellen Version sind erst wenige Übungen integriert. Ergänzend gibt e
 [Übung Endliche Automaten](./artifacts/gdi/GDIUebung05EndlicheAutomaten.pdf) | [Übung Endliche Automaten - Lösung](./artifacts/gdi/GDIUebung05EndlicheAutomaten_Loesung.pdf)
 [Übung Zeitverhalten und Hazards](artifacts/gdi/GDIUebung06ZeitverhaltenUndHazards.pdf) | [Übung Zeitverhalten und Hazards - Lösung](artifacts/gdi/GDIUebung06ZeitverhaltenUndHazards_Loesung.pdf) 
 [Übung Software](artifacts/gdi/GDIUebung07Software.pdf) | [Übung Software - Lösung](artifacts/gdi/GDIUebung07Software_Loesung.pdf)
-[Probeklausur Teil 1](./artifacts/gdi/GDIProbeklausurTeil01.pdf) [Probeklausur Teil 1 - Lösung](./artifacts/gdi/GDIProbeklausurTeil01_Loesung.pdf)
-[Probeklausur Teil 2](./artifacts/gdi/GDIProbeklausurTeil02.pdf) [Probeklausur Teil 2 - Lösung](./artifacts/gdi/GDIProbeklausurTeil02_Loesung.pdf)
+[Probeklausur Teil 1](./artifacts/gdi/GDIProbeklausurTeil01.pdf) | [Probeklausur Teil 1 - Lösung](./artifacts/gdi/GDIProbeklausurTeil01_Loesung.pdf)
+[Probeklausur Teil 2](./artifacts/gdi/GDIProbeklausurTeil02.pdf) | [Probeklausur Teil 2 - Lösung](./artifacts/gdi/GDIProbeklausurTeil02_Loesung.pdf)
 
 
 # Folien
