@@ -85,5 +85,6 @@ Video | Terminliche Zuordnung
 [Vorlesung 10](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=4ba7e827-972c-44f8-873b-b3a700e603ba) | 02.12.2025
 [Vorlesung 11](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7f250cb0-7323-4753-ae7c-b3ae00bd05e4) | 09.12.2025
 [Vorlesung 12](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=32a3ad52-2eb6-447f-a5b1-b3ca00b740ff) | 06.01.2026
+[Vorlesung 13](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=b14fbdc5-30c8-4022-9942-b3d100b63cd9) | 13.01.2026
 
 
