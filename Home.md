@@ -1,7 +1,6 @@
 # Allgemeine Informationen
 
 - [Abgabekriterien für Softwareprojekte](Abgabekriterien)
-- [Arbeitshilfen zum Wissenschaftlichen Arbeiten des ZfW](https://studyassist.stud.hshl.de/serviceeinheiten/wissenschaftliches-arbeiten/arbeitshilfen-2/)
 
 # Vorlesungsspezifische Informationen
 
