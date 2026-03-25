@@ -1,13 +1,13 @@
 # Organisatorisches
 
-## Termin im Sommersemester 2025
+## Termin im Sommersemester 2026
 
 In der ersten Vorlesungswoche finden bei mir keine Übungen statt.
 
 Tag | Art | Zeit   | Raum  |
 --- | --- | --- | ---
-Mo | VL | 09:30 - 11:00 | H1.1-E01-140
-Mi | ÜB | 12:00 - 13:30 (gKW) | H4.2-E00-130
+Mi | VL | 12:00 - 13:30 | H4.1-E00-110
+Mo | ÜB | 11:00 - 12:30 (uKW) | H4.1-E00-140
 
 ## Modulzugehörigkeit
 

@@ -1,0 +1,33 @@
+# Organisatorisches
+
+## Termin im Sommersemester 2025
+
+In der ersten Vorlesungswoche finden bei mir keine Übungen statt.
+
+Tag | Art | Zeit   | Raum  |
+--- | --- | --- | ---
+Di | VL | 10:00 - 13:00 | H1.1-E01-160
+Fr | ÜB | 10:00 - 13:00 | H3.3-E01-160
+
+## Modulzugehörigkeit
+
+- ISD FPO 2013: Moderne Computersysteme II
+- ISD FPO 2018: Software Design
+
+## Prüfungsform
+
+- Präsentation (5-15 Minuten) einer Vorabgabeversion in der Vorlesung der letzten Vorlesungswoche
+- Abgabe eines Projekt(artefakt)s bis zum Beginn der Prüfungsphase
+- Teams bis 4 Personen möglich 
+- Vorlesungsübergreifendes Projekt
+    + Softwaretechnik (Wiki) 
+    + IT-Projektmanagement
+    + App Frontends / Embedded Systems II (Code)		
+- [GitHub Assignment](https://classroom.github.com/a/AqJoqJqb)
+
+## Lehrbuch
+
+- [App Engineering](https://link.springer.com/book/10.1007/978-3-662-67476-5)
+
+![](./images/timeline.svg)
+

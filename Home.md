@@ -15,7 +15,8 @@
 
 ## 4. Semester
 
-- [Software Design](SoftwareDesign)
+- [Softwaretechnik](Softwaretechnik)
+- [IT-Projektmanagement](ITProjektmanagement)
 - [App Frontends](AppFrontends)
 
 ## 6. Semester

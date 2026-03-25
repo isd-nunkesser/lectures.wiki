@@ -1,18 +1,18 @@
 # Organisatorisches
 
-## Termin im Sommersemester 2025
+## Termin im Sommersemester 2026
 
 In der ersten Vorlesungswoche finden bei mir keine Übungen statt.
 
 Tag | Art | Zeit   | Raum  |
 --- | --- | --- | ---
-Di | VL | 13:00 - 14:30 | H7.2-E00-020
-Mi | ÜB | 10:00 - 11:30 | H3.3-E01-160
+Do | VL | 09:30 - 11:00 | H4.2-E00-140
+Di | ÜB | 13:00 - 14:30 | H3.3-E01-160
 
 ## Modulzugehörigkeit
 
 - FPO 2013: Studienschwerpunkt I: Mobile Computing
-- FPO 2018: Studienschwerpunkt I: Mobile Computing
+- FPO 2018: Studienschwerpunkt I: KI-gesützte Softwareentwicklung
 
 ## Prüfungsform
 
