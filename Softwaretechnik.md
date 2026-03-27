@@ -31,5 +31,20 @@ Do | ÜB | 11:00 - 12:00 | H4.2-E00-140
 - [App Engineering](https://link.springer.com/book/10.1007/978-3-662-67476-5)
 - [Folien (online)](https://isd-nunkesser.github.io/slides/ISDBlackbook.html)
 
-![](./images/timeline.svg)
+```mermaid
+timeline
+    title 🗂️ Projektablauf
+    
+    🚀 Start : 👥 Teams bilden
+
+
+    📅 Woche 3 : 📝 Projektstart Wiki
+
+
+    🛠️ 2/3tel : 💻 Implementierungsstart
+
+
+    🏁 Ende : 📤 Automatische Abgabe
+
+```
 
