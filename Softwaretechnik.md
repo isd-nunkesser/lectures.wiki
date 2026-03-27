@@ -48,12 +48,3 @@ timeline
 
 ```
 
-```dot
-//| label: fig-boring
-//| fig-cap: "A boring Graphviz graph."
-digraph boring {
-  A -> B;
-}
-```
-
-
