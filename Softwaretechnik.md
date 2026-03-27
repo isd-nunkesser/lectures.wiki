@@ -31,7 +31,7 @@ Do | ÜB | 11:00 - 12:00 | H4.2-E00-140
 - [App Engineering](https://link.springer.com/book/10.1007/978-3-662-67476-5)
 - [Folien (online)](https://isd-nunkesser.github.io/slides/ISDBlackbook.html)
 
-```mermaid
+```{mermaid}
 timeline
     title 🗂️ Projektablauf
     
@@ -47,4 +47,13 @@ timeline
     🏁 Ende : 📤 Automatische Abgabe
 
 ```
+
+```{dot}
+//| label: fig-boring
+//| fig-cap: "A boring Graphviz graph."
+digraph boring {
+  A -> B;
+}
+```
+
 
