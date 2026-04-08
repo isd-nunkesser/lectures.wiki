@@ -29,5 +29,22 @@ Fr | ÜB | 10:00 - 13:00 | H3.3-E01-160
 
 - [App Engineering](https://link.springer.com/book/10.1007/978-3-662-67476-5)
 
-![](./images/timeline.svg)
+```mermaid
+timeline
+    title 🗂️ Projektablauf
+    
+    🚀 Start : 👥 Teams bilden
+
+
+    📅 Woche 3 : 📝 Projektstart Wiki
+
+
+    🛠️ 2/3tel : 💻 Implementierungsstart
+
+
+    🏁 Ende : 📤 Automatische Abgabe
+
+```
+
+
 

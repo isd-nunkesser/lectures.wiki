@@ -26,7 +26,36 @@ Mo | ÜB | 11:00 - 12:30 (uKW) | H4.1-E00-140
 - Demonstratoren für den ISD Companion
 - Eigene Algorithmen auf Benchmarks
     + [UC Irvine Machine Learning Repository](https://archive.ics.uci.edu)
-    + ![](./images/mlalgtypes.svg)
+    + [](./images/mlalgtypes.svg)
+    + Überblick über ML-Lerntypen:
+
+      ```mermaid
+      flowchart LR
+          ML([Machine Learning Types])
+
+          ML --> SL[Supervised Learning]
+          SL --> CTV[Continuous target variable]
+          CTV --> REG[Regression]
+          SL --> CATV1[Categorical target variable]
+          CATV1 --> CLS1[Classification]
+
+          ML --> UL[Unsupervised Learning]
+          UL --> TNA1[Target variable not available]
+          TNA1 --> CLUS1[Clustering]
+          TNA1 --> ASSOC[Association]
+
+          ML --> SSL[Semi-supervised Learning]
+          SSL --> CATV2[Categorical target variable]
+          CATV2 --> CLS2[Classification]
+          CATV2 --> CLUS2[Clustering]
+
+          ML --> RL[Reinforcement Learning]
+          RL --> CATV3[Categorical target variable]
+          CATV3 --> CLS3[Classification]
+          RL --> TNA2[Target variable not available]
+          TNA2 --> CTRL[Control]
+      ```
+
     + [Open Speech and Language Resources](https://www.openslr.org/index.html)
     + [The MNIST database of handwritten digits](http://yann.lecun.com/exdb/mnist/)
     + [ImageNet](https://image-net.org)
