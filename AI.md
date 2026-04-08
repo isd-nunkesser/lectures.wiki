@@ -26,7 +26,6 @@ Mo | ÜB | 11:00 - 12:30 (uKW) | H4.1-E00-140
 - Demonstratoren für den ISD Companion
 - Eigene Algorithmen auf Benchmarks
     + [UC Irvine Machine Learning Repository](https://archive.ics.uci.edu)
-    + [](./images/mlalgtypes.svg)
     + Überblick über ML-Lerntypen:
 
       ```mermaid
