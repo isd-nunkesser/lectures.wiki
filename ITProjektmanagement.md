@@ -6,7 +6,7 @@ In der ersten Vorlesungswoche finden bei mir keine Übungen statt.
 
 Tag | Art | Zeit   | Raum  |
 --- | --- | --- | ---
-Mi | VL | 10:00 - 13:00 | H1.1-E01-160
+Mi | VL | 10:00 - 13:00 | H3.3-E01-160
 Fr | ÜB | 10:00 - 13:00 | H3.3-E01-160
 
 ## Modulzugehörigkeit
