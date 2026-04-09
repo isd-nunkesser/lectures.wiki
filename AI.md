@@ -86,6 +86,12 @@ Mo | ÜB | 11:00 - 12:30 (uKW) | H4.1-E00-140
 
 # Vorlesungsvideos
 
+## Sommersemester 2026
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=72907e05-cad9-445d-816a-b42600ddc4e5) | 08.04.2026
+
 ## Sommersemester 2025
 
 Video | Terminliche Zuordnung 

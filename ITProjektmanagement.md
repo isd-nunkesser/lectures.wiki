@@ -46,5 +46,13 @@ timeline
 
 ```
 
+# Vorlesungsvideos
+
+## Sommersemester 2026
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=43291244-8cee-4885-a6ab-b42600dace35) | 08.04.2026
+
 
 

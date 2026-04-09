@@ -43,6 +43,12 @@ Di | ÜB | 13:00 - 14:30 | H3.3-E01-160
 
 Im Folgenden finden Sie Links zu ungeschnittenen Vorlesungsvideos.
 
+## Sommersemester 2026
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=7093dd45-098b-41bf-845f-b427012c45ad) | 09.04.2026
+
 ## Sommersemester 2025
 
 Video | Terminliche Zuordnung 
