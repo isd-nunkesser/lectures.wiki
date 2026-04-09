@@ -12,7 +12,7 @@ Di | ÜB | 13:00 - 14:30 | H3.3-E01-160
 ## Modulzugehörigkeit
 
 - FPO 2013: Studienschwerpunkt I: Mobile Computing
-- FPO 2018: Studienschwerpunkt I: KI-gesützte Softwareentwicklung
+- FPO 2018: Studienschwerpunkt I: KI-gestützte Softwareentwicklung
 
 ## Prüfungsform
 
