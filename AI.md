@@ -74,8 +74,8 @@ Mo | ÜB | 11:00 - 12:30 (uKW) | H4.1-E00-140
 
 # Folien
 
-- [Einführung](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI01Einfuehrung.pdf)
-- [Intelligente Agenten](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI02IntelligenteAgenten.pdf)
+- [Einführung](https://mymoodle.hshl.de/pluginfile.php/2056583/mod_folder/content/0/Einfuehrung.pdf)
+- [Intelligente Agenten](https://mymoodle.hshl.de/pluginfile.php/2056583/mod_folder/content/0/IntelligenteAgenten.pdf)
 - [Suchprobleme](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI03Suchprobleme.pdf)
 - [Suchen in komplexen Umgebungen](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI04SucheInKomplexenUmgebungen.pdf)
 - [Beschränkte Optimierung](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI05BeschraenkteOptimierung.pdf)

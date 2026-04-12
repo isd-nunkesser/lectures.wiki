@@ -48,8 +48,8 @@ timeline
 
 # Folien
 
-- [Einführung](https://mymoodle.hshl.de/pluginfile.php/44349/user/private/Einfuehrung.pdf)
-- [Vorgehensmodelle](https://mymoodle.hshl.de/pluginfile.php/44349/user/private/Vorgehensmodelle.pdf)
+- [Einführung](https://mymoodle.hshl.de/pluginfile.php/2056580/mod_folder/content/0/Einfuehrung.pdf)
+- [Vorgehensmodelle](https://mymoodle.hshl.de/pluginfile.php/2056580/mod_folder/content/0/Vorgehensmodelle.pdf)
 
 # Vorlesungsvideos
 
