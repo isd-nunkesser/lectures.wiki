@@ -7,7 +7,7 @@ In der ersten Vorlesungswoche finden bei mir keine Übungen statt.
 Tag | Art | Zeit   | Raum  |
 --- | --- | --- | ---
 Mi | VL | 12:00 - 13:30 | H4.1-E00-110
-Mo | ÜB | 11:00 - 12:30 (uKW) | H4.1-E00-140
+Mo | ÜB | 11:00 - 12:30 (ungerade Kalenderwochen) | H4.1-E00-140
 
 ## Modulzugehörigkeit
 
@@ -59,8 +59,8 @@ Mo | ÜB | 11:00 - 12:30 (uKW) | H4.1-E00-140
     + [The MNIST database of handwritten digits](http://yann.lecun.com/exdb/mnist/)
     + [ImageNet](https://image-net.org)
     + [Common Objects in Context](https://cocodataset.org)
-    + [kaggle Datasets](https://www.kaggle.com/datasets)
-    + [MIPLIP 2017](https://miplib.zib.de)
+    + [Kaggle Datasets](https://www.kaggle.com/datasets)
+    + [MIPLIB 2017](https://miplib.zib.de)
 - Komplett eigene Projektidee in Absprache
 
 ## Lehrbuch
