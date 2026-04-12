@@ -46,6 +46,11 @@ timeline
 
 ```
 
+# Folien
+
+- [Einführung](https://mymoodle.hshl.de/pluginfile.php/44349/user/private/Einfuehrung.pdf)
+- [Vorgehensmodelle](https://mymoodle.hshl.de/pluginfile.php/44349/user/private/Vorgehensmodelle.pdf)
+
 # Vorlesungsvideos
 
 ## Sommersemester 2026
