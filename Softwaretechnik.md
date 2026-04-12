@@ -24,7 +24,7 @@ Do | ÜB | 11:00 - 12:00 | H4.2-E00-140
     + Softwaretechnik (Wiki) 
     + IT-Projektmanagement
     + App Frontends / Embedded Systems II (Code)		
-- [GitHub Assignment](https://classroom.github.com/a/AqJoqJqb)
+- [GitHub Assignment](https://classroom.github.com/a/azV8Ym68)
 
 ## Lehrbuch
 
