@@ -29,7 +29,6 @@ Do | ÜB | 11:00 - 12:30 | H4.2-E00-140
 ## Lehrbuch
 
 - [App Engineering](https://link.springer.com/book/10.1007/978-3-662-67476-5)
-- [Folien (online)](https://isd-nunkesser.github.io/slides/ISDBlackbook.html)
 
 ```mermaid
 timeline
@@ -47,4 +46,21 @@ timeline
     🏁 Ende : 📤 Automatische Abgabe
 
 ```
+
+# Folien
+
+- [App Engineering](https://mymoodle.hshl.de/pluginfile.php/2056581/mod_folder/content/0/AppEngineering.pdf)
+
+# Vorlesungsvideos
+
+Im Folgenden finden Sie Links zu Vorlesungsvideos. 
+
+## Sommersemester 2026
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=fce5c463-eb44-434a-b0d9-b42b009899e4) | 13.04.2026
+
+
+
 
