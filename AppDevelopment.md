@@ -26,15 +26,22 @@ Di | ÜB | 11:00 - 12:30 | H3.3-E01-220
 
 [App Engineering](https://link.springer.com/book/10.1007/978-3-662-67476-5)
 
+
 # Folien
 
-- [KI-gestützte Entwicklung](https://mymoodle.hshl.de/pluginfile.php/2018986/mod_folder/content/0/AD01KIgestuetzteEntwicklung.pdf)
-- [GitHub Copilot](https://mymoodle.hshl.de/pluginfile.php/2018986/mod_folder/content/0/AD02GitHubCopilot.pdf)
+- [KI-gestützte Entwicklung](https://mymoodle.hshl.de/pluginfile.php/2056914/mod_folder/content/0/KIgestuetzteEntwicklung.pdf)
+- [GitHub Copilot](https://mymoodle.hshl.de/pluginfile.php/2056914/mod_folder/content/0/GitHubCopilot.pdf)
 
 
 # Vorlesungsvideos
 
 Im Folgenden finden Sie Links zu ungeschnittenen Vorlesungsvideos.
+
+## Sommersemester 2026
+
+Video | Terminliche Zuordnung 
+--- | --- 
+[Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=8158f9be-cbdf-4024-8647-b42c0096caa3) | 14.04.2026
 
 
 ## Sommersemester 2025
