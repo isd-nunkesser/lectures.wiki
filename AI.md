@@ -76,13 +76,13 @@ Mo | ÜB | 11:00 - 12:30 (ungerade Kalenderwochen) | H4.1-E00-140
 
 - [Einführung](https://mymoodle.hshl.de/pluginfile.php/2056583/mod_folder/content/0/Einfuehrung.pdf)
 - [Intelligente Agenten](https://mymoodle.hshl.de/pluginfile.php/2056583/mod_folder/content/0/IntelligenteAgenten.pdf)
-- [Suchprobleme](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI03Suchprobleme.pdf)
-- [Suchen in komplexen Umgebungen](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI04SucheInKomplexenUmgebungen.pdf)
-- [Beschränkte Optimierung](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI05BeschraenkteOptimierung.pdf)
-- [Adversariale Suche und Spiele](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI06AdversarialeSuche.pdf)
-- [Constraint-Satisfaction Probleme](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI07ConstraintSatisfaction.pdf)
-- [Automatisches Planen](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI08AutomatischesPlanen.pdf)
-- [Lernen aus Beispielen](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI09LernenAusBeispielen.pdf)
+- [Suchprobleme](https://mymoodle.hshl.de/pluginfile.php/2056583/mod_folder/content/0/Problemloesen.pdf)
+- [Suchen in komplexen Umgebungen](https://mymoodle.hshl.de/pluginfile.php/2056583/mod_folder/content/0/KomplexesProblemloesen.pdf)
+- [Beschränkte Optimierung (Vorsemester)](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI05BeschraenkteOptimierung.pdf)
+- [Adversariale Suche und Spiele (Vorsemester)](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI06AdversarialeSuche.pdf)
+- [Constraint-Satisfaction Probleme (Vorsemester)](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI07ConstraintSatisfaction.pdf)
+- [Automatisches Planen (Vorsemester)](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI08AutomatischesPlanen.pdf)
+- [Lernen aus Beispielen (Vorsemester)](https://mymoodle.hshl.de/pluginfile.php/2017628/mod_folder/content/0/AI09LernenAusBeispielen.pdf)
 
 # Vorlesungsvideos
 
