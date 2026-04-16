@@ -91,6 +91,7 @@ Mo | ÜB | 11:00 - 12:30 (ungerade Kalenderwochen) | H4.1-E00-140
 Video | Terminliche Zuordnung 
 --- | --- 
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=72907e05-cad9-445d-816a-b42600ddc4e5) | 08.04.2026
+[Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=d4c5bca3-e8bd-4315-bf04-b42e00951209) | 15.04.2026
 
 ## Sommersemester 2025
 
