@@ -69,8 +69,8 @@ Mo | ÜB | 11:00 - 12:30 (ungerade Kalenderwochen) | H4.1-E00-140
 
 ## C\# Code
 
-- [Ports](https://github.com/Italbytz/nuget-ports-algorithms)
-- [Adapters](https://github.com/Italbytz/nuget-adapters-algorithms)
+- [Repo](https://github.com/Italbytz/nuget-ai)
+- [Demos](https://italbytz.github.io/nuget-ai/demos/)
 
 # Folien
 
