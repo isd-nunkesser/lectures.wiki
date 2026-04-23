@@ -31,6 +31,9 @@ Di | ÜB | 11:00 - 12:30 | H3.3-E01-220
 
 - [KI-gestützte Entwicklung](https://mymoodle.hshl.de/pluginfile.php/2056914/mod_folder/content/0/KIgestuetzteEntwicklung.pdf)
 - [GitHub Copilot](https://mymoodle.hshl.de/pluginfile.php/2056914/mod_folder/content/0/GitHubCopilot.pdf)
+- [Maps](https://mymoodle.hshl.de/pluginfile.php/2056914/mod_folder/content/0/Maps.pdf)
+- [Accessibility](https://mymoodle.hshl.de/pluginfile.php/2056914/mod_folder/content/0/Accessibility.pdf)
+- [Azure](https://mymoodle.hshl.de/pluginfile.php/2056914/mod_folder/content/0/Azure.pdf)
 
 
 # Vorlesungsvideos

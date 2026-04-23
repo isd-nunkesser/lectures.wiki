@@ -50,6 +50,7 @@ timeline
 
 - [Einführung](https://mymoodle.hshl.de/pluginfile.php/2056580/mod_folder/content/0/Einfuehrung.pdf)
 - [Vorgehensmodelle](https://mymoodle.hshl.de/pluginfile.php/2056580/mod_folder/content/0/Vorgehensmodelle.pdf)
+- [Agiles Projektmanagement mit Scrum](https://mymoodle.hshl.de/pluginfile.php/2056580/mod_folder/content/0/Scrum.pdf)
 
 # Vorlesungsvideos
 

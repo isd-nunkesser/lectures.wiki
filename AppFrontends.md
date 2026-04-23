@@ -37,6 +37,7 @@ Di | ÜB | 13:00 - 14:30 | H3.3-E01-160
 - [KI-gestützte Entwicklung](https://mymoodle.hshl.de/pluginfile.php/2056579/mod_folder/content/0/KIgestuetzteEntwicklung.pdf)
 - [GitHub Copilot](https://mymoodle.hshl.de/pluginfile.php/2056579/mod_folder/content/0/GitHubCopilot.pdf)
 - [Technik und Architektur (Mobile)](https://mymoodle.hshl.de/pluginfile.php/2056579/mod_folder/content/0/TechnikUndArchitekturMobile.pdf)
+- [Navigation und Qualitätssicherung](https://mymoodle.hshl.de/pluginfile.php/2056579/mod_folder/content/0/NavigationUndQS.pdf)
 
 # Vorlesungsvideos
 

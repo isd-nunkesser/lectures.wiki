@@ -50,6 +50,7 @@ timeline
 # Folien
 
 - [App Engineering](https://mymoodle.hshl.de/pluginfile.php/2056581/mod_folder/content/0/AppEngineering.pdf)
+- [Agentische Softwaretechnik](https://mymoodle.hshl.de/pluginfile.php/2056581/mod_folder/content/0/AgentischeSoftwaretechnik.pdf)
 
 # Vorlesungsvideos
 
