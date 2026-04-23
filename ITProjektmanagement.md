@@ -59,6 +59,6 @@ Video | Terminliche Zuordnung
 --- | --- 
 [Vorlesung 1](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=43291244-8cee-4885-a6ab-b42600dace35) | 08.04.2026
 [Vorlesung 2](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=82395bfa-3bb0-409c-bd2c-b42e009e2269) | 15.04.2026
-
+[Vorlesung 3](https://hshl.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=a582741f-0ce8-4c83-a972-b4350099b944) | 22.04.2026
 
 
