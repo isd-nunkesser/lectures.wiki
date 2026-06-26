@@ -10,9 +10,11 @@ Mindestens sind aber die folgenden Themen interessant:
 
 Microsoft bietet den [Model Builder](https://dotnet.microsoft.com/en-us/apps/ai/ml-dotnet/model-builder) als Plugin für Visual Studio für Windows an.  Der Model Builder ist dabei letztlich nur eine graphische Oberfläche zur Erstellung von JSON-Konfigurationen für ```mlnet```. 
 
-Der Model Builder ist leider nicht Open Source, aber man kommt dennoch recht gut an den nötigen Code heran, um die JSON-Struktur nachzubauen (in Microsoft.ML.ModelBuilder.Configuration.dll; würde ich Ihnen dann bei Beginn der Arbeit zeigen). Aufgabe der Arbeit wäre es, eine .NET MAUI App mit ähnlicher Funktionalität wie den Model Builder zu bauen, die passende JSON-Konfigurationen erzeugt. 
+Der Model Builder ist leider nicht Open Source, aber man kommt dennoch recht gut an den nötigen Code heran, um die JSON-Struktur nachzubauen (in Microsoft.ML.ModelBuilder.Configuration.dll; würde ich Ihnen dann bei Beginn der Arbeit zeigen). 
 
-Beispielcode zum Erzeugen von JSON-Konfigurationen habe ich bereits geschrieben [TrainingConfigurationTest](https://github.com/Italbytz/nuget-ml/blob/main/Italbytz.ML/Italbytz.ML.Tests/Unit/ModelBuilder/Configuration/TrainingConfigurationTest.cs)
+Aufgabe der Arbeit ist es, eine Cross-Platform Desktop App (z.B. .NET MAUI, Uno, Avalonia oder Blazor mit Photino oder Electron) mit ähnlicher Funktionalität wie den Model Builder zu bauen, die passende JSON-Konfigurationen erzeugt. 
+
+Beispielcode zum Erzeugen von JSON-Konfigurationen habe ich bereits geschrieben (wichtigster Einstiegspunkt ist ```Training_configuration_runs_mlnet_cli_successfully``` in [MlIntegrationTests.cs](https://github.com/Italbytz/nuget-ai/blob/main/tests/Italbytz.AI.Tests/MlIntegrationTests.cs)). Dort wird demonstriert, wie man aus Code eine passende JSON-Konfiguration erzeugen und diese in ML.NET CLI laufen lassen kann.
 
 ## Vergleich mit anderen AutoML Frameworks
 
