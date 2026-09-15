@@ -4,32 +4,7 @@
 
 # Vorlesungsspezifische Informationen
 
-## 1. Semester
-
-- [Grundlagen der Informatik](GDI)
-
-## 3. Semester
-
-- [Betriebssysteme](Betriebssysteme)
-- [Netzwerke](Netzwerke)
-
-## 4. Semester
-
-- [Softwaretechnik](Softwaretechnik)
-- [IT-Projektmanagement](ITProjektmanagement)
-- [App Frontends](AppFrontends)
-
-## 6. Semester
-
-- [App Development](AppDevelopment)
-- [Künstliche Intelligenz](AI)
-
-## 7. Semester
-
-- [Angewandte Künstliche Intelligenz](AKI)
-- [Interaktive Grafikanwendungen](IGA)
-- [Intelligent Systems in Theory and Practice](ISTP)
-- [IT Consulting](ITConsulting)
+Die Informationen zu den Vorlesungen befinden sich ab dem WS 2026/27 wieder in der [Lernplattform](https://mymoodle.hshl.de)
 
 # Informationen zum Praktikum
 
